@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const report=JSON.parse(fs.readFileSync(path.join(root,'restored-assets/resource-catalog.json'),'utf8'));
+const levels=JSON.parse(fs.readFileSync(path.join(root,'restored-assets/level-assets.json'),'utf8'));
+const images=report.native.filter(a=>a.extension==='.png'&&a.aliases.some(p=>p.startsWith('Texture/gameMap/'))).sort((a,b)=>a.aliases[0].localeCompare(b.aliases[0],'zh',{numeric:true}));
+const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const cards=images.map(image=>{
+ const used=levels.filter(level=>level.images.some(a=>a.uuid.split('@')[0]===image.id));
+ const title=used.map(a=>'第'+a.level+'关 · '+a.name).join('；')||'未被当前105关配置引用';
+ return `<article data-search="${esc(title+' '+image.aliases.join(' '))}"><a href="/original/${esc(image.relative)}" target="_blank"><img loading="lazy" src="/original/${esc(image.relative)}" alt="${esc(title)}"></a><h2>${esc(title)}</h2><p>${esc(image.aliases[0])}</p><small>${Math.round(image.bytes/1024)} KB · 原始 PNG</small></article>`;
+}).join('');
+const html=`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>合一合 · 原版关卡资源目录</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f3ea;color:#283f51;font:16px system-ui,sans-serif}header{padding:32px 5vw;background:#fffdf5;border-bottom:1px solid #d1d8da}h1{font-size:27px;margin:0 0 12px}header p{max-width:900px;line-height:1.7}input{padding:12px 16px;width:min(100%,520px);border:1px solid #a7bac4;border-radius:8px;font:inherit}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;padding:24px 5vw}article{background:white;padding:16px;border:1px solid #d9dfe1;border-radius:10px}img{width:100%;height:230px;object-fit:contain;background:#f5f4ee}h2{font-size:15px;line-height:1.6}article p{font-size:12px;overflow-wrap:anywhere;color:#61788a}small{color:#6a7880}a{color:#35607c}[hidden]{display:none!important}</style><header><h1>合一合 · 原版关卡资源目录</h1><p>105 条关卡配置 · 114 个关卡预制体 · 116 张关卡原图。716 条资源记录已通过本地引擎解析验证。图片直接来自已保存的原版 PNG，点击可查看原图。当前配置未引用的图片单独标注，避免把库存资源当作新增关卡。</p><p><a href="/">返回游戏</a> · <span id="count">116 张图片</span></p><input id="search" placeholder="搜索关卡号、名称或资源路径" aria-label="搜索资源"></header><main>${cards}</main><script>const cards=[...document.querySelectorAll('article')];document.querySelector('#search').addEventListener('input',e=>{const key=e.target.value.toLowerCase();let visible=0;for(const card of cards){card.hidden=!card.dataset.search.toLowerCase().includes(key);if(!card.hidden)visible++;}document.querySelector('#count').textContent=visible+' 张图片';});</script></html>`;
+fs.writeFileSync(path.join(root,'recreation/cocos-3.8.8/build/web/resource-gallery.html'),html);
+console.log('Gallery: '+images.length+' original PNG images');

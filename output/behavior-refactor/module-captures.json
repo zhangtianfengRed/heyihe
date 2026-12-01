@@ -1,0 +1,739 @@
+[
+  {
+    "id": "chunks:///_virtual/debug-view-runtime-control.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/internal",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/AudioMgr.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/base-layer.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/base-panel.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/bytedance.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/CCCExtension.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/common.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/config.js",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/config.mjs_cjs=&original=.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/const.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/env.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/events.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameTicket.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/global.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gm-base.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/http.ts",
+    "captures": [
+      "System",
+      "o",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/layer-manager.ts",
+    "captures": [
+      "System",
+      "o",
+      "r",
+      "s"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/level.js",
+    "captures": [
+      "System",
+      "s",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/level.mjs_cjs=&original=.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/LevelRender.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/loading.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/loadLayer.ts",
+    "captures": [
+      "System",
+      "o",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/main.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/mainLayer.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/message.js",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/message.mjs_cjs=&original=.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/mini-layer.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/modalPanel.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/moveIcon.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/newOneLine.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/panel-manager.ts",
+    "captures": [
+      "System",
+      "o",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/platform-const.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/platform.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/player-info.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/player.js",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/player.mjs_cjs=&original=.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/prefab.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/resources.ts",
+    "captures": [
+      "System",
+      "o",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/router.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/sound.ts",
+    "captures": [
+      "System",
+      "o",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/start-scene",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/switch-button.ts",
+    "captures": [
+      "System",
+      "s"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.js",
+    "captures": [
+      "System",
+      "i",
+      "r",
+      "s"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/time.ts",
+    "captures": [
+      "System",
+      "s"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/toast.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/tool.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/toolGmNode.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/typed-event.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/user-data.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/utf8.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/video-button.ts",
+    "captures": [
+      "System",
+      "o"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/web.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/wechat-ad.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/wechat.ts",
+    "captures": [
+      "System",
+      "o",
+      "s"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/remote",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/aspromise.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/base64.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/cjs-loader.mjs",
+    "captures": [
+      "System",
+      "require"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/env",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/eventemitter.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/float.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/index-minimal.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/index.js",
+    "captures": [
+      "System",
+      "define",
+      "e"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/longbits.js",
+    "captures": [
+      "System",
+      "t"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/minimal.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/minimal2.js",
+    "captures": [
+      "System",
+      "t"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/pool.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/reader_buffer.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/reader.js",
+    "captures": [
+      "System",
+      "t"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/rollupPluginModLoBabelHelpers.js",
+    "captures": [
+      "System",
+      "e"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/roots.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/rpc.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/service.js",
+    "captures": [
+      "System",
+      "t"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/utf8.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/writer_buffer.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/writer.js",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/main",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/resources",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/config",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/addTimePanel.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/animCallBack.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/developPanel.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/game.ts",
+    "captures": [
+      "System",
+      "r",
+      "a"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameGuide.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameInfo.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameItem.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameLvl.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameMap.ts",
+    "captures": [
+      "System",
+      "r",
+      "a"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gamePiecePolygon.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gamePosition.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/gameTime.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/getEnergyPanel.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/getPropPanel.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/GPRoundBoxAssembler.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/GPRoundBoxSprite.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/httpMsg.ts",
+    "captures": [
+      "System",
+      "a",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/ListView.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/losePanel.ts",
+    "captures": [
+      "System",
+      "a",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/mergeParticle.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/pieceGroup.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/pieceHolePartition.ts",
+    "captures": [
+      "System",
+      "i"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/PolygonSprite.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/PolygonSpriteAssembler.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/remoteSpritFrame.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/Script_bundle",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/settingPanel.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/sidebarPanel.ts",
+    "captures": [
+      "System",
+      "a"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/touchRoadTip.ts",
+    "captures": [
+      "System"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/transitionPanel.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  },
+  {
+    "id": "chunks:///_virtual/winPanel.ts",
+    "captures": [
+      "System",
+      "r"
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "key": "home-background",
+    "refs": [
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-b55751ae-e1f9-4cf4-96f4-f5eed4ef01be.png"
+    ],
+    "alpha": false,
+    "prompt": "Opaque portrait 720:1560 full-screen backdrop ONLY based on approved home screenshot. Remove ALL UI: remove title board, ropes attached to title, gear, heart badge, start button. REMOVE center foreground hero porcelain pot entirely. Keep flat painted warm artisan workshop, soft sky-blue wall, simple shelf and brush tools at edges, plants at top left, honey wood table across lower half, pale cloth centered around x.5,y.67 for a runtime artifact. Large central blank area for artifact from y.36..75. No text or objects at center, no cat. Keep table reaching bottom. Simplified painted style exactly reference, no photographic details.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-169ace89-e7aa-4d0c-9a9d-29748261b059.png"
+  },
+  {
+    "key": "work-mat",
+    "refs": [
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-c9827447-353f-4f27-b4cd-86a896f3bab6.png"
+    ],
+    "alpha": true,
+    "prompt": "ONE isolated upright vertical EMPTY cream repair mat, aspect 700:1200. Simple pale ivory parchment/cloth surface, almost plain very subtle broad paint shading, slightly irregular painted edges and extremely thin warm ochre wood border. Match huge gameplay mat in reference. NO fragments, NO pottery, NO UI, NO buttons or text, NO objects or decorative corners. Front flat orthographic rectangle, transparent outside mat, max 2% transparent margins.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-db93f2a5-de3f-4beb-bb43-f73f300dba42.png"
+  },
+  {
+    "key": "controls-atlas",
+    "refs": [
+      "C:/Users/admin/AppData/Local/Temp/codex-clipboard-7941bf81-a796-4641-b422-3d3813c53ec2.png"
+    ],
+    "alpha": true,
+    "prompt": "A precisely organized production UI SPRITE ATLAS with SIX isolated separated assets, actual transparent background. Canvas square, exact 2 columns x 3 rows equal cells, no asset crosses its cell and wide empty transparent gutters. No gridlines/captions. TOP LEFT: wide ochre wooden title sign with lightly chipped silhouette and cream exact Chinese text '器物新生', NO ropes or attachments. TOP RIGHT: long thin ochre wooden name plaque EMPTY center, two small pale nailheads at far ends, aspect 8:1. MIDDLE LEFT: wide terracotta red painted pill button cream rim with ivory mallet icon at LEFT, EMPTY text area right, aspect 4:1. MIDDLE RIGHT: wide terracotta red painted pill button cream rim with ivory lightbulb icon at LEFT, EMPTY text area right, aspect 3:1. BOTTOM LEFT: compact square wooden gear button, warm brown plank square with cream cog icon, aspect1:1. BOTTOM RIGHT: wide warm brown wooden heart badge with flat coral heart icon LEFT and EMPTY text area right, aspect3:1. All SIX isolated assets matte flat painted irregular wood shapes matching reference, clear production game buttons, no glossy bevels or shadows outside assets. Uniform styling. Entire outside transparent.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-046d51c5-11c5-457f-accb-3760d5455c73.png"
+  },
+  {
+    "key": "settings-panel",
+    "refs": [
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-e00fd738-dc32-4ba2-8f30-5601c33715bb.png"
+    ],
+    "alpha": true,
+    "prompt": "ONE isolated complete settings panel from approved screenshot, transparent outside. Remove all background scene, vase, pottery, UI outside popup. Portrait panel width:height=.8. Warm irregular hand-painted wood frame, empty ochre top title board, flat cream parchment interior, matte coral circular close X top right. THREE rows with brown icon only at left: music note, speaker, vibrating phone. All text and toggle areas EMPTY. NO lettering anywhere. Normalized visible asset coordinates: title center(.48,.079), close center(.922,.092), row icon centers(.20,.272),(.20,.463),(.20,.651); middle label area .47 and right toggle area .77 both blank cream. Light painted separators. Bottom terracotta wide pill button with ivory house icon left, EMPTY button text, center(.5,.825), tiny version area below blank. Match matte illustrated wooden original reference exactly, no gloss.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-f35f3046-d762-4d0c-be91-eb1ef4ca8d5d.png"
+  },
+  {
+    "key": "hint-panel",
+    "refs": [
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-ce85fd0f-db72-4b85-9a8d-9d69b4b1c9bd.png"
+    ],
+    "alpha": true,
+    "prompt": "ONE isolated hint popup asset only, transparent outside, no background scene or other UI. Upright width:height=.9. Warm irregular hand-painted wooden frame, flat cream paper interior, empty ochre wooden header plaque, matte coral round close X top right. Center two complementary blue-white porcelain shards with simple broad fish/lotus/wave painted motifs, flat matte collectible shapes, golden arrow between. No cats. ALL TEXT REMOVED, header and description and action button caption EMPTY. Layout normalized visible asset bounds: header center(.49,.079), close(.928,.097), shard illustration between y.24..57, description space y.675 entirely blank, bottom coral pill button center(.5,.83) with ivory video/play icon at x.38 and EMPTY text area x.61. No photoreal glaze, no glossy bevel. Match approved matte painted wood style.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-560f07bb-3291-4358-ba5d-16da99eaf72c.png"
+  },
+  {
+    "key": "success-background",
+    "refs": [
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-cfcd967c-5d78-4cf9-bbab-0e6c53e80ec3.png"
+    ],
+    "alpha": false,
+    "prompt": "Production opaque full-screen portrait 720:1560 success UI template. Match matte hand-painted irregular hanging wooden board on pale sky blue with simplified clouds in approved reference. Remove hero porcelain pot COMPLETELY, remove ALL TEXT, remove energy badge. Keep simple ivory back arrow in brown round wooden button at normalized(.09,.043). IMPORTANT revised template coordinates match runtime: ochre EMPTY title plaque centered(.5,.19) width.72 height.095; cream EMPTY artifact inset rectangle spans x.08..92 y.27..66 (no object, no shadow); EMPTY ochre nameplate centered(.5,.718) width.75 height.055; large terracotta cream-edged button centered(.5,.825), width.62 height.085, ivory chevron on right at x.64, blank caption; footer blank. Hanging wood broad matte brush texture, warm wooden frame and cream accents, exactly flat illustrated style, no shiny cyan or plastic, no photorealism.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-e3ac56ea-7157-48c8-ae35-5cc9eeba0e8c.png"
+  },
+  {
+    "key": "level-2",
+    "refs": [
+      "D:/rev/projects/合一合/recreation/custom-levels/assets/level-002.png",
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-3a1f32b5-e447-4e12-91ab-7e9c27fed313.png",
+      "C:/Users/admin/AppData/Local/Temp/codex-clipboard-7941bf81-a796-4641-b422-3d3813c53ec2.png"
+    ],
+    "alpha": true,
+    "prompt": "One standalone intact artifact sprite on genuine transparent background. FIRST IMAGE is the level's exact original artifact identity, silhouette and ornament logic to preserve. SECOND image is approved repainted first-level plate for coherent finish, THIRD is overall 2D UI style. Redraw FIRST artifact in same matte flat-color painted style: broad clean regions, simplified medium-weight decorative motifs, limited harmonious color palette retained from source, restrained broad edge shading, little brush marks. Keep specific object silhouette and color family. STRICT front orthographic camera, no three-quarter view or extra visible sides, upright and centered with 5% padding. Distinct levels must keep distinct original palettes and patterns; do not turn them all into same blue pattern. Level 2. White six-sided penpot with rich blue twin fish and wave/lotus bands, clean readable cobalt ornament, no speckles. NO realistic glaze reflections, crackle, photograph, material noise, bevels, 3D highlights, ground shadow, props, text, UI, cracks or broken pieces. ONE object only, transparent outside, no checkerboard.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-87967d72-edaa-4dbc-8567-bb2750cbf18d.png"
+  },
+  {
+    "key": "level-3",
+    "refs": [
+      "D:/rev/projects/合一合/recreation/custom-levels/assets/level-003.png",
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-3a1f32b5-e447-4e12-91ab-7e9c27fed313.png",
+      "C:/Users/admin/AppData/Local/Temp/codex-clipboard-7941bf81-a796-4641-b422-3d3813c53ec2.png"
+    ],
+    "alpha": true,
+    "prompt": "One standalone intact artifact sprite on genuine transparent background. FIRST IMAGE is the level's exact original artifact identity, silhouette and ornament logic to preserve. SECOND image is approved repainted first-level plate for coherent finish, THIRD is overall 2D UI style. Redraw FIRST artifact in same matte flat-color painted style: broad clean regions, simplified medium-weight decorative motifs, limited harmonious color palette retained from source, restrained broad edge shading, little brush marks. Keep specific object silhouette and color family. STRICT front orthographic camera, no three-quarter view or extra visible sides, upright and centered with 5% padding. Distinct levels must keep distinct original palettes and patterns; do not turn them all into same blue pattern. Level 3. Pale blue-green flattened glass/ceramic bottle with rounded finial stopper and bold deep teal curling wave/cloud pattern, retain wide round belly and narrow short neck. Stylized opaque art (interior fully opaque), only outside transparent. NO realistic glaze reflections, crackle, photograph, material noise, bevels, 3D highlights, ground shadow, props, text, UI, cracks or broken pieces. ONE object only, transparent outside, no checkerboard.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-2c23c98f-6ab3-4783-afe1-cb035f7ee86f.png"
+  },
+  {
+    "key": "level-4",
+    "refs": [
+      "D:/rev/projects/合一合/recreation/custom-levels/assets/level-004.png",
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-3a1f32b5-e447-4e12-91ab-7e9c27fed313.png",
+      "C:/Users/admin/AppData/Local/Temp/codex-clipboard-7941bf81-a796-4641-b422-3d3813c53ec2.png"
+    ],
+    "alpha": true,
+    "prompt": "One standalone intact artifact sprite on genuine transparent background. FIRST IMAGE is the level's exact original artifact identity, silhouette and ornament logic to preserve. SECOND image is approved repainted first-level plate for coherent finish, THIRD is overall 2D UI style. Redraw FIRST artifact in same matte flat-color painted style: broad clean regions, simplified medium-weight decorative motifs, limited harmonious color palette retained from source, restrained broad edge shading, little brush marks. Keep specific object silhouette and color family. STRICT front orthographic camera, no three-quarter view or extra visible sides, upright and centered with 5% padding. Distinct levels must keep distinct original palettes and patterns; do not turn them all into same blue pattern. Level 4. Graceful pale celadon pear-shaped bottle, short flared mouth, rounded belly, small central cloud medallion and rhythmic lotus petal band near base. Flat sage green painted shapes, no realistic embossed shading. NO realistic glaze reflections, crackle, photograph, material noise, bevels, 3D highlights, ground shadow, props, text, UI, cracks or broken pieces. ONE object only, transparent outside, no checkerboard.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-887b0667-9ba2-4447-9578-a2ef4206bdde.png"
+  },
+  {
+    "key": "level-5",
+    "refs": [
+      "D:/rev/projects/合一合/recreation/custom-levels/assets/level-005.png",
+      "C:/Users/admin/.codex/generated_images/01a17b54-509c-7d93-98b6-0765e0e39ebd/exec-3a1f32b5-e447-4e12-91ab-7e9c27fed313.png",
+      "C:/Users/admin/AppData/Local/Temp/codex-clipboard-7941bf81-a796-4641-b422-3d3813c53ec2.png"
+    ],
+    "alpha": true,
+    "prompt": "One standalone intact artifact sprite on genuine transparent background. FIRST IMAGE is the level's exact original artifact identity, silhouette and ornament logic to preserve. SECOND image is approved repainted first-level plate for coherent finish, THIRD is overall 2D UI style. Redraw FIRST artifact in same matte flat-color painted style: broad clean regions, simplified medium-weight decorative motifs, limited harmonious color palette retained from source, restrained broad edge shading, little brush marks. Keep specific object silhouette and color family. STRICT front orthographic camera, no three-quarter view or extra visible sides, upright and centered with 5% padding. Distinct levels must keep distinct original palettes and patterns; do not turn them all into same blue pattern. Level 5. Cream and charcoal black cylindrical penpot, large ivory peony and curling foliage on dark band. Strong broad black-cream contrast, flat painted ornament, never cobalt blue. NO realistic glaze reflections, crackle, photograph, material noise, bevels, 3D highlights, ground shadow, props, text, UI, cracks or broken pieces. ONE object only, transparent outside, no checkerboard.",
+    "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-51cc7771-049a-48f3-8d4f-fdc9c88cfc9e.png"
+  }
+]

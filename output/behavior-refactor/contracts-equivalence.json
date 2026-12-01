@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "moduleContracts": 112,
+  "checks": [
+    "all string/number/boolean/regexp literals per module",
+    "component UUIDs and serialized string keys",
+    "all public member accesses, object field and method keys",
+    "unchanged module IDs",
+    "deterministic registration manifest"
+  ]
+}

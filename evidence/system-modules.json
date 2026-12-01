@@ -1,0 +1,1401 @@
+[
+  {
+    "name": "chunks:///_virtual/debug-view-runtime-control.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 4365,
+    "end": 11985
+  },
+  {
+    "name": "chunks:///_virtual/internal",
+    "dependencies": [
+      "./debug-view-runtime-control.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 11986,
+    "end": 12124
+  },
+  {
+    "name": "chunks:///_virtual/AudioMgr.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 12912,
+    "end": 14402
+  },
+  {
+    "name": "chunks:///_virtual/base-layer.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./events.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 14403,
+    "end": 16108
+  },
+  {
+    "name": "chunks:///_virtual/base-panel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts",
+      "./platform.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 16109,
+    "end": 19458
+  },
+  {
+    "name": "chunks:///_virtual/bytedance.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 19459,
+    "end": 19707
+  },
+  {
+    "name": "chunks:///_virtual/CCCExtension.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./LevelRender.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 19708,
+    "end": 23622
+  },
+  {
+    "name": "chunks:///_virtual/common.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 23623,
+    "end": 26393
+  },
+  {
+    "name": "chunks:///_virtual/config.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 26394,
+    "end": 30942
+  },
+  {
+    "name": "chunks:///_virtual/config.mjs_cjs=&original=.js",
+    "dependencies": [
+      "./config.js",
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 30943,
+    "end": 31288
+  },
+  {
+    "name": "chunks:///_virtual/const.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 31289,
+    "end": 31775
+  },
+  {
+    "name": "chunks:///_virtual/env.ts",
+    "dependencies": [
+      "cc",
+      "./env"
+    ],
+    "source": "__APP__/game.js",
+    "start": 31776,
+    "end": 32481
+  },
+  {
+    "name": "chunks:///_virtual/events.ts",
+    "dependencies": [
+      "cc",
+      "./typed-event.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 32482,
+    "end": 33213
+  },
+  {
+    "name": "chunks:///_virtual/gameTicket.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./player-info.ts",
+      "./time.ts",
+      "./common.ts",
+      "./panel-manager.ts",
+      "./sound.ts",
+      "./moveIcon.ts",
+      "./http.ts",
+      "./toast.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 33214,
+    "end": 39352
+  },
+  {
+    "name": "chunks:///_virtual/global.ts",
+    "dependencies": [
+      "cc",
+      "./sound.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 39353,
+    "end": 39963
+  },
+  {
+    "name": "chunks:///_virtual/gm-base.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 39964,
+    "end": 40886
+  },
+  {
+    "name": "chunks:///_virtual/http.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts",
+      "./env.ts",
+      "./platform.ts",
+      "./toast.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 40887,
+    "end": 47983
+  },
+  {
+    "name": "chunks:///_virtual/layer-manager.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./mini-layer.ts",
+      "./base-layer.ts",
+      "./events.ts",
+      "./resources.ts",
+      "./typed-event.ts",
+      "./platform.ts",
+      "./common.ts",
+      "./toast.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 47984,
+    "end": 55846
+  },
+  {
+    "name": "chunks:///_virtual/level.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 55847,
+    "end": 90722
+  },
+  {
+    "name": "chunks:///_virtual/level.mjs_cjs=&original=.js",
+    "dependencies": [
+      "./level.js",
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 90723,
+    "end": 91065
+  },
+  {
+    "name": "chunks:///_virtual/LevelRender.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 91066,
+    "end": 93889
+  },
+  {
+    "name": "chunks:///_virtual/loading.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 93890,
+    "end": 95123
+  },
+  {
+    "name": "chunks:///_virtual/loadLayer.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./platform.ts",
+      "./env.ts",
+      "./layer-manager.ts",
+      "./base-layer.ts",
+      "./CCCExtension.ts",
+      "./user-data.ts",
+      "./common.ts",
+      "./resources.ts",
+      "./main.ts",
+      "./player-info.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 95124,
+    "end": 99989
+  },
+  {
+    "name": "chunks:///_virtual/main.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./layer-manager.ts",
+      "./env.ts",
+      "./user-data.ts",
+      "./common.ts",
+      "./platform.ts",
+      "./resources.ts",
+      "./loading.ts",
+      "./events.ts",
+      "./toolGmNode.ts",
+      "./newOneLine.ts",
+      "./player-info.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 99990,
+    "end": 106237
+  },
+  {
+    "name": "chunks:///_virtual/mainLayer.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-layer.ts",
+      "./panel-manager.ts",
+      "./layer-manager.ts",
+      "./player-info.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./resources.ts",
+      "./gameTicket.ts",
+      "./sound.ts",
+      "./user-data.ts",
+      "./common.ts",
+      "./main.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 106238,
+    "end": 109741
+  },
+  {
+    "name": "chunks:///_virtual/message.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 109742,
+    "end": 112918
+  },
+  {
+    "name": "chunks:///_virtual/message.mjs_cjs=&original=.js",
+    "dependencies": [
+      "./message.js",
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 112919,
+    "end": 113267
+  },
+  {
+    "name": "chunks:///_virtual/mini-layer.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-layer.ts",
+      "./gm-base.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 113268,
+    "end": 115233
+  },
+  {
+    "name": "chunks:///_virtual/modalPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 115234,
+    "end": 117176
+  },
+  {
+    "name": "chunks:///_virtual/moveIcon.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./tool.ts",
+      "./common.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 117177,
+    "end": 119504
+  },
+  {
+    "name": "chunks:///_virtual/newOneLine.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./player-info.ts",
+      "./platform.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 119505,
+    "end": 120878
+  },
+  {
+    "name": "chunks:///_virtual/panel-manager.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./events.ts",
+      "./base-panel.ts",
+      "./resources.ts",
+      "./common.ts",
+      "./platform.ts",
+      "./toast.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 120879,
+    "end": 128511
+  },
+  {
+    "name": "chunks:///_virtual/platform-const.ts",
+    "dependencies": [
+      "cc",
+      "./env.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 128512,
+    "end": 130419
+  },
+  {
+    "name": "chunks:///_virtual/platform.ts",
+    "dependencies": [
+      "cc",
+      "./wechat.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 130420,
+    "end": 130722
+  },
+  {
+    "name": "chunks:///_virtual/player-info.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./const.ts",
+      "./events.ts",
+      "./http.ts",
+      "./user-data.ts",
+      "./resources.ts",
+      "./common.ts",
+      "./utf8.ts",
+      "./platform.ts",
+      "./level.mjs_cjs=&original=.js",
+      "./env.ts",
+      "./toast.ts",
+      "./time.ts",
+      "./level.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 130723,
+    "end": 135956
+  },
+  {
+    "name": "chunks:///_virtual/player.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 135957,
+    "end": 144949
+  },
+  {
+    "name": "chunks:///_virtual/player.mjs_cjs=&original=.js",
+    "dependencies": [
+      "./player.js",
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 144950,
+    "end": 145295
+  },
+  {
+    "name": "chunks:///_virtual/prefab.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 145296,
+    "end": 145501
+  },
+  {
+    "name": "chunks:///_virtual/resources.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./env.ts",
+      "./platform-const.ts",
+      "./platform.ts",
+      "./common.ts",
+      "./user-data.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 145502,
+    "end": 153879
+  },
+  {
+    "name": "chunks:///_virtual/router.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 153880,
+    "end": 154085
+  },
+  {
+    "name": "chunks:///_virtual/sound.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./const.ts",
+      "./events.ts",
+      "./user-data.ts",
+      "./resources.ts",
+      "./AudioMgr.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 154086,
+    "end": 158344
+  },
+  {
+    "name": "chunks:///_virtual/start-scene",
+    "dependencies": [
+      "./AudioMgr.ts",
+      "./common.ts",
+      "./const.ts",
+      "./env.ts",
+      "./events.ts",
+      "./typed-event.ts",
+      "./CCCExtension.ts",
+      "./LevelRender.ts",
+      "./http.ts",
+      "./router.ts",
+      "./bytedance.ts",
+      "./platform-const.ts",
+      "./platform.ts",
+      "./tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js",
+      "./web.ts",
+      "./wechat-ad.ts",
+      "./wechat.ts",
+      "./resources.ts",
+      "./sound.ts",
+      "./time.ts",
+      "./toast.ts",
+      "./tool.ts",
+      "./user-data.ts",
+      "./utf8.ts",
+      "./base-layer.ts",
+      "./base-panel.ts",
+      "./switch-button.ts",
+      "./video-button.ts",
+      "./mini-layer.ts",
+      "./prefab.ts",
+      "./global.ts",
+      "./gm-base.ts",
+      "./loadLayer.ts",
+      "./mainLayer.ts",
+      "./layer-manager.ts",
+      "./panel-manager.ts",
+      "./modalPanel.ts",
+      "./player-info.ts",
+      "./config.mjs_cjs=&original=.js",
+      "./level.mjs_cjs=&original=.js",
+      "./message.mjs_cjs=&original=.js",
+      "./player.mjs_cjs=&original=.js",
+      "./loading.ts",
+      "./main.ts",
+      "./newOneLine.ts",
+      "./toolGmNode.ts",
+      "./gameTicket.ts",
+      "./moveIcon.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 158345,
+    "end": 159570
+  },
+  {
+    "name": "chunks:///_virtual/switch-button.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 159571,
+    "end": 161317
+  },
+  {
+    "name": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 161318,
+    "end": 242716
+  },
+  {
+    "name": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js",
+    "dependencies": [
+      "./tdanalytics.mg.cocoscreator.min.js",
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 242717,
+    "end": 243137
+  },
+  {
+    "name": "chunks:///_virtual/time.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./typed-event.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 243138,
+    "end": 246000
+  },
+  {
+    "name": "chunks:///_virtual/toast.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./resources.ts",
+      "./tool.ts",
+      "./common.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 246001,
+    "end": 248063
+  },
+  {
+    "name": "chunks:///_virtual/tool.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 248064,
+    "end": 251455
+  },
+  {
+    "name": "chunks:///_virtual/toolGmNode.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./player-info.ts",
+      "./toast.ts",
+      "./common.ts",
+      "./events.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 251456,
+    "end": 255057
+  },
+  {
+    "name": "chunks:///_virtual/typed-event.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 255058,
+    "end": 255953
+  },
+  {
+    "name": "chunks:///_virtual/user-data.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts",
+      "./env.ts",
+      "./events.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./wechat-ad.ts",
+      "./time.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 255954,
+    "end": 262032
+  },
+  {
+    "name": "chunks:///_virtual/utf8.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 262033,
+    "end": 263812
+  },
+  {
+    "name": "chunks:///_virtual/video-button.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./wechat-ad.ts",
+      "./platform.ts",
+      "./env.ts",
+      "./common.ts",
+      "./platform-const.ts",
+      "./toast.ts",
+      "./user-data.ts",
+      "./player-info.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 263813,
+    "end": 267627
+  },
+  {
+    "name": "chunks:///_virtual/web.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 267628,
+    "end": 267858
+  },
+  {
+    "name": "chunks:///_virtual/wechat-ad.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "__APP__/game.js",
+    "start": 267859,
+    "end": 268599
+  },
+  {
+    "name": "chunks:///_virtual/wechat.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts",
+      "./const.ts",
+      "./env.ts",
+      "./events.ts",
+      "./user-data.ts",
+      "./platform-const.ts",
+      "./wechat-ad.ts",
+      "./toast.ts",
+      "./http.ts",
+      "./time.ts"
+    ],
+    "source": "__APP__/game.js",
+    "start": 268600,
+    "end": 283024
+  },
+  {
+    "name": "chunks:///_virtual/remote",
+    "dependencies": [],
+    "source": "__APP__/game.js",
+    "start": 2267933,
+    "end": 2268021
+  },
+  {
+    "name": "chunks:///_virtual/aspromise.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2268565,
+    "end": 2269134
+  },
+  {
+    "name": "chunks:///_virtual/base64.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2269135,
+    "end": 2270618
+  },
+  {
+    "name": "chunks:///_virtual/cjs-loader.mjs",
+    "dependencies": [],
+    "source": "__APP__/game.js",
+    "start": 2270619,
+    "end": 2272501
+  },
+  {
+    "name": "chunks:///_virtual/env",
+    "dependencies": [],
+    "source": "__APP__/game.js",
+    "start": 2272502,
+    "end": 2272611
+  },
+  {
+    "name": "chunks:///_virtual/eventemitter.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2272612,
+    "end": 2273443
+  },
+  {
+    "name": "chunks:///_virtual/float.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2273444,
+    "end": 2276848
+  },
+  {
+    "name": "chunks:///_virtual/index-minimal.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./writer.js",
+      "./writer_buffer.js",
+      "./reader.js",
+      "./reader_buffer.js",
+      "./minimal2.js",
+      "./rpc.js",
+      "./roots.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2276849,
+    "end": 2278052
+  },
+  {
+    "name": "chunks:///_virtual/index.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2278053,
+    "end": 2289949
+  },
+  {
+    "name": "chunks:///_virtual/longbits.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2289950,
+    "end": 2291957
+  },
+  {
+    "name": "chunks:///_virtual/minimal.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./index-minimal.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2291958,
+    "end": 2292321
+  },
+  {
+    "name": "chunks:///_virtual/minimal2.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./aspromise.js",
+      "./base64.js",
+      "./eventemitter.js",
+      "./float.js",
+      "./utf8.js",
+      "./pool.js",
+      "./longbits.js",
+      "./index.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2292322,
+    "end": 2296690
+  },
+  {
+    "name": "chunks:///_virtual/pool.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2296691,
+    "end": 2297095
+  },
+  {
+    "name": "chunks:///_virtual/reader_buffer.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./reader.js",
+      "./minimal2.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2297096,
+    "end": 2298088
+  },
+  {
+    "name": "chunks:///_virtual/reader.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal2.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2298089,
+    "end": 2307675
+  },
+  {
+    "name": "chunks:///_virtual/rollupPluginModLoBabelHelpers.js",
+    "dependencies": [],
+    "source": "__APP__/game.js",
+    "start": 2307676,
+    "end": 2312231
+  },
+  {
+    "name": "chunks:///_virtual/roots.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2312232,
+    "end": 2312494
+  },
+  {
+    "name": "chunks:///_virtual/rpc.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./service.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2312495,
+    "end": 2312836
+  },
+  {
+    "name": "chunks:///_virtual/service.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal2.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2312837,
+    "end": 2314219
+  },
+  {
+    "name": "chunks:///_virtual/utf8.js",
+    "dependencies": [
+      "./cjs-loader.mjs"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2314220,
+    "end": 2315855
+  },
+  {
+    "name": "chunks:///_virtual/writer_buffer.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./writer.js",
+      "./minimal2.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2315856,
+    "end": 2317139
+  },
+  {
+    "name": "chunks:///_virtual/writer.js",
+    "dependencies": [
+      "./cjs-loader.mjs",
+      "./minimal2.js"
+    ],
+    "source": "__APP__/game.js",
+    "start": 2317140,
+    "end": 2323946
+  },
+  {
+    "name": "chunks:///_virtual/addTimePanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./sound.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./user-data.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 1443,
+    "end": 3058
+  },
+  {
+    "name": "chunks:///_virtual/animCallBack.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 3059,
+    "end": 3767
+  },
+  {
+    "name": "chunks:///_virtual/developPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./panel-manager.ts",
+      "./common.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 3768,
+    "end": 5460
+  },
+  {
+    "name": "chunks:///_virtual/game.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./mini-layer.ts",
+      "./panel-manager.ts",
+      "./events.ts",
+      "./layer-manager.ts",
+      "./gameMap.ts",
+      "./common.ts",
+      "./player-info.ts",
+      "./resources.ts",
+      "./toast.ts",
+      "./tool.ts",
+      "./env.ts",
+      "./gameInfo.ts",
+      "./sound.ts",
+      "./mergeParticle.ts",
+      "./main.ts",
+      "./user-data.ts",
+      "./moveIcon.ts",
+      "./httpMsg.ts",
+      "./platform.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 5461,
+    "end": 17921
+  },
+  {
+    "name": "chunks:///_virtual/gameGuide.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 17922,
+    "end": 22511
+  },
+  {
+    "name": "chunks:///_virtual/gameInfo.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./platform.ts",
+      "./user-data.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 22512,
+    "end": 23588
+  },
+  {
+    "name": "chunks:///_virtual/gameItem.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./gamePiecePolygon.ts",
+      "./PolygonSprite.ts",
+      "./PolygonSpriteAssembler.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 23589,
+    "end": 29214
+  },
+  {
+    "name": "chunks:///_virtual/gameLvl.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 29215,
+    "end": 30740
+  },
+  {
+    "name": "chunks:///_virtual/gameMap.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./gameItem.ts",
+      "./tool.ts",
+      "./gamePosition.ts",
+      "./gamePiecePolygon.ts",
+      "./gameLvl.ts",
+      "./common.ts",
+      "./game.ts",
+      "./gameTime.ts",
+      "./gameInfo.ts",
+      "./player-info.ts",
+      "./main.ts",
+      "./sound.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./LevelRender.ts",
+      "./PolygonSprite.ts",
+      "./pieceGroup.ts",
+      "./gameGuide.ts",
+      "./toast.ts",
+      "./user-data.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 30741,
+    "end": 62867
+  },
+  {
+    "name": "chunks:///_virtual/gamePiecePolygon.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./pieceHolePartition.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 62868,
+    "end": 76362
+  },
+  {
+    "name": "chunks:///_virtual/gamePosition.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 76363,
+    "end": 79101
+  },
+  {
+    "name": "chunks:///_virtual/gameTime.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./gameInfo.ts",
+      "./game.ts",
+      "./player-info.ts",
+      "./user-data.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 79102,
+    "end": 81148
+  },
+  {
+    "name": "chunks:///_virtual/getEnergyPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./gameInfo.ts",
+      "./player-info.ts",
+      "./httpMsg.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 81149,
+    "end": 83261
+  },
+  {
+    "name": "chunks:///_virtual/getPropPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./gameInfo.ts",
+      "./player-info.ts",
+      "./httpMsg.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 83262,
+    "end": 85747
+  },
+  {
+    "name": "chunks:///_virtual/GPRoundBoxAssembler.ts",
+    "dependencies": [
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 85748,
+    "end": 89177
+  },
+  {
+    "name": "chunks:///_virtual/GPRoundBoxSprite.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./GPRoundBoxAssembler.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 89178,
+    "end": 92941
+  },
+  {
+    "name": "chunks:///_virtual/httpMsg.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts",
+      null,
+      "./http.ts",
+      "./platform.ts",
+      "./toast.ts",
+      "./user-data.ts",
+      "./player-info.ts",
+      "./level.mjs_cjs=&original=.js",
+      "./player.mjs_cjs=&original=.js",
+      "./level.js",
+      "./player.js"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 92942,
+    "end": 96659
+  },
+  {
+    "name": "chunks:///_virtual/ListView.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 96660,
+    "end": 105857
+  },
+  {
+    "name": "chunks:///_virtual/losePanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./player-info.ts",
+      "./gameInfo.ts",
+      "./gm-base.ts",
+      "./gameTicket.ts",
+      "./resources.ts",
+      "./common.ts",
+      "./user-data.ts",
+      "./sound.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 105858,
+    "end": 109889
+  },
+  {
+    "name": "chunks:///_virtual/mergeParticle.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./common.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 109890,
+    "end": 111169
+  },
+  {
+    "name": "chunks:///_virtual/pieceGroup.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./tool.ts",
+      "./game.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 111170,
+    "end": 114661
+  },
+  {
+    "name": "chunks:///_virtual/pieceHolePartition.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 114662,
+    "end": 129850
+  },
+  {
+    "name": "chunks:///_virtual/PolygonSprite.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./PolygonSpriteAssembler.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 129851,
+    "end": 135562
+  },
+  {
+    "name": "chunks:///_virtual/PolygonSpriteAssembler.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 135563,
+    "end": 139988
+  },
+  {
+    "name": "chunks:///_virtual/remoteSpritFrame.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./resources.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 139989,
+    "end": 142440
+  },
+  {
+    "name": "chunks:///_virtual/Script_bundle",
+    "dependencies": [
+      "./GPRoundBoxAssembler.ts",
+      "./GPRoundBoxSprite.ts",
+      "./ListView.ts",
+      "./PolygonSprite.ts",
+      "./PolygonSpriteAssembler.ts",
+      "./animCallBack.ts",
+      "./httpMsg.ts",
+      "./remoteSpritFrame.ts",
+      "./game.ts",
+      "./gameGuide.ts",
+      "./gameInfo.ts",
+      "./gameItem.ts",
+      "./gameLvl.ts",
+      "./gameMap.ts",
+      "./gamePiecePolygon.ts",
+      "./gamePosition.ts",
+      "./gameTime.ts",
+      "./mergeParticle.ts",
+      "./pieceGroup.ts",
+      "./pieceHolePartition.ts",
+      "./touchRoadTip.ts",
+      "./addTimePanel.ts",
+      "./developPanel.ts",
+      "./getEnergyPanel.ts",
+      "./getPropPanel.ts",
+      "./losePanel.ts",
+      "./settingPanel.ts",
+      "./sidebarPanel.ts",
+      "./transitionPanel.ts",
+      "./winPanel.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 142441,
+    "end": 143286
+  },
+  {
+    "name": "chunks:///_virtual/settingPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./switch-button.ts",
+      "./env.ts",
+      "./user-data.ts",
+      "./events.ts",
+      "./panel-manager.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 143287,
+    "end": 147739
+  },
+  {
+    "name": "chunks:///_virtual/sidebarPanel.ts",
+    "dependencies": [
+      null,
+      "cc",
+      "./base-panel.ts",
+      "./platform.ts",
+      "./platform-const.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 147740,
+    "end": 148637
+  },
+  {
+    "name": "chunks:///_virtual/touchRoadTip.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 148638,
+    "end": 150805
+  },
+  {
+    "name": "chunks:///_virtual/transitionPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./gameLvl.ts",
+      "./common.ts",
+      "./animCallBack.ts",
+      "./tool.ts",
+      "./player-info.ts",
+      "./sound.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 150806,
+    "end": 155779
+  },
+  {
+    "name": "chunks:///_virtual/winPanel.ts",
+    "dependencies": [
+      "./rollupPluginModLoBabelHelpers.js",
+      "cc",
+      "./base-panel.ts",
+      "./platform.ts",
+      "./platform-const.ts",
+      "./gm-base.ts",
+      "./user-data.ts",
+      "./player-info.ts",
+      "./gameInfo.ts",
+      "./gameTicket.ts",
+      "./resources.ts",
+      "./gameLvl.ts",
+      "./common.ts",
+      "./events.ts",
+      "./sound.ts"
+    ],
+    "source": "_subpackages_Script_bundle_/subpackages/Script_bundle/game.js",
+    "start": 155780,
+    "end": 161077
+  }
+]

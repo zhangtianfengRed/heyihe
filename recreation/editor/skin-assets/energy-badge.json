@@ -1,0 +1,8 @@
+{
+  "key": "energy-badge",
+  "alpha": true,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png",
+  "prompt": "Generate ONE isolated horizontal WHITE rounded pill ENERGY BADGE, aspect240:78, matching the approved reference upper-right health/energy control. Large warm coral red HEART emblem overlapping the left end, thick white rim, gentle subtle shadow, clean opaque white pill body. Leave the right65% white area totally EMPTY for runtime 5/5 text. NO plus button, no numbers, no words, no other UI, no scene. Genuine transparent alpha outside, 5% padding, polished bright cheerful casual-game style.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-c599ebc3-3b05-4553-ae3f-7008b85ef174.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/energy-badge.png"
+}

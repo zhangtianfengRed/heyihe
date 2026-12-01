@@ -1,0 +1,19 @@
+{
+  "checked": 124,
+  "levels": 105,
+  "firstBundles": [
+    "level-catalog",
+    "workshop-ui",
+    "level-001"
+  ],
+  "stats": {
+    "imageEntries": 0,
+    "imageUsers": 0,
+    "mountedBundles": 6
+  },
+  "assetSamples": [
+    17,
+    17,
+    17
+  ]
+}

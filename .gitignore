@@ -1,0 +1,14 @@
+dist/
+.build-cache/
+.local-secrets/
+*.credentials.dpapi
+node_modules/
+.env
+.env.*
+!.env.example
+*.apk
+recreation/android-preview/build/
+*.keystore
+*.jks
+*.p12
+*.pfx

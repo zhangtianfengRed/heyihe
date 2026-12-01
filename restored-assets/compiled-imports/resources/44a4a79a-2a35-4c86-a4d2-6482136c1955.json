@@ -1,0 +1,106 @@
+[
+  1,
+  [
+    "a6ZLhkV6hMdZ1FQtULkIHC"
+  ],
+  [
+    "_effectAsset"
+  ],
+  [
+    [
+      "cc.Material",
+      [
+        "_name",
+        "_states",
+        "_defines",
+        "_props"
+      ],
+      0,
+      12
+    ],
+    [
+      "cc.EffectAsset",
+      [
+        "_name",
+        "shaders",
+        "techniques"
+      ],
+      0
+    ]
+  ],
+  [
+    [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      4
+    ]
+  ],
+  [
+    [
+      0,
+      "outer-glow-shadow",
+      [
+        {
+          "rasterizerState": {},
+          "depthStencilState": {},
+          "blendState": {
+            "targets": [
+              {}
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "USE_TEXTURE": true
+        }
+      ],
+      [
+        [
+          [
+            {
+              "glowRadius": 26,
+              "glowStrength": 1,
+              "glowFalloff": 1
+            },
+            "glowColor",
+            8,
+            [
+              4,
+              4278190080
+            ],
+            "glowSpriteSize",
+            8,
+            [
+              0,
+              720,
+              1000
+            ]
+          ]
+        ],
+        11
+      ]
+    ]
+  ],
+  0,
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

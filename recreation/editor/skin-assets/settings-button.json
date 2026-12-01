@@ -1,0 +1,8 @@
+{
+  "key": "settings-button",
+  "alpha": true,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png",
+  "prompt": "Generate ONE isolated small CYAN rounded-square SETTINGS BUTTON matching the approved reference upper-left gear button. Thick white perimeter, darker turquoise lower edge and restrained top highlight, ONE bold white gear icon centered. No text or numbers, no background, no other UI. Genuine transparent alpha outside. Nearly square shape, 8% padding, polished casual-game 2D UI, white gear clearly readable when rendered at about78x86 logical units. No metal, no photorealistic object or ornate decoration.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-cbc0e128-a0c2-45f2-aec3-230f8e1f54b4.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/settings-button.png"
+}

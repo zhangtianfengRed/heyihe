@@ -1,0 +1,55 @@
+/sdcard/Android/data/com.ss.android.ugc.aweme/files:
+total 4236
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-10-25 01:56 Download
+-rw-rw---- 1 u0_a359 ext_data_rw  136741 2026-10-24 02:27 03.png
+-rw-rw---- 1 u0_a359 ext_data_rw  136741 2026-10-24 02:27 02.png
+-rw-rw---- 1 u0_a359 ext_data_rw  136741 2026-10-24 02:27 01.png
+drwxrws--- 5 u0_a359 ext_data_rw    3452 2026-10-24 01:40 amap
+-rw-rw---- 1 u0_a359 ext_data_rw 3071255 2026-09-25 16:33 live_core.bin
+-rw-rw---- 1 u0_a359 ext_data_rw  815657 2026-09-22 23:17 17118454518202151268767174196184161145213.vesf
+-rw-rw---- 1 u0_a359 ext_data_rw      88 2026-09-22 23:17 17118454518202151268767174196184161145213.vesf.meta
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-20 20:55 vs_video_offline
+-rw-rw---- 1 u0_a359 ext_data_rw       0 2026-09-18 13:07 develop.flag
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-18 02:15 dumpCrashFileDir
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-18 02:15 dumpLiveCrashFileDir
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-18 02:13 webofflinex
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-18 02:13 monitor
+drwxrws--- 2 u0_a359 ext_data_rw    3452 2026-09-18 02:13 monitor_data_switch
+
+/sdcard/Android/data/com.ss.android.ugc.aweme/cache:
+total 560
+drwxrws---   2 u0_a359 ext_data_rw  20480 2026-10-26 02:32 7527fa56685504e4d72ee66b60c7f0b9
+drwxrws--- 102 u0_a359 ext_data_rw   8192 2026-10-26 02:13 musicPack
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-10-26 00:58 220b2cad7e7edd2937a7b82d1624b1f5
+drwxrws---   2 u0_a359 ext_data_rw   4096 2026-10-25 01:57 tmpimages
+-rw-rw----   1 u0_a359 ext_data_rw 438139 2026-10-24 18:51 02
+-rw-rw----   1 u0_a359 ext_data_rw   2305 2026-10-22 16:30 bmf.gl.sharp_oes.1.2
+-rw-rw----   1 u0_a359 ext_data_rw   2137 2026-10-22 16:30 bmf.gl.sharp.1.2
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-10-18 22:55 sharetmp
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-10-16 02:45 TT
+-rw-rw----   1 u0_a359 ext_data_rw   2567 2026-10-14 10:55 0a614df6fdf81b11df07a93d647183a1d00307a926af1f15f00508e257afab33
+-rw-rw----   1 u0_a359 ext_data_rw   2634 2026-10-14 10:55 a5e8ab836ff94501e946b9e1999b13b4228b05e821e0cde91cd78a3cb585c2ee
+-rw-rw----   1 u0_a359 ext_data_rw   3545 2026-10-14 10:55 e345be895adaa93cad733e44edccf60a0802747693d1c3c7589e2115b47bce80
+-rw-rw----   1 u0_a359 ext_data_rw   3629 2026-10-14 10:55 ab720ac7cd84ebc3cf32ee5157618765b1ae450430e50278497b9d78132581be
+-rw-rw----   1 u0_a359 ext_data_rw   2752 2026-10-14 10:55 aeead65319710c648e2ea5181e3c5f94fa6e018d49b417f32d6f14ee9b50aa69
+-rw-rw----   1 u0_a359 ext_data_rw   3025 2026-10-14 10:55 a18f36b55eb13b280561ae77977ac1f6cb08677817527cd19ffd28b4e2bdd5fb
+-rw-rw----   1 u0_a359 ext_data_rw   3939 2026-10-14 10:55 aa3d07ece1ada13f70f0ebe3df7a3f572efdb5883cb276164ae145198e742584
+-rw-rw----   1 u0_a359 ext_data_rw   2516 2026-10-14 10:55 8b64c394cb1febde4861637f84a96868c918cdbb10a75a6756835592bbc3a9b6
+-rw-rw----   1 u0_a359 ext_data_rw   2990 2026-10-14 10:55 56959e278efb413978909be51bc98777835f322dbc62ae0828d6974b21ecfbab
+drwxrws---   4 u0_a359 ext_data_rw   3452 2026-10-05 21:44 lyrics
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-10-05 01:11 StarkContainer
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-10-04 00:39 theme
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-10-02 12:36 share
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-30 23:48 profileHeader
+drwxrws---  18 u0_a359 ext_data_rw   3452 2026-09-30 17:50 picture
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-09-25 16:12 live
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-25 16:12 audio_metrics
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-22 21:56 backtrack
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-22 21:35 head
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-09-21 23:15 video
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-21 20:18 hashedimages
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-21 20:18 jarvis-deliver
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-21 20:18 config_live
+drwxrws---   3 u0_a359 ext_data_rw   3452 2026-09-21 20:18 src
+drwxrws---   2 u0_a359 ext_data_rw   3452 2026-09-21 20:18 log_live
+drwxrws---   4 u0_a359 ext_data_rw   3452 2026-09-21 19:02 bdp

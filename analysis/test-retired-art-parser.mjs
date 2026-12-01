@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {installRetiredArtLoader} from '../recreation/editor/retired-art-loader.js';
+import {retiredArt} from '../recreation/editor/retired-art-policy.js';
+let downloaded=0,parsed=0;
+const cc={assetManager:{downloader:{_downloaders:{'.png':(url,options,done)=>{downloaded++;done(null,'ttfile://cached/normal.png');}},register(type,handler){this._downloaders[type]=handler;}},parser:{_parsers:{'.png':(file,options,done)=>{parsed++;assert.equal(file.startsWith('ttfile://'),true);done(null,{image:file});}},register(type,handler){this._parsers[type]=handler;}}}};
+globalThis.document={createElement:type=>{assert.equal(type,'canvas');return {width:0,height:0};}};
+installRetiredArtLoader(cc);const handler=cc.assetManager.downloader._downloaders['.png'];installRetiredArtLoader(cc);assert.equal(handler,cc.assetManager.downloader._downloaders['.png']);
+const load=url=>new Promise((resolve,reject)=>handler(url,{},(error,file)=>error?reject(error):cc.assetManager.parser._parsers['.png'](file,{},(error,image)=>error?reject(error):resolve(image))));
+const [uuid,size]=Object.entries(retiredArt)[0];const image=await load('https://assets.test/v1/original/remote/native/aa/'+uuid+'.version.png');assert.equal(image.width,size[0]);assert.equal(image.height,size[1]);assert.equal(downloaded,0);assert.equal(parsed,0);
+assert.deepEqual(await load('https://assets.test/ordinary.png'),{image:'ttfile://cached/normal.png'});assert.equal(downloaded,1);assert.equal(parsed,1);
+delete globalThis.document;
+console.log('PASS: decoded retired art bypasses native string-path parser; normal PNG retains native download and parse pipeline; repeated installation is safe');

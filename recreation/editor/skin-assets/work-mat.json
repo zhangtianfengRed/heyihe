@@ -1,0 +1,8 @@
+{
+  "key": "work-mat",
+  "alpha": true,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png",
+  "prompt": "Generate ONE isolated production UI asset: the PALE WARM IVORY rectangular repair WORK MAT from the reference, with very gently rounded corners and a fine simple cream sewn/soft rim, completely EMPTY interior. Tall aspect ratio 700:1200, fills most of canvas with 2% padding, genuine transparent alpha OUTSIDE the mat only; fully opaque ivory inside. NO fragments, text, icons, wooden background or tools. Clean extremely subtle fine diagonal paper/linen texture, not photorealistic fabric weave. Keep edge almost flush, no thick 3D rim or large shadow. It is a flat 2D UI background that must stretch to fit an existing 700x1200 logical play region. ONE mat only.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-94db2abd-f085-4c46-b7b3-982ef17fa48f.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/work-mat.png"
+}

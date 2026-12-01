@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {createResourceLoader} from '../recreation/editor/resource-loader.js';
+import {ResourceCache} from '../recreation/editor/resource-cache.js';
+let loads=0,destroyed=0,fail=false;
+const cc={JsonAsset:class{},ImageAsset:class{},assetManager:{loadBundle(url,done){done(null,{load(path,type,callback){loads++;if(fail){fail=false;callback(Error('retry'));return;}const asset={json:{level:1},data:{width:100},refs:0,addRef(){this.refs++;},decRef(){if(--this.refs===0)destroyed++;}};setTimeout(()=>callback(null,asset),0);}});}}};
+const loader=createResourceLoader(cc,{manifest:{'/a.png':{bundle:'images',path:'a'},'/levels':{bundle:'config',path:'levels'}},bundleOrigin:'https://example.test/v1/bundles/'});
+const [a,b]=await Promise.all([loader.acquireImage('/a.png'),loader.acquireImage('/a.png')]);
+assert.equal(loads,1);assert.equal(loader.stats().imageUsers,2);a.release();a.release();assert.equal(destroyed,0);b.release();assert.equal(destroyed,1);assert.equal(loader.stats().imageEntries,0);
+for(let i=0;i<100;i++){const lease=await loader.acquireImage('/a.png');lease.release();}assert.equal(loader.stats().imageEntries,0);assert.equal(destroyed,101);
+assert.deepEqual(await loader.json('/levels'),{level:1});assert.equal(destroyed,102);
+fail=true;await assert.rejects(loader.acquireImage('/a.png'));const retry=await loader.acquireImage('/a.png');retry.release();assert.equal(loader.stats().imageUsers,0);
+let disposed=0;const cache=new ResourceCache(3,()=>disposed++),owner={};cache.set(0,{});cache.pin(owner,0);
+for(let i=1;i<=100;i++)cache.set(i,{});
+assert.equal(cache.stats().entries,3);assert(cache.get(0));assert.equal(disposed,98);
+cache.pin(owner,100);cache.set(101,{});cache.set(102,{});assert(!cache.get(0));cache.unpin(owner);assert.equal(cache.stats().entries,3);
+console.log('PASS: concurrent image deduplication, release ownership, 100 reopen cycles, JSON release, failed-load retry, bounded cache with live owners');

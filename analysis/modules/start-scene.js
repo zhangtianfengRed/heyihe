@@ -1,0 +1,6 @@
+System.register("chunks:///_virtual/start-scene", ["./AudioMgr.ts", "./common.ts", "./const.ts", "./env.ts", "./events.ts", "./typed-event.ts", "./CCCExtension.ts", "./LevelRender.ts", "./http.ts", "./router.ts", "./bytedance.ts", "./platform-const.ts", "./platform.ts", "./tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js", "./web.ts", "./wechat-ad.ts", "./wechat.ts", "./resources.ts", "./sound.ts", "./time.ts", "./toast.ts", "./tool.ts", "./user-data.ts", "./utf8.ts", "./base-layer.ts", "./base-panel.ts", "./switch-button.ts", "./video-button.ts", "./mini-layer.ts", "./prefab.ts", "./global.ts", "./gm-base.ts", "./loadLayer.ts", "./mainLayer.ts", "./layer-manager.ts", "./panel-manager.ts", "./modalPanel.ts", "./player-info.ts", "./config.mjs_cjs=&original=.js", "./level.mjs_cjs=&original=.js", "./message.mjs_cjs=&original=.js", "./player.mjs_cjs=&original=.js", "./loading.ts", "./main.ts", "./newOneLine.ts", "./toolGmNode.ts", "./gameTicket.ts", "./moveIcon.ts"], function () {
+  return {
+    setters: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+    execute: function () {}
+  };
+});

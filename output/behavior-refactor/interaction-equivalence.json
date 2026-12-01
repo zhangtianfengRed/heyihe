@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "comparisons": 83,
+  "covers": [
+    "fragment transforms/hit/bounds",
+    "scatter and clamp",
+    "snap boundaries",
+    "multi-group merge and progress",
+    "hint neighbor ordering",
+    "async success/rejection/finally",
+    "merged async forwarders: Promise behavior and side-effect order"
+  ]
+}

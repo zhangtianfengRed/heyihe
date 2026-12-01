@@ -1,0 +1,106 @@
+[
+  {
+    "levels": {
+      "entries": 1,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 17,
+      "imageUsers": 17,
+      "mountedBundles": 3
+    },
+    "gpuTextureBytes": 118479072
+  },
+  {
+    "levels": {
+      "entries": 2,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 18,
+      "imageUsers": 18,
+      "mountedBundles": 4
+    },
+    "gpuTextureBytes": 124776536
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 5
+    },
+    "gpuTextureBytes": 131070236
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 6
+    },
+    "gpuTextureBytes": 131093312
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 6
+    },
+    "gpuTextureBytes": 131073092
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 6
+    },
+    "gpuTextureBytes": 131065692
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 6
+    },
+    "gpuTextureBytes": 131062836
+  },
+  {
+    "levels": {
+      "entries": 3,
+      "pinned": 0,
+      "limit": 3
+    },
+    "images": {
+      "imageEntries": 19,
+      "imageUsers": 19,
+      "mountedBundles": 6
+    },
+    "gpuTextureBytes": 131066600
+  }
+]

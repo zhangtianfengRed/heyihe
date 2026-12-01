@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "block": 6,
+      "holes": 0,
+      "pieces": 6,
+      "area": 230400
+    },
+    {
+      "block": 6,
+      "holes": 1,
+      "pieces": 6,
+      "area": 220400
+    },
+    {
+      "block": 20,
+      "holes": 0,
+      "pieces": 20,
+      "area": 230400
+    },
+    {
+      "block": 20,
+      "holes": 1,
+      "pieces": 20,
+      "area": 220400
+    },
+    {
+      "block": 60,
+      "holes": 0,
+      "pieces": 60,
+      "area": 230400
+    },
+    {
+      "block": 60,
+      "holes": 1,
+      "pieces": 60,
+      "area": 220400
+    }
+  ],
+  "invalidPayloadsRejected": 6
+}

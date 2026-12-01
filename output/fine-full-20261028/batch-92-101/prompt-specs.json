@@ -1,0 +1,53 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "fine-level-062.png",
+  "shapeReferences": {
+    "97": "fine-level-077.png",
+    "100": "fine-level-040.png",
+    "101": "fine-level-040.png"
+  },
+  "subjects": [
+    [
+      92,
+      "covered flared bowl on a small foot, domed lid with low knob, muted indigo and ivory, round coin medallions with solid ivory square centers, delicate curling leafy vines, fine differentiated narrow border bands"
+    ],
+    [
+      93,
+      "wide round-bellied short-neck stoppered bottle, pale mint body and deep emerald teal ornament, slender lotus petals with visible veins and fine curling clouds, narrow varied bands. Green colors only, not blue"
+    ],
+    [
+      94,
+      "round tripod ceramic incense jar with domed lid and small lotus knob, sage green dark green and ivory, interlaced ribbon flower knots, slender fine floral tendrils, thin leaves and delicate border bands"
+    ],
+    [
+      95,
+      "low rounded oval lidded ceramic box, charcoal and ivory honeysuckle vines with fine internal leaves, refined small blossoms and key fret borders"
+    ],
+    [
+      96,
+      "flattened wide round wall vase with short neck and flared mouth, muted indigo on ivory, two cranes with thin feather divisions and curling clouds amidst fine leafy stems, narrow diamond and wave bands"
+    ],
+    [
+      97,
+      "low square rounded-corner lidded ceramic box, muted indigo on warm ivory, many thin curling wave contours and small clouds, fine leafy accents and narrow contrasting bands"
+    ],
+    [
+      98,
+      "tall slightly tapered open glass-style beaker, amber ochre and ivory four-petal blossoms on slender branching leafy stems with delicate leaf veins, fine different border bands. Opaque matte illustration not transparent glass"
+    ],
+    [
+      99,
+      "round ceramic plate straight face-on, terracotta red on ivory, elegant medallion flower with finely divided layered petals at center, fine scrolling flower vines and narrow key fret and leaf rim bands"
+    ],
+    [
+      100,
+      "low kidney-shaped ceramic pillow with curved concave top, terracotta red on warm ivory, banana leaf clusters with fine leaf veins and curling clouds, fine stems and narrow differentiated bands"
+    ],
+    [
+      101,
+      "low kidney-shaped ceramic pillow with curved concave top, muted indigo on warm ivory, two butterflies with fine wing divisions, slender flowering vines with visible leaf veins and narrow different border bands"
+    ]
+  ],
+  "tail": ". Match the reference's MATTE HAND-PAINTED GOUACHE CASUAL GAME ART, subtle brushed pigment and slightly imperfect thin lines and uneven silhouette. Refined smaller motifs and thin internal divisions for puzzle recognition, no huge solid blobs. Two small hard-edged shade patches only. NO smooth glaze, shine, specular reflections, photorealism, 3D render or mechanically perfect vector shapes. Entire intact artifact front-on centered fully visible with transparent margin. Genuine transparent alpha directly outside precise silhouette, NO colored halo, glow, atmosphere, shadow, ground, props or text.",
+  "fix95": "Preserve exact oval lidded box silhouette, proportions and CLEAN transparent cutout. Repaint with charcoal black and ivory honeysuckle vines, delicate small blossoms and finely veined curling leaves, narrow key fret rim and small differentiated borders. Matte hand-painted gouache casual game art, slightly uneven thin strokes with gently brushed pigment, no glossy gradients or specular shine, no 3D material or vector perfection. Entire object opaque. Keep alpha fully transparent immediately outside silhouette, no background glow, halo, lighting, shadows or props. One whole intact object centered with transparent margin."
+}

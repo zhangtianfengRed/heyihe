@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const {install}=require('../recreation/minigame/engine-namespace.cjs');
+let reads=0;const legacy={internal:{VideoPlayer:{}}};
+Object.defineProperty(legacy,'AssetLibrary',{get(){reads++;throw Error('deprecated getter must not be read');},configurable:false});
+Object.defineProperty(legacy,'VERSION',{value:'legacy',writable:false});
+const Node=class{},cc={cclegacy:legacy,AssetLibrary:{},VERSION:'module',Node},scope={},tt={};
+assert.throws(()=>Object.assign(legacy,cc),TypeError);
+assert.doesNotThrow(()=>install(cc,scope,tt));assert.equal(reads,0);
+assert.equal(scope.cc,legacy);assert.equal(scope.window.cc,legacy);assert.equal(scope.tt,tt);
+assert.equal(legacy.Node,Node);assert.equal(legacy.VERSION,'legacy');assert(legacy.internal.VideoPlayer);
+assert.doesNotThrow(()=>install(cc,scope,tt));assert.equal(reads,0);
+console.log('PASS: getter-only AssetLibrary, read-only exports, preserved internal namespace, missing exports, repeated initialization');

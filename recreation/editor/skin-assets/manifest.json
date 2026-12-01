@@ -1,0 +1,149 @@
+{
+  "version": "repair-workshop-20261028",
+  "assets": {
+    "energy-badge": {
+      "file": "energy-badge.png",
+      "width": 2200,
+      "height": 715,
+      "rect": {
+        "x": 67,
+        "y": 66,
+        "width": 2070,
+        "height": 600
+      },
+      "transparentPixels": 616984
+    },
+    "game-background": {
+      "file": "game-background.png",
+      "width": 853,
+      "height": 1844,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 853,
+        "height": 1844
+      },
+      "transparentPixels": 0
+    },
+    "hint-button": {
+      "file": "hint-button.png",
+      "width": 1855,
+      "height": 848,
+      "rect": {
+        "x": 118,
+        "y": 148,
+        "width": 1620,
+        "height": 546
+      },
+      "transparentPixels": 664319
+    },
+    "home-background": {
+      "file": "home-background.png",
+      "width": 852,
+      "height": 1846,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 852,
+        "height": 1846
+      },
+      "transparentPixels": 0
+    },
+    "nameplate": {
+      "file": "nameplate.png",
+      "width": 2131,
+      "height": 738,
+      "rect": {
+        "x": 46,
+        "y": 243,
+        "width": 2039,
+        "height": 255
+      },
+      "transparentPixels": 1048666
+    },
+    "settings-button": {
+      "file": "settings-button.png",
+      "width": 1262,
+      "height": 1246,
+      "rect": {
+        "x": 113,
+        "y": 110,
+        "width": 1035,
+        "height": 1031
+      },
+      "transparentPixels": 564983
+    },
+    "start-button": {
+      "file": "start-button.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 170,
+        "y": 158,
+        "width": 911,
+        "height": 924
+      },
+      "transparentPixels": 854674
+    },
+    "title-logo": {
+      "file": "title-logo.png",
+      "width": 2172,
+      "height": 724,
+      "rect": {
+        "x": 211,
+        "y": 55,
+        "width": 1788,
+        "height": 645
+      },
+      "transparentPixels": 660739
+    },
+    "work-mat": {
+      "file": "work-mat.png",
+      "width": 958,
+      "height": 1642,
+      "rect": {
+        "x": 16,
+        "y": 30,
+        "width": 926,
+        "height": 1585
+      },
+      "transparentPixels": 87606
+    },
+    "settings-panel": {
+      "file": "settings-panel.png",
+      "width": 1122,
+      "height": 1402,
+      "rect": {
+        "x": 52,
+        "y": 47,
+        "width": 1045,
+        "height": 1306
+      },
+      "transparentPixels": 249831
+    },
+    "hint-panel": {
+      "file": "hint-panel.png",
+      "width": 1230,
+      "height": 1278,
+      "rect": {
+        "x": 70,
+        "y": 28,
+        "width": 1113,
+        "height": 1195
+      },
+      "transparentPixels": 264524
+    },
+    "success-background": {
+      "file": "success-background.png",
+      "width": 853,
+      "height": 1844,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 853,
+        "height": 1844
+      },
+      "transparentPixels": 0
+    }
+  }
+}

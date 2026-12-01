@@ -1,0 +1,1 @@
+/* Original declarations are loaded by RestoreBootstrap. */

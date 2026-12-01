@@ -1,0 +1,86 @@
+[
+  1,
+  [
+    "10IUooKOlJDa6ZYgFoiZEa"
+  ],
+  [
+    "_effectAsset"
+  ],
+  [
+    [
+      "cc.EffectAsset",
+      [
+        "_name",
+        "shaders",
+        "techniques"
+      ],
+      0
+    ],
+    [
+      "cc.Material",
+      [
+        "_name",
+        "_props",
+        "_states",
+        "_defines"
+      ],
+      -1
+    ]
+  ],
+  [
+    [
+      0,
+      0,
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      3,
+      5
+    ]
+  ],
+  [
+    [
+      1,
+      "puzzlePieceNew",
+      [
+        {
+          "count": 0,
+          "innerStrokeWidth": 0.1
+        }
+      ],
+      [
+        {
+          "rasterizerState": {},
+          "depthStencilState": {},
+          "blendState": {
+            "targets": [
+              {}
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "USE_TEXTURE": true
+        }
+      ]
+    ]
+  ],
+  0,
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

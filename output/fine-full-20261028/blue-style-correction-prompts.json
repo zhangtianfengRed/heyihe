@@ -1,0 +1,133 @@
+{
+  "tool": "built-in imagegen",
+  "tail": " Palette muted indigo blue on warm ivory. Preserve the MATTE HAND-PAINTED GOUACHE art style of reference: gently brushed color pigment, slightly irregular thin strokes and silhouette. Fine small motifs, delicate internal leaf veins, no giant solid blue shapes. Two restrained hard-edged small shade patches only. NO smooth glaze, gloss, realistic reflections, 3D material or mechanically perfect vector linework. Entire intact object centered front-on fully visible with transparent margin. Genuine transparent background directly outside clean silhouette. NO halo glow backdrop ground shadow text or props.",
+  "batches": [
+    [
+      [
+        12,
+        72,
+        "covered flared bowl on small foot with domed lid and low knob, layered treasure medallion flowers with fine inner petals, slender curling leafy vines and narrow differentiated rim bands"
+      ],
+      [
+        16,
+        62,
+        "flattened round wall vase with short neck and flared mouth, two butterflies with thin internal wing divisions, flowering vines and delicate veins, narrow bands"
+      ],
+      [
+        17,
+        77,
+        "low rounded-corner square lidded box, small diamond-shaped flowers with fine fretwork and curling leafy vines, multiple slender differentiated borders"
+      ],
+      [
+        19,
+        81,
+        "low kidney-shaped ceramic pillow with concave curved top, graceful ruyi cloud heads and fine curling leafy vines with veins, narrow bands"
+      ],
+      [
+        21,
+        81,
+        "low kidney-shaped ceramic pillow with concave curved top, paired auspicious birds with fine feather divisions, clouds and fine leafy stems, differentiated narrow bands"
+      ]
+    ],
+    [
+      [
+        22,
+        62,
+        "tall open hexagonal brush holder, round coin motifs with solid ivory square centers, fine curling leafy vines and small blossoms, thin varied borders"
+      ],
+      [
+        26,
+        62,
+        "tall elegant pear-shaped vase with narrow neck and flared mouth, two flying cranes with fine feather divisions, curling clouds and fine leafy stems, narrow rim bands"
+      ],
+      [
+        27,
+        87,
+        "flared round bowl on small foot, many layered thin wave contours and small clouds, fine leafy accents and narrow differentiated borders"
+      ],
+      [
+        31,
+        62,
+        "short round water pot with narrow open flared neck and small foot, elegant medallion flowers with layered petals and fine veins, slender curling vines and thin rim bands"
+      ]
+    ],
+    [
+      [
+        32,
+        72,
+        "covered flared bowl with domed lid and low knob, slender banana leaves with fine veins and curling cloud heads, small leafy accents and narrow differentiated borders"
+      ],
+      [
+        36,
+        96,
+        "flattened round wall vase, short flared neck, REMOVE all cranes, replace with TWO circular swimming fish with finely divided scales among thin layered wave contours, varied thin rim bands"
+      ],
+      [
+        37,
+        77,
+        "low rounded-corner square lidded box, REMOVE floral and knot motifs, replace with small layered mountains, winding river, thin cloud contours and little pine trees, varied thin borders"
+      ],
+      [
+        41,
+        81,
+        "low kidney-shaped pillow with concave curved top, REMOVE flowers, replace with interlaced ribbon knots, thin ribbon contour lines, small leafy vines and narrow differentiated rim bands"
+      ]
+    ],
+    [
+      [
+        42,
+        62,
+        "tall open hexagonal brush holder, finely articulated honeysuckle vine leaves and little flowers, small curling tendrils, narrow key-fret and differentiated leaf rim bands"
+      ],
+      [
+        46,
+        86,
+        "tall pear-shaped narrow-neck vase, REMOVE flowers and broad leaf-vines, replace with MANY thin flowing wave contours and small curling cloud heads, narrow differentiated borders, no birds"
+      ],
+      [
+        47,
+        87,
+        "flared round bowl, REMOVE fish and waves, replace with slender branching FOUR-PETAL blossoms, fine petal centers and delicate leaf veins and narrow varied borders, no fish"
+      ],
+      [
+        51,
+        91,
+        "short round open water pot with flared narrow neck and small foot, REMOVE all birds, replace with small diamond-shaped flowers and fine geometric fretwork amidst thin leafy vines, varied narrow rim bands"
+      ]
+    ],
+    [
+      [
+        52,
+        72,
+        "covered flared bowl with domed lid and low knob, REMOVE birds and replace with fine ruyi cloud heads amidst slender curling leafy vines, fine veins and tiny flowers, narrow differentiated bands"
+      ],
+      [
+        56,
+        96,
+        "flattened round wall vase with short flared neck, REMOVE all cranes and replace with round coin medallions having solid ivory square centers, finely veined curling leafy vines and small blossoms, narrow different bands"
+      ],
+      [
+        57,
+        77,
+        "low rounded-corner square lidded box, REMOVE knots and replace with layered lotus petals with fine veins and curling clouds, fine leafy stems and narrow varied border bands"
+      ],
+      [
+        61,
+        81,
+        "low kidney-shaped pillow with concave curved top, REMOVE all flowers and replace with delicate honeysuckle blossoms, thin curling stems and small leaves with finely divided veins, narrow key fret and leaf rim bands"
+      ]
+    ]
+  ],
+  "retries": [
+    [
+      26,
+      86,
+      "Preserve this exact slender pear vase silhouette proportions and CLEAN alpha cutout. Replace cloud-head ornament with TWO FLYING CRANES and curling clouds, fine feather divisions and slender leafy vines, narrow varied borders."
+    ],
+    [
+      27,
+      87,
+      "Preserve this exact bowl silhouette proportions and CLEAN alpha cutout. REMOVE ALL FISH completely. Decoration must be ONLY many delicate flowing wave contour lines and curling clouds, little fine leafy accents and narrow varied border bands. No fish, no animals."
+    ]
+  ]
+}

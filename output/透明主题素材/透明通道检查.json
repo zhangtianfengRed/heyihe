@@ -1,0 +1,50 @@
+[
+  {
+    "file": "01-复古玩具-机器人.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 861072,
+    "opaquePixels": 632,
+    "edgeAlphaPixels": 710812
+  },
+  {
+    "file": "02-魔女杂货-月亮药水瓶.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 1014420,
+    "opaquePixels": 197,
+    "edgeAlphaPixels": 557899
+  },
+  {
+    "file": "03-甜品-草莓纸杯蛋糕.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 831876,
+    "opaquePixels": 745,
+    "edgeAlphaPixels": 739895
+  },
+  {
+    "file": "04-童年零食-兔子饼干盒.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 574082,
+    "opaquePixels": 571,
+    "edgeAlphaPixels": 997863
+  },
+  {
+    "file": "05-奇妙生物-森林小龙.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 868206,
+    "opaquePixels": 514,
+    "edgeAlphaPixels": 703796
+  },
+  {
+    "file": "06-旅行纪念品-灯塔水晶球.png",
+    "width": 1254,
+    "height": 1254,
+    "transparentPixels": 739170,
+    "opaquePixels": 180,
+    "edgeAlphaPixels": 833166
+  }
+]

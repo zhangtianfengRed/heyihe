@@ -1,0 +1,410 @@
+[
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/config.62e77.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176291690.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\config.62e77.json",
+    "sha256": "3b392ff3654367bb651ba81f4f7a3853d425f5143078885dbc380d15241f30a8"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/08/087ac364e.ec64f.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176296751.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\08\\087ac364e.ec64f.json",
+    "sha256": "12ddece28d49bc79a4bfa7b00f40a8aa04e631c0d591e64bcaeda821f0c8fb36"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0b/0b9d61ea0.ba7ce.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176301812.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0b\\0b9d61ea0.ba7ce.json",
+    "sha256": "f7a9c9466db1afd88231ffad9e9aa3ff62ac1a384ca0488b316a28cb9005a7e0"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0d/0d78f276d.30196.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176306843.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0d\\0d78f276d.30196.json",
+    "sha256": "dd44b640082943e1adfa2bd2454a9718c6dc057a817b5c790adbd9fba65d322e"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0a/0ad449b9d.b2e41.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176311934.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0a\\0ad449b9d.b2e41.json",
+    "sha256": "5069530f3d9e53473ec66afde24c7a40a0a7383d414194af96f60f8df619e741"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1e/1e7735d4-1018-43f6-b506-8928304cd69a.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176317015.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1e\\1e7735d4-1018-43f6-b506-8928304cd69a.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1b/1b9d61ea0.11c32.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176322156.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1b\\1b9d61ea0.11c32.json",
+    "sha256": "727ece49abfa195202b93c9d57446c12a775194ab55fece33d184f1bf2546c02"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1a/1ad449b9d.d7273.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176327187.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1a\\1ad449b9d.d7273.json",
+    "sha256": "d2b5b30810ac50da067f363a6296cbb4a10c2dd2eabcd0b5aab9072421c83d12"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1e/1e7735d4-1018-43f6-b506-8928304cd69a.afa12.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176332278.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1e\\1e7735d4-1018-43f6-b506-8928304cd69a.afa12.webp",
+    "sha256": "585f99a3345762872f6dd7163ea925691818288252b8069732af3dfad24e6dcf"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1a/1ad449b9d.84986.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\17930176337359.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1a\\1ad449b9d.84986.webp",
+    "sha256": "6a677559622d6df9340cfec316e8188073509abfea97658b6df7337a968e6389"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1b/1b9d61ea0.b19b4.png",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763424310.png",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1b\\1b9d61ea0.b19b4.png",
+    "sha256": "3b6b3500390ca769c2c3dbbe4ca945ca8ad24e61504f6907bcb20c8bdd704b6a"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/df/dfab5ffa-de56-4268-bddc-422c32a484fd.66d06.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763475111.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\df\\dfab5ffa-de56-4268-bddc-422c32a484fd.66d06.json",
+    "sha256": "ff84b89ee8f61de054240c0f9281a14a41726cba484616ddd163ed0daa26e984"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/a3/a375e1bc-7136-4d69-948e-2845302876f5.a6eb4.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763526512.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\a3\\a375e1bc-7136-4d69-948e-2845302876f5.a6eb4.json",
+    "sha256": "6e6540415fc174618b556c7e170d87d6cb03930b22a760537640848e613ced49"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0b/0b1356ac5.a0e10.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763576713.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0b\\0b1356ac5.a0e10.json",
+    "sha256": "852c04f45f20515a80f16fec4eeba34b9adf5abf9b2dc63b595c7f9ead88bd21"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/06/06cf6364e.104a0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763627414.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\06\\06cf6364e.104a0.json",
+    "sha256": "612f3f0a7f25f546639fecd22ef5f79cad71b6767dcee77a2d6ea0cab0277641"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/16/16cf6364e.f62f6.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763678415.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\16\\16cf6364e.f62f6.json",
+    "sha256": "2429b58b35f9e01117abce396963a16b75bb1332489eeb508c4a1d0255e7f59b"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/16/16cf6364e.26659.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763729616.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\16\\16cf6364e.26659.webp",
+    "sha256": "8482c7a84f3f5d42749222eebdafac9036c1761e362fa468d65662fb1f6b5042"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/a3/a375e1bc-7136-4d69-948e-2845302876f5.cf752.mp3",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301763780117.mp3",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\a3\\a375e1bc-7136-4d69-948e-2845302876f5.cf752.mp3",
+    "sha256": "6bf431387b538f2c0c06cd2c780d0dca02b9795b270c28c453e182a0367c5cf1"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/20/20d72e50-b2f6-4a86-b441-2edd3dcca3b1.e3575.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776744518.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\20\\20d72e50-b2f6-4a86-b441-2edd3dcca3b1.e3575.json",
+    "sha256": "e6238db827bd02267016d9b97c5ba0457b012c50214f0211d357558fb6da103e"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/64/646d87c0-563f-4fff-a083-02ef98fa5e55.c383e.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776795319.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\64\\646d87c0-563f-4fff-a083-02ef98fa5e55.c383e.json",
+    "sha256": "d72c745ff21fc1c434deff7cadcd9b50fa0fe6d416d8f3e6c7464dbde1fbb6c1"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/20/20d72e50-b2f6-4a86-b441-2edd3dcca3b1.98f98.mp3",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776845420.mp3",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\20\\20d72e50-b2f6-4a86-b441-2edd3dcca3b1.98f98.mp3",
+    "sha256": "57aa58b1d202a50e2ff4865bba4b865e54a1274ecef5b87d9ad46fe126722789"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0d/0dc3b1034.26bcd.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776895921.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0d\\0dc3b1034.26bcd.json",
+    "sha256": "01fe683e8af62d80cea7e9e1a818e5b328a85694b1c3bc17a8a6b3882a9130fd"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0a/0aa4d1b57.ad065.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776946922.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0a\\0aa4d1b57.ad065.json",
+    "sha256": "a04d05a1e3ad31c4d8478dc571085af49f3fe92fe93f0c68b535dd6e9eb9f63f"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0e/0efb241e0.d9fa5.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301776998223.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0e\\0efb241e0.d9fa5.json",
+    "sha256": "fa192a7270dbe2558d0dbb57dcb416a836a2072cba5d3ba7e25ff465646eba1a"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1d/1dc3b1034.2a7cb.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777048524.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1d\\1dc3b1034.2a7cb.json",
+    "sha256": "962574f0b9a76549780a58696212a4437b4b14c21042bab647dd4bce6d9964c5"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1e/1efb241e0.4ed3a.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777098725.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1e\\1efb241e0.4ed3a.json",
+    "sha256": "125a5d28fce79db394c720b08a62bc43e49a50fa7f5e616d631dbe34bb867bb5"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1a/1aa4d1b57.87960.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777149326.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1a\\1aa4d1b57.87960.json",
+    "sha256": "9afaca36ec690943c4cb146e52330e4a6b4548ef2fbf8aef02dcd9cca658ef42"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1e/1efb241e0.7158b.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777199827.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1e\\1efb241e0.7158b.webp",
+    "sha256": "2e0a2cc9150ec8f6fee61b50b9b9374e6b43df3b697fe097397039062a2199bc"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1a/1aa4d1b57.ce9ab.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777251828.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1a\\1aa4d1b57.ce9ab.webp",
+    "sha256": "367c197ca224fdaf3bbb87f81170deef9be92052b9a3613746d11c076e4e05f7"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1d/1dc3b1034.a9334.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301777302729.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1d\\1dc3b1034.a9334.webp",
+    "sha256": "6a8dd92ee9287bf4e14015e0247ac85f9d5e372008a818fdb7f71e19d09ce764"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0b/0ba3d3780.f8a4c.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823235230.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0b\\0ba3d3780.f8a4c.json",
+    "sha256": "af186f0e0fb5f7db095e6d752219dcd0866dcad51080e337b85520104991a117"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/08/08b0329d6.5ec2c.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823285531.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\08\\08b0329d6.5ec2c.json",
+    "sha256": "4bb09aee6ed75e920c5401aa09ea19cf251e09ab636c05da2abff022f86d268a"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/4a/4a0bcdff-cc4a-4c36-b263-8620ee1d2148.94616.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823335732.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\4a\\4a0bcdff-cc4a-4c36-b263-8620ee1d2148.94616.json",
+    "sha256": "f6c464b30acb26aefe7434ac44a100200f350d0d24a54a590fd237d9c741e52c"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/22/2206e971-94a4-4e92-96bb-934b8f337c1c.ff8dd.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823386133.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\22\\2206e971-94a4-4e92-96bb-934b8f337c1c.ff8dd.json",
+    "sha256": "a55dbb878b96b3f492b536227af65f4c78f2abb1ad82458e07d09ff6910f9fd0"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/96/96656981-8440-4dcc-a4f5-7e834275dc46.d127b.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823436334.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\96\\96656981-8440-4dcc-a4f5-7e834275dc46.d127b.json",
+    "sha256": "21ae633831f798cb1bf68576fce93fe21807e249b460461b09b2697c1624b813"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0e/0efbc7c99.cad3d.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823486535.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0e\\0efbc7c99.cad3d.json",
+    "sha256": "2e7951a640d43e9e2b3fa85d6759c1670c82be2279dbc0ec05b9c36d49f9d172"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/4a/4ae10ed5-b567-494b-a387-3619d29d36cb.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823536836.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\4a\\4ae10ed5-b567-494b-a387-3619d29d36cb.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/4a/4a0bcdff-cc4a-4c36-b263-8620ee1d2148.94616.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301823587037.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\4a\\4a0bcdff-cc4a-4c36-b263-8620ee1d2148.94616.bin",
+    "sha256": "f2b471ade9590f74a216439496365745b02bdf3a764c3476d9fbb1a55e9ad9e5"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/e1/e17b4526-57a2-48d3-acc9-cf09f30aa138.07abd.plist",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823637438.plist",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\e1\\e17b4526-57a2-48d3-acc9-cf09f30aa138.07abd.plist",
+    "sha256": "47d79e23b72474ef001f4a0f9ae0eed0bbd324ee04d35c0c4d9f29b97ff09dde"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/22/2206e971-94a4-4e92-96bb-934b8f337c1c.ff8dd.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301823687639.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\22\\2206e971-94a4-4e92-96bb-934b8f337c1c.ff8dd.bin",
+    "sha256": "05e588fd9ad33ce7bb2444eb73bec1caa87f3ab7783a810664953ab0f73fb096"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/96/96656981-8440-4dcc-a4f5-7e834275dc46.d127b.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301823738740.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\96\\96656981-8440-4dcc-a4f5-7e834275dc46.d127b.bin",
+    "sha256": "3469d2eaa70fdcae161fe4e0d542785d08a558f72c95a003fc2554ab5282793b"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.a2533.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823788941.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\24\\24c419ea-63a8-4ea1-a9d0-7fc469489bbc.a2533.json",
+    "sha256": "60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/4a/4ae10ed5-b567-494b-a387-3619d29d36cb.afa12.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823839142.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\4a\\4ae10ed5-b567-494b-a387-3619d29d36cb.afa12.webp",
+    "sha256": "585f99a3345762872f6dd7163ea925691818288252b8069732af3dfad24e6dcf"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823889343.png",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\24\\24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+    "sha256": "cbca4eb7ae6158b9d65fc6495828b6c3a540085f8c704b1780f0690f0f0eba71"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/01/011874410.833c4.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823939544.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\01\\011874410.833c4.json",
+    "sha256": "91b44b63f347c00b4e3270463b0531d77c8fcd0a8b12e78c8bcb0bcee0a10932"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/08/0869cfbba.8f95e.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301823989745.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\08\\0869cfbba.8f95e.json",
+    "sha256": "a3ee348f4d46273da7faeb5cd84caf6583537bde2530f15d73f61e4dc1be22cb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/b2/b289f7a1-053c-4bfd-8751-82f24faaa34d.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824039946.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\b2\\b289f7a1-053c-4bfd-8751-82f24faaa34d.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/27/27ecabb1-95e6-454c-aba7-a7d502132600.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824090047.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\27\\27ecabb1-95e6-454c-aba7-a7d502132600.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/83/83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824140348.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\83\\83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/6a/6ab2d5ba-1f79-44b4-bf41-92b61ab2636d.c4e21.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824190549.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\6a\\6ab2d5ba-1f79-44b4-bf41-92b61ab2636d.c4e21.json",
+    "sha256": "3a574d2b79a7553f1352ae616d668b607021110339d34702d10b4f0ad80c38a5"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/59/5994d7d1-04d8-40c6-8e60-51db451976e9.f90ff.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824240750.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\59\\5994d7d1-04d8-40c6-8e60-51db451976e9.f90ff.json",
+    "sha256": "55dfa24aed5df80a87d69c6ad7aec0f061dc1e42b0c5c66de1282fa2174c5ef9"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0d/0d17675a8.4e2c0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824291051.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0d\\0d17675a8.4e2c0.json",
+    "sha256": "cbcb1021d13e59396abdcd43f9cdb4efe69f223628cb65ccf3af3dc38cdd1136"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/59/5994d7d1-04d8-40c6-8e60-51db451976e9.f90ff.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301824341252.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\59\\5994d7d1-04d8-40c6-8e60-51db451976e9.f90ff.bin",
+    "sha256": "5fc96bdaa1b3f65ad98d0d87f90aaf6fc00d3df507762d369cadd3d419170329"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/6a/6ab2d5ba-1f79-44b4-bf41-92b61ab2636d.c4e21.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301824392353.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\6a\\6ab2d5ba-1f79-44b4-bf41-92b61ab2636d.c4e21.bin",
+    "sha256": "b99cc7c2c015cf10c118cf67bc4d7df74a344ed744f0df260ce304749a71542a"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/83/83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.db5d4.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824442554.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\83\\83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.db5d4.webp",
+    "sha256": "1d620f282501265ff96f961f603d56b3f7c4becefaf2194a27ec8605556df391"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/27/27ecabb1-95e6-454c-aba7-a7d502132600.60bbe.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824492855.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\27\\27ecabb1-95e6-454c-aba7-a7d502132600.60bbe.webp",
+    "sha256": "819c2897677b11afe8acfe859dfaa443c67b5c521bfd5b96f9125795a3d81421"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1d/1d17675a8.e7c33.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824543256.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1d\\1d17675a8.e7c33.json",
+    "sha256": "0a7ecc25572a66e105fed1477865c800d80becb50f07f23cde6b186bdd9b460f"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/b2/b289f7a1-053c-4bfd-8751-82f24faaa34d.50b71.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824593457.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\b2\\b289f7a1-053c-4bfd-8751-82f24faaa34d.50b71.webp",
+    "sha256": "292fbc0b4257535b3c6edddf6725c2e6992a13d9c3beb58e491b055dfde83e97"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/1d/1d17675a8.5e90f.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824644058.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\1d\\1d17675a8.5e90f.webp",
+    "sha256": "c4fda32e4b810ad71be1cacf2b26da01e30f36c5070a2e24c37daab38b1e2127"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/f5/f57a1487-878e-4f85-9a82-c22945af1191.a2533.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824830859.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\f5\\f57a1487-878e-4f85-9a82-c22945af1191.a2533.json",
+    "sha256": "60928632edcd22b5694a8c22de01de0d2cbb6f374103242a99a4394cc767f44d"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/4b/4be0149e-57bf-417d-9681-6c9a619bb6cc.57c78.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824881360.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\4b\\4be0149e-57bf-417d-9681-6c9a619bb6cc.57c78.json",
+    "sha256": "283ceb033c17b4e30801aaff5a68544e07c2c6ed77f304f10057471557bb3ece"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1a/1a2d398e-ab06-43d7-b23f-00c35ae61661.c1d7c.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301824931861.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1a\\1a2d398e-ab06-43d7-b23f-00c35ae61661.c1d7c.json",
+    "sha256": "1849a78bf99bef68565116aefc09c851fae8a65a00ce3d07dc868dd45222c7ed"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/1a/1a2d398e-ab06-43d7-b23f-00c35ae61661.c1d7c.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301824982062.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\1a\\1a2d398e-ab06-43d7-b23f-00c35ae61661.c1d7c.bin",
+    "sha256": "5264e36aa00cfd05fe8a894858b96677a91e356191717dddcd10e2b4652b666d"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/4b/4be0149e-57bf-417d-9681-6c9a619bb6cc.57c78.bin",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\179301825032363.bin",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\4b\\4be0149e-57bf-417d-9681-6c9a619bb6cc.57c78.bin",
+    "sha256": "0138f3590d8f6460fd6620daf1ff02179a72279561767be830a6dbf7cc15840e"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/f5/f57a1487-878e-4f85-9a82-c22945af1191.3e7da.png",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301825082664.png",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\f5\\f57a1487-878e-4f85-9a82-c22945af1191.3e7da.png",
+    "sha256": "79e6f00d92d763af3190ba964cc0917380ef05014ca3c677061194d588a54d44"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/0f/0feb22d33.bd227.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301825167765.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\0f\\0feb22d33.bd227.json",
+    "sha256": "ac660bcb1bdc1b71542ba392418e089e1c250ae36750b2ec4d12bb26ab75fc8a"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/import/23/23e5d8b9-fe87-47d6-bd20-e886daac251e.698b0.json",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301825217966.json",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\import\\23\\23e5d8b9-fe87-47d6-bd20-e886daac251e.698b0.json",
+    "sha256": "a02e88176552fd5c66e95e8833cc33ad6635f89b6975662b0b0e06cc8683d0eb"
+  },
+  {
+    "url": "https://ares.kampfiregames.cn/jigsaw/remote/remote/native/23/23e5d8b9-fe87-47d6-bd20-e886daac251e.ad174.webp",
+    "source": "D:\\rev\\projects\\合一合\\input\\wechat-gamecaches\\remote\\179301825268367.webp",
+    "target": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\remote\\native\\23\\23e5d8b9-fe87-47d6-bd20-e886daac251e.ad174.webp",
+    "sha256": "1a5bd92df5ee4b843ea8c091de23b4562aedfbb81b5662181b0492377d44814b"
+  }
+]

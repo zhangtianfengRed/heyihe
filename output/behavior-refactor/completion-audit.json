@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "verifiedAt": "2026-10-27T13:56:01.465Z",
+  "requirements": {
+    "rename": {
+      "bindings": 6548
+    },
+    "splitAndMerge": {
+      "extractedImplementations": 619,
+      "mergedAsyncForwarders": 60
+    },
+    "rewriteControlFlow": {
+      "sequences": 1213,
+      "explicitBranches": 562
+    },
+    "reorganizeModules": {
+      "groups": [
+        "state.js",
+        "services.js",
+        "compatibility.js",
+        "screens.js",
+        "interaction.js",
+        "geometry.js"
+      ],
+      "changedBusinessModules": 75
+    },
+    "preserveBehavior": {
+      "exactDataCases": 807,
+      "interactionCases": 83,
+      "moduleContracts": 112,
+      "manualAcceptance": {
+        "result": "正常",
+        "source": "user feedback after candidate testing"
+      },
+      "preservedFiles": {
+        "recreation/custom-levels/levels.json": "b9355668277d12e37bf4b2d75ece46d3a3c26288c333dd81c055b9a25fde9ea3",
+        "recreation/editor/game-adapter.js": "e22528e98b5771c7ded995858f6aae47fe37bda1d2a7fd50543b0f9b263b7519"
+      }
+    }
+  },
+  "defaultRuntime": "refactored",
+  "installed": "D:\\合一合关卡编辑器",
+  "verifiedInputHashes": {
+    "state.js": "bcaedec2a9231872c9e781f679676fe1aa5563c7d3d7932156182458fe03723b",
+    "services.js": "68c07a2ce122dc1f2134ef1c3c6488d66299a7f0ebb798e6af421d3c06705d23",
+    "compatibility.js": "72632def2754ec3a9dcdfc32abf2be4de7b3c987418e51b6d80d9c71510919f1",
+    "screens.js": "eae326e520faa111011543fdf5964c579b22bd93d4e0ee762391f093d1ab8b5c",
+    "interaction.js": "935f9abc413ca3d2090b17e44dbb935b2b52fe7054be86e90a485cde38d6719b",
+    "geometry.js": "b3eadf8f1fbbb6bdc3d19f6211660665db6b4792ee174ab3ac0df8580d1c8736",
+    "registry.js": "31c6e1e434bb9cabc9bcbf83528f5e8ad7ff9192450d771d381ae792dbc7fb8b"
+  },
+  "bootstrapHash": "d5966a59e7331a2b831ccd303e6c49d186fa3ee38aaaf265f22d36dec66b8e81",
+  "evidenceFiles": [
+    "node-equivalence.json",
+    "interaction-equivalence.json",
+    "contracts-equivalence.json"
+  ]
+}

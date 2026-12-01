@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {createLocalEnergy,ENERGY_INTERVAL_MS as step} from '../recreation/editor/local-energy.js';
+let time=1_700_000_000_000;const values=new Map(),storage={getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v)};
+const make=initial=>createLocalEnergy({storage,now:()=>time,initial});
+let energy=make();assert.equal(energy.value,15);time+=10*step;energy.set(14);assert.equal(energy.remainingSeconds(),120);
+time+=step-1;assert.equal(energy.value,14);assert.equal(energy.remainingSeconds(),1);time++;assert.equal(energy.value,15);
+energy.set(14);time+=40000;energy.set(13);assert.equal(energy.remainingSeconds(),80);
+// Reopening home and restarting the process retain the partial interval.
+energy=make({energy:15});assert.equal(energy.value,13);assert.equal(energy.remainingSeconds(),80);
+time+=2*step+35000;energy=make();assert.equal(energy.value,15);assert.equal(energy.remainingSeconds(),0);
+energy.set(0);time+=2*step+35000;energy=make();assert.equal(energy.value,2);assert.equal(energy.remainingSeconds(),85);
+time+=20*step;energy=make();assert.equal(energy.value,15);energy.set(14);assert.equal(energy.remainingSeconds(),120);
+const user={basic:{energy:15}};energy.bindUser(user);user.energy--;assert.equal(energy.value,13);
+user.basic={energy:15};assert.equal(user.energy,13);assert.equal(user.basic.energy,13);
+user.energyUpdateAt=time/1000+999999;assert.equal(energy.remainingSeconds(),120);
+time-=60000;assert.equal(energy.value,13);assert.equal(energy.remainingSeconds(),120);
+energy.add(99);assert.equal(energy.value,15);energy.set(-10);assert.equal(energy.value,0);assert.equal(energy.remainingSeconds(),120);
+values.clear();storage.setItem('brain:energy-state','broken JSON');energy=make({energy:2});assert.equal(energy.value,2);assert.equal(energy.remainingSeconds(),120);
+values.clear();energy=make({energy:1,updatedAt:time-2*step});assert.equal(energy.value,3);
+console.log('PASS: two-minute boundaries, cap 15, offline catch-up, partial progress, no banked recovery, home/login reset protection, legacy clock writes, rollback, save migration and corrupt-save fallback');

@@ -1,0 +1,1468 @@
+{
+  "images": 122,
+  "bytesBefore": 75247442,
+  "bytesAfter": 345880,
+  "sharedAtlasesPreserved": true,
+  "changes": [
+    {
+      "path": "Texture/gameMap/lvl105",
+      "width": 720,
+      "height": 1000,
+      "before": 511932,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/00/00875b3d-a359-4700-9f0f-70d053d16d92.e7ce7.astc",
+        "remote/native/00/00875b3d-a359-4700-9f0f-70d053d16d92.e7ce7.png",
+        "remote/native/00/00875b3d-a359-4700-9f0f-70d053d16d92.e7ce7.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl4",
+      "width": 720,
+      "height": 1000,
+      "before": 581358,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/09/09466d00-24e5-4593-bd2e-786005088044.bd71b.astc",
+        "remote/native/09/09466d00-24e5-4593-bd2e-786005088044.bd71b.png",
+        "remote/native/09/09466d00-24e5-4593-bd2e-786005088044.bd71b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl53",
+      "width": 720,
+      "height": 1000,
+      "before": 631670,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/0a/0a2d5012-c69a-4eb7-b085-098a89be0ec3.62925.astc",
+        "remote/native/0a/0a2d5012-c69a-4eb7-b085-098a89be0ec3.62925.png",
+        "remote/native/0a/0a2d5012-c69a-4eb7-b085-098a89be0ec3.62925.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl51",
+      "width": 720,
+      "height": 1000,
+      "before": 694534,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/0d/0d9a43a6-d8aa-4682-9204-770013057056.948cb.astc",
+        "remote/native/0d/0d9a43a6-d8aa-4682-9204-770013057056.948cb.png",
+        "remote/native/0d/0d9a43a6-d8aa-4682-9204-770013057056.948cb.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl23",
+      "width": 720,
+      "height": 1000,
+      "before": 504329,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/0d/0df016b8-ecad-472c-ab5f-34291fe89bca.bf81f.astc",
+        "remote/native/0d/0df016b8-ecad-472c-ab5f-34291fe89bca.bf81f.png",
+        "remote/native/0d/0df016b8-ecad-472c-ab5f-34291fe89bca.bf81f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl43",
+      "width": 720,
+      "height": 1000,
+      "before": 700376,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/0e/0ec5db36-0635-49da-8788-10e9dfbdeb77.4baa3.astc",
+        "remote/native/0e/0ec5db36-0635-49da-8788-10e9dfbdeb77.4baa3.png",
+        "remote/native/0e/0ec5db36-0635-49da-8788-10e9dfbdeb77.4baa3.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl113",
+      "width": 720,
+      "height": 1000,
+      "before": 649526,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/11/118fc7eb-0906-4088-baf0-8c5af521c7f6.4fc89.astc",
+        "remote/native/11/118fc7eb-0906-4088-baf0-8c5af521c7f6.4fc89.png",
+        "remote/native/11/118fc7eb-0906-4088-baf0-8c5af521c7f6.4fc89.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl37",
+      "width": 720,
+      "height": 1000,
+      "before": 735370,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/12/121f8e18-85c9-477c-86bd-0b2cb1b82874.7925b.astc",
+        "remote/native/12/121f8e18-85c9-477c-86bd-0b2cb1b82874.7925b.png",
+        "remote/native/12/121f8e18-85c9-477c-86bd-0b2cb1b82874.7925b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl77",
+      "width": 720,
+      "height": 1000,
+      "before": 577389,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/14/1444a152-caec-4194-87ed-5e2c4b801dcf.dcb6f.astc",
+        "remote/native/14/1444a152-caec-4194-87ed-5e2c4b801dcf.dcb6f.png",
+        "remote/native/14/1444a152-caec-4194-87ed-5e2c4b801dcf.dcb6f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl85",
+      "width": 720,
+      "height": 1000,
+      "before": 645023,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/16/16559d09-3862-444f-bcd0-f772374b13ec.1a48b.astc",
+        "remote/native/16/16559d09-3862-444f-bcd0-f772374b13ec.1a48b.png",
+        "remote/native/16/16559d09-3862-444f-bcd0-f772374b13ec.1a48b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl6",
+      "width": 720,
+      "height": 1000,
+      "before": 623360,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/16/16578704-7075-44e4-9944-e5af24bfb063.94f11.astc",
+        "remote/native/16/16578704-7075-44e4-9944-e5af24bfb063.94f11.png",
+        "remote/native/16/16578704-7075-44e4-9944-e5af24bfb063.94f11.webp"
+      ]
+    },
+    {
+      "path": "Texture/mainLayer/bg0",
+      "width": 360,
+      "height": 780,
+      "before": 189446,
+      "after": 1169,
+      "removedVariants": [
+        "remote/native/1e/1e7735d4-1018-43f6-b506-8928304cd69a.afa12.astc",
+        "remote/native/1e/1e7735d4-1018-43f6-b506-8928304cd69a.afa12.png",
+        "remote/native/1e/1e7735d4-1018-43f6-b506-8928304cd69a.afa12.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl87",
+      "width": 720,
+      "height": 1000,
+      "before": 696339,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/1f/1fd3b155-1ad5-46ac-ac4e-f44bd39465dd.27651.astc",
+        "remote/native/1f/1fd3b155-1ad5-46ac-ac4e-f44bd39465dd.27651.png",
+        "remote/native/1f/1fd3b155-1ad5-46ac-ac4e-f44bd39465dd.27651.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl95",
+      "width": 720,
+      "height": 1000,
+      "before": 541588,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/20/2013d1b0-fe78-4b30-81aa-07c3cfcfa6cd.0ded1.astc",
+        "remote/native/20/2013d1b0-fe78-4b30-81aa-07c3cfcfa6cd.0ded1.png",
+        "remote/native/20/2013d1b0-fe78-4b30-81aa-07c3cfcfa6cd.0ded1.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl108",
+      "width": 720,
+      "height": 1000,
+      "before": 722324,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/21/21d765aa-b6bf-4a2d-882c-02cd940eac05.00c1f.astc",
+        "remote/native/21/21d765aa-b6bf-4a2d-882c-02cd940eac05.00c1f.png",
+        "remote/native/21/21d765aa-b6bf-4a2d-882c-02cd940eac05.00c1f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl3",
+      "width": 720,
+      "height": 1000,
+      "before": 703892,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/23/230ec292-9371-4c9d-8dec-c53f7645f1b5.c4479.astc",
+        "remote/native/23/230ec292-9371-4c9d-8dec-c53f7645f1b5.c4479.png",
+        "remote/native/23/230ec292-9371-4c9d-8dec-c53f7645f1b5.c4479.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl106",
+      "width": 720,
+      "height": 1000,
+      "before": 497523,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/23/235cea74-0c8a-4564-8c39-fddb4af3b95b.988c5.astc",
+        "remote/native/23/235cea74-0c8a-4564-8c39-fddb4af3b95b.988c5.png",
+        "remote/native/23/235cea74-0c8a-4564-8c39-fddb4af3b95b.988c5.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl70",
+      "width": 720,
+      "height": 1000,
+      "before": 513318,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/23/23d979ff-04b8-41b6-b4e5-d2ec86bfe786.986c4.astc",
+        "remote/native/23/23d979ff-04b8-41b6-b4e5-d2ec86bfe786.986c4.png",
+        "remote/native/23/23d979ff-04b8-41b6-b4e5-d2ec86bfe786.986c4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl25",
+      "width": 720,
+      "height": 1000,
+      "before": 503850,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/23/23e5d8b9-fe87-47d6-bd20-e886daac251e.ad174.astc",
+        "remote/native/23/23e5d8b9-fe87-47d6-bd20-e886daac251e.ad174.png",
+        "remote/native/23/23e5d8b9-fe87-47d6-bd20-e886daac251e.ad174.webp"
+      ]
+    },
+    {
+      "path": "Texture/transition/bg",
+      "width": 878,
+      "height": 1560,
+      "before": 1119340,
+      "after": 5403,
+      "removedVariants": [
+        "remote/native/27/27ecabb1-95e6-454c-aba7-a7d502132600.60bbe.astc",
+        "remote/native/27/27ecabb1-95e6-454c-aba7-a7d502132600.60bbe.png",
+        "remote/native/27/27ecabb1-95e6-454c-aba7-a7d502132600.60bbe.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl29",
+      "width": 720,
+      "height": 1000,
+      "before": 719172,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/2a/2ae6c056-2186-4168-a7dd-875ca0d65385.0f0ca.astc",
+        "remote/native/2a/2ae6c056-2186-4168-a7dd-875ca0d65385.0f0ca.png",
+        "remote/native/2a/2ae6c056-2186-4168-a7dd-875ca0d65385.0f0ca.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl11",
+      "width": 720,
+      "height": 1000,
+      "before": 613365,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/30/30db6033-8ef6-4d99-a84d-fb1204f6cf7b.474c1.astc",
+        "remote/native/30/30db6033-8ef6-4d99-a84d-fb1204f6cf7b.474c1.png",
+        "remote/native/30/30db6033-8ef6-4d99-a84d-fb1204f6cf7b.474c1.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl98",
+      "width": 720,
+      "height": 1000,
+      "before": 666020,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/33/336a6f8d-44ad-4581-b123-48615c3a36de.0443c.astc",
+        "remote/native/33/336a6f8d-44ad-4581-b123-48615c3a36de.0443c.png",
+        "remote/native/33/336a6f8d-44ad-4581-b123-48615c3a36de.0443c.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl27",
+      "width": 720,
+      "height": 1000,
+      "before": 617350,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/37/37c93fee-ddc0-43c1-889e-c870bcd927f6.daacf.astc",
+        "remote/native/37/37c93fee-ddc0-43c1-889e-c870bcd927f6.daacf.png",
+        "remote/native/37/37c93fee-ddc0-43c1-889e-c870bcd927f6.daacf.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl55",
+      "width": 720,
+      "height": 1000,
+      "before": 546339,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/38/3851b3b5-03c3-4813-94ca-dc53796ad06b.f3308.astc",
+        "remote/native/38/3851b3b5-03c3-4813-94ca-dc53796ad06b.f3308.png",
+        "remote/native/38/3851b3b5-03c3-4813-94ca-dc53796ad06b.f3308.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl9",
+      "width": 720,
+      "height": 1000,
+      "before": 744021,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/39/3933eea3-f91b-4796-a6e3-95a7c2e1128b.85449.astc",
+        "remote/native/39/3933eea3-f91b-4796-a6e3-95a7c2e1128b.85449.png",
+        "remote/native/39/3933eea3-f91b-4796-a6e3-95a7c2e1128b.85449.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl32",
+      "width": 720,
+      "height": 1000,
+      "before": 541860,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/39/394fd0d1-92ce-45df-98e7-993f4dd1f04b.807af.astc",
+        "remote/native/39/394fd0d1-92ce-45df-98e7-993f4dd1f04b.807af.png",
+        "remote/native/39/394fd0d1-92ce-45df-98e7-993f4dd1f04b.807af.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl65",
+      "width": 720,
+      "height": 1000,
+      "before": 486603,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/3a/3aee897e-b38e-43e3-905f-1737a67fbd31.c6120.astc",
+        "remote/native/3a/3aee897e-b38e-43e3-905f-1737a67fbd31.c6120.png",
+        "remote/native/3a/3aee897e-b38e-43e3-905f-1737a67fbd31.c6120.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl14",
+      "width": 720,
+      "height": 1000,
+      "before": 606875,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/3b/3ba96ecb-382b-424b-b3ed-2161a6564405.ff3e8.astc",
+        "remote/native/3b/3ba96ecb-382b-424b-b3ed-2161a6564405.ff3e8.png",
+        "remote/native/3b/3ba96ecb-382b-424b-b3ed-2161a6564405.ff3e8.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl112",
+      "width": 720,
+      "height": 1000,
+      "before": 769358,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/3c/3c99f86f-a948-4992-819c-1ba65f8b590b.783d1.astc",
+        "remote/native/3c/3c99f86f-a948-4992-819c-1ba65f8b590b.783d1.png",
+        "remote/native/3c/3c99f86f-a948-4992-819c-1ba65f8b590b.783d1.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl91",
+      "width": 720,
+      "height": 1000,
+      "before": 551406,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/3d/3d744349-7ecc-4e06-aae8-0fb3e2b74fd9.9cd27.astc",
+        "remote/native/3d/3d744349-7ecc-4e06-aae8-0fb3e2b74fd9.9cd27.png",
+        "remote/native/3d/3d744349-7ecc-4e06-aae8-0fb3e2b74fd9.9cd27.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl110",
+      "width": 720,
+      "height": 1000,
+      "before": 713864,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/3d/3de9f3e2-2136-4136-ac46-31a9809b9c97.ea238.astc",
+        "remote/native/3d/3de9f3e2-2136-4136-ac46-31a9809b9c97.ea238.png",
+        "remote/native/3d/3de9f3e2-2136-4136-ac46-31a9809b9c97.ea238.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl34",
+      "width": 720,
+      "height": 1000,
+      "before": 533605,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/41/413ed1f8-74d0-4ee2-bd7d-7b1b0bab860d.6510a.astc",
+        "remote/native/41/413ed1f8-74d0-4ee2-bd7d-7b1b0bab860d.6510a.png",
+        "remote/native/41/413ed1f8-74d0-4ee2-bd7d-7b1b0bab860d.6510a.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl42",
+      "width": 720,
+      "height": 1000,
+      "before": 620592,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/47/47900475-1040-44f7-ab30-32aa22be5985.64e89.astc",
+        "remote/native/47/47900475-1040-44f7-ab30-32aa22be5985.64e89.png",
+        "remote/native/47/47900475-1040-44f7-ab30-32aa22be5985.64e89.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl62",
+      "width": 720,
+      "height": 1000,
+      "before": 552604,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/49/491f21b3-90d8-4506-a461-a638d6fc3805.552e1.astc",
+        "remote/native/49/491f21b3-90d8-4506-a461-a638d6fc3805.552e1.png",
+        "remote/native/49/491f21b3-90d8-4506-a461-a638d6fc3805.552e1.webp"
+      ]
+    },
+    {
+      "path": "Texture/game/bg0",
+      "width": 360,
+      "height": 780,
+      "before": 189446,
+      "after": 1169,
+      "removedVariants": [
+        "remote/native/4a/4ae10ed5-b567-494b-a387-3619d29d36cb.afa12.astc",
+        "remote/native/4a/4ae10ed5-b567-494b-a387-3619d29d36cb.afa12.png",
+        "remote/native/4a/4ae10ed5-b567-494b-a387-3619d29d36cb.afa12.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl45",
+      "width": 720,
+      "height": 1000,
+      "before": 711543,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/4c/4c1cae2d-b389-4966-8e72-c07e8c313457.80621.astc",
+        "remote/native/4c/4c1cae2d-b389-4966-8e72-c07e8c313457.80621.png",
+        "remote/native/4c/4c1cae2d-b389-4966-8e72-c07e8c313457.80621.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl8",
+      "width": 720,
+      "height": 1000,
+      "before": 719797,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/4c/4c34475c-95f9-4d1a-9995-ea797e4377fa.aafaf.astc",
+        "remote/native/4c/4c34475c-95f9-4d1a-9995-ea797e4377fa.aafaf.png",
+        "remote/native/4c/4c34475c-95f9-4d1a-9995-ea797e4377fa.aafaf.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl36",
+      "width": 720,
+      "height": 1000,
+      "before": 626955,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/4c/4c88c8e0-7456-4054-a259-b1a7a256742f.61995.astc",
+        "remote/native/4c/4c88c8e0-7456-4054-a259-b1a7a256742f.61995.png",
+        "remote/native/4c/4c88c8e0-7456-4054-a259-b1a7a256742f.61995.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl18",
+      "width": 720,
+      "height": 1000,
+      "before": 760452,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/4e/4eecefae-29d1-457d-8d00-448fb3fc8b80.61968.astc",
+        "remote/native/4e/4eecefae-29d1-457d-8d00-448fb3fc8b80.61968.png",
+        "remote/native/4e/4eecefae-29d1-457d-8d00-448fb3fc8b80.61968.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl33",
+      "width": 720,
+      "height": 1000,
+      "before": 732645,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/53/5396a2a9-9cc6-4dda-ae1d-c2536e540d52.58504.astc",
+        "remote/native/53/5396a2a9-9cc6-4dda-ae1d-c2536e540d52.58504.png",
+        "remote/native/53/5396a2a9-9cc6-4dda-ae1d-c2536e540d52.58504.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl97",
+      "width": 720,
+      "height": 1000,
+      "before": 533214,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/55/55d7fb1d-53cd-45c8-b629-02c8f116eb1e.f2623.astc",
+        "remote/native/55/55d7fb1d-53cd-45c8-b629-02c8f116eb1e.f2623.png",
+        "remote/native/55/55d7fb1d-53cd-45c8-b629-02c8f116eb1e.f2623.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl16",
+      "width": 720,
+      "height": 1000,
+      "before": 626628,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/57/57fc35fc-c395-4e7d-9e04-639a203f15e4.403d3.astc",
+        "remote/native/57/57fc35fc-c395-4e7d-9e04-639a203f15e4.403d3.png",
+        "remote/native/57/57fc35fc-c395-4e7d-9e04-639a203f15e4.403d3.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl72",
+      "width": 720,
+      "height": 1000,
+      "before": 675866,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/59/5972e285-f2e6-4aa9-b1cc-9fd508ba35e8.60d3c.astc",
+        "remote/native/59/5972e285-f2e6-4aa9-b1cc-9fd508ba35e8.60d3c.png",
+        "remote/native/59/5972e285-f2e6-4aa9-b1cc-9fd508ba35e8.60d3c.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl68",
+      "width": 720,
+      "height": 1000,
+      "before": 730708,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/5a/5a308888-e23e-466d-8dbe-a519d5395039.9720b.astc",
+        "remote/native/5a/5a308888-e23e-466d-8dbe-a519d5395039.9720b.png",
+        "remote/native/5a/5a308888-e23e-466d-8dbe-a519d5395039.9720b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl101",
+      "width": 720,
+      "height": 1000,
+      "before": 528677,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/5a/5a353923-11cb-4b43-80f3-306e17846831.416b9.astc",
+        "remote/native/5a/5a353923-11cb-4b43-80f3-306e17846831.416b9.png",
+        "remote/native/5a/5a353923-11cb-4b43-80f3-306e17846831.416b9.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl104",
+      "width": 720,
+      "height": 1000,
+      "before": 581184,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/5c/5ceea020-7335-4bad-8f0c-d06a56fa2dce.899bf.astc",
+        "remote/native/5c/5ceea020-7335-4bad-8f0c-d06a56fa2dce.899bf.png",
+        "remote/native/5c/5ceea020-7335-4bad-8f0c-d06a56fa2dce.899bf.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl28",
+      "width": 720,
+      "height": 1000,
+      "before": 654428,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/60/6094aa3e-d724-477a-bd7c-c8136d886b2b.38094.astc",
+        "remote/native/60/6094aa3e-d724-477a-bd7c-c8136d886b2b.38094.png",
+        "remote/native/60/6094aa3e-d724-477a-bd7c-c8136d886b2b.38094.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl75",
+      "width": 720,
+      "height": 1000,
+      "before": 611366,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/64/642f6635-b6aa-4f9c-aa84-fe522c802a40.a81c2.astc",
+        "remote/native/64/642f6635-b6aa-4f9c-aa84-fe522c802a40.a81c2.png",
+        "remote/native/64/642f6635-b6aa-4f9c-aa84-fe522c802a40.a81c2.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl80",
+      "width": 720,
+      "height": 1000,
+      "before": 583863,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/64/64a500e1-264c-405f-88b1-8fdb9e59f2e9.27e6e.astc",
+        "remote/native/64/64a500e1-264c-405f-88b1-8fdb9e59f2e9.27e6e.png",
+        "remote/native/64/64a500e1-264c-405f-88b1-8fdb9e59f2e9.27e6e.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl74",
+      "width": 720,
+      "height": 1000,
+      "before": 567761,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/64/64a90a6c-e913-40bd-8b04-fc351ce67788.fd101.astc",
+        "remote/native/64/64a90a6c-e913-40bd-8b04-fc351ce67788.fd101.png",
+        "remote/native/64/64a90a6c-e913-40bd-8b04-fc351ce67788.fd101.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl81",
+      "width": 720,
+      "height": 1000,
+      "before": 491357,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/68/683eb82d-9ebc-42b7-8d37-a5ac1cb55877.90450.astc",
+        "remote/native/68/683eb82d-9ebc-42b7-8d37-a5ac1cb55877.90450.png",
+        "remote/native/68/683eb82d-9ebc-42b7-8d37-a5ac1cb55877.90450.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl102",
+      "width": 720,
+      "height": 1000,
+      "before": 768989,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/6a/6a1c0d74-1b15-4aa1-b3ef-35a5a298fb99.3faf7.astc",
+        "remote/native/6a/6a1c0d74-1b15-4aa1-b3ef-35a5a298fb99.3faf7.png",
+        "remote/native/6a/6a1c0d74-1b15-4aa1-b3ef-35a5a298fb99.3faf7.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl58",
+      "width": 720,
+      "height": 1000,
+      "before": 608825,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/6e/6eb7e642-b6b0-443c-b88f-80abebc67402.e477f.astc",
+        "remote/native/6e/6eb7e642-b6b0-443c-b88f-80abebc67402.e477f.png",
+        "remote/native/6e/6eb7e642-b6b0-443c-b88f-80abebc67402.e477f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl24",
+      "width": 720,
+      "height": 1000,
+      "before": 509013,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/6f/6fd2e655-9d20-433d-b738-85383f315f4f.7cd9b.astc",
+        "remote/native/6f/6fd2e655-9d20-433d-b738-85383f315f4f.7cd9b.png",
+        "remote/native/6f/6fd2e655-9d20-433d-b738-85383f315f4f.7cd9b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl84",
+      "width": 720,
+      "height": 1000,
+      "before": 557296,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/71/718b41c2-6d05-4960-b631-d6fd1775719b.8393b.astc",
+        "remote/native/71/718b41c2-6d05-4960-b631-d6fd1775719b.8393b.png",
+        "remote/native/71/718b41c2-6d05-4960-b631-d6fd1775719b.8393b.webp"
+      ]
+    },
+    {
+      "path": "Texture/transition/bg_floor",
+      "width": 360,
+      "height": 780,
+      "before": 535747,
+      "after": 1169,
+      "removedVariants": [
+        "remote/native/75/75274fab-08a6-4a8e-8ae6-1a1dc637eb8c.ad566.png"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl21",
+      "width": 720,
+      "height": 1000,
+      "before": 543141,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/77/77a604de-03c7-404f-b8a7-b3f0fb2f479d.90a8f.astc",
+        "remote/native/77/77a604de-03c7-404f-b8a7-b3f0fb2f479d.90a8f.png",
+        "remote/native/77/77a604de-03c7-404f-b8a7-b3f0fb2f479d.90a8f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl41",
+      "width": 720,
+      "height": 1000,
+      "before": 689245,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/78/78791531-7db0-4173-9419-93c61068ccf7.69cb0.astc",
+        "remote/native/78/78791531-7db0-4173-9419-93c61068ccf7.69cb0.png",
+        "remote/native/78/78791531-7db0-4173-9419-93c61068ccf7.69cb0.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl90",
+      "width": 720,
+      "height": 1000,
+      "before": 762259,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/79/79149095-fa2c-4f17-9b80-32d9a8d90965.b73b8.astc",
+        "remote/native/79/79149095-fa2c-4f17-9b80-32d9a8d90965.b73b8.png",
+        "remote/native/79/79149095-fa2c-4f17-9b80-32d9a8d90965.b73b8.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl35",
+      "width": 720,
+      "height": 1000,
+      "before": 716838,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/7e/7e1e3527-c8df-461c-b448-c66323873c6c.2dc5c.astc",
+        "remote/native/7e/7e1e3527-c8df-461c-b448-c66323873c6c.2dc5c.png",
+        "remote/native/7e/7e1e3527-c8df-461c-b448-c66323873c6c.2dc5c.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl19",
+      "width": 720,
+      "height": 1000,
+      "before": 558071,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/7e/7eecbd41-c904-46a8-a571-d2207a9500b0.8c513.astc",
+        "remote/native/7e/7eecbd41-c904-46a8-a571-d2207a9500b0.8c513.png",
+        "remote/native/7e/7eecbd41-c904-46a8-a571-d2207a9500b0.8c513.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl111",
+      "width": 720,
+      "height": 1000,
+      "before": 659643,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/80/80ae4626-8f0a-4f85-859f-731ad54678ea.ad405.astc",
+        "remote/native/80/80ae4626-8f0a-4f85-859f-731ad54678ea.ad405.png",
+        "remote/native/80/80ae4626-8f0a-4f85-859f-731ad54678ea.ad405.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl49",
+      "width": 720,
+      "height": 1000,
+      "before": 572590,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/81/81be46be-2a58-4320-91b9-4d42d3a6b8a5.e3a33.astc",
+        "remote/native/81/81be46be-2a58-4320-91b9-4d42d3a6b8a5.e3a33.png",
+        "remote/native/81/81be46be-2a58-4320-91b9-4d42d3a6b8a5.e3a33.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl5",
+      "width": 720,
+      "height": 1000,
+      "before": 690613,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/82/82241f28-3517-4c10-87df-81ccde4837ec.d1bb4.astc",
+        "remote/native/82/82241f28-3517-4c10-87df-81ccde4837ec.d1bb4.png",
+        "remote/native/82/82241f28-3517-4c10-87df-81ccde4837ec.d1bb4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl59",
+      "width": 720,
+      "height": 1000,
+      "before": 577263,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/82/82de11ca-d99a-408c-900e-2ca222acdaa1.a7315.astc",
+        "remote/native/82/82de11ca-d99a-408c-900e-2ca222acdaa1.a7315.png",
+        "remote/native/82/82de11ca-d99a-408c-900e-2ca222acdaa1.a7315.webp"
+      ]
+    },
+    {
+      "path": "Texture/transition/object2",
+      "width": 935,
+      "height": 766,
+      "before": 509619,
+      "after": 2856,
+      "removedVariants": [
+        "remote/native/83/83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.db5d4.astc",
+        "remote/native/83/83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.db5d4.png",
+        "remote/native/83/83b96c1a-6b2f-4a37-bbbd-75dc0f83c873.db5d4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl63",
+      "width": 720,
+      "height": 1000,
+      "before": 728617,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/84/84e2bc57-9ba8-427e-a1e8-9575efcc3cd7.2092e.astc",
+        "remote/native/84/84e2bc57-9ba8-427e-a1e8-9575efcc3cd7.2092e.png",
+        "remote/native/84/84e2bc57-9ba8-427e-a1e8-9575efcc3cd7.2092e.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl47",
+      "width": 720,
+      "height": 1000,
+      "before": 547888,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/85/85172749-9784-45ab-929d-9bfcc6a3a29b.767ca.astc",
+        "remote/native/85/85172749-9784-45ab-929d-9bfcc6a3a29b.767ca.png",
+        "remote/native/85/85172749-9784-45ab-929d-9bfcc6a3a29b.767ca.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl96",
+      "width": 720,
+      "height": 1000,
+      "before": 818623,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/85/859173dc-bdc7-4350-ad3e-87257067f610.28a0f.astc",
+        "remote/native/85/859173dc-bdc7-4350-ad3e-87257067f610.28a0f.png",
+        "remote/native/85/859173dc-bdc7-4350-ad3e-87257067f610.28a0f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl40",
+      "width": 720,
+      "height": 1000,
+      "before": 733010,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/87/87c2f997-59ca-4676-b9d0-2dfdb0bffcf2.8786b.astc",
+        "remote/native/87/87c2f997-59ca-4676-b9d0-2dfdb0bffcf2.8786b.png",
+        "remote/native/87/87c2f997-59ca-4676-b9d0-2dfdb0bffcf2.8786b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl15",
+      "width": 720,
+      "height": 1000,
+      "before": 618387,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/88/8899de36-e273-469b-b311-0f2cae94a260.35cbd.astc",
+        "remote/native/88/8899de36-e273-469b-b311-0f2cae94a260.35cbd.png",
+        "remote/native/88/8899de36-e273-469b-b311-0f2cae94a260.35cbd.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl56",
+      "width": 720,
+      "height": 1000,
+      "before": 686542,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/88/88f855c2-0ea9-4f5f-b807-cd1c1510a708.63db2.astc",
+        "remote/native/88/88f855c2-0ea9-4f5f-b807-cd1c1510a708.63db2.png",
+        "remote/native/88/88f855c2-0ea9-4f5f-b807-cd1c1510a708.63db2.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl88",
+      "width": 720,
+      "height": 1000,
+      "before": 649575,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/8d/8da66ddb-2c98-4c99-93ef-0fee9237419c.a5316.astc",
+        "remote/native/8d/8da66ddb-2c98-4c99-93ef-0fee9237419c.a5316.png",
+        "remote/native/8d/8da66ddb-2c98-4c99-93ef-0fee9237419c.a5316.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl93",
+      "width": 720,
+      "height": 1000,
+      "before": 525371,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/90/9028a463-0bd4-4aa0-a6c6-b7017286988f.455e4.astc",
+        "remote/native/90/9028a463-0bd4-4aa0-a6c6-b7017286988f.455e4.png",
+        "remote/native/90/9028a463-0bd4-4aa0-a6c6-b7017286988f.455e4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl48",
+      "width": 720,
+      "height": 1000,
+      "before": 550416,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/94/94792720-fc37-4957-9242-fef3ef6bfdba.609d3.astc",
+        "remote/native/94/94792720-fc37-4957-9242-fef3ef6bfdba.609d3.png",
+        "remote/native/94/94792720-fc37-4957-9242-fef3ef6bfdba.609d3.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl44",
+      "width": 720,
+      "height": 1000,
+      "before": 648002,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/96/9641cf61-2d9e-48b1-b002-d993e4faed1d.57797.astc",
+        "remote/native/96/9641cf61-2d9e-48b1-b002-d993e4faed1d.57797.png",
+        "remote/native/96/9641cf61-2d9e-48b1-b002-d993e4faed1d.57797.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl13",
+      "width": 720,
+      "height": 1000,
+      "before": 585451,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/97/97b4a1dc-22b3-4b74-9198-1a0a953bd5ec.34140.astc",
+        "remote/native/97/97b4a1dc-22b3-4b74-9198-1a0a953bd5ec.34140.png",
+        "remote/native/97/97b4a1dc-22b3-4b74-9198-1a0a953bd5ec.34140.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl67",
+      "width": 720,
+      "height": 1000,
+      "before": 617641,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/97/97bbc1b4-d351-464c-a5bf-c02e30a6d451.654a9.astc",
+        "remote/native/97/97bbc1b4-d351-464c-a5bf-c02e30a6d451.654a9.png",
+        "remote/native/97/97bbc1b4-d351-464c-a5bf-c02e30a6d451.654a9.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl73",
+      "width": 720,
+      "height": 1000,
+      "before": 675946,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/9b/9b10b343-1fb5-46bb-8dbb-322537ebe2a7.5c7d4.astc",
+        "remote/native/9b/9b10b343-1fb5-46bb-8dbb-322537ebe2a7.5c7d4.png",
+        "remote/native/9b/9b10b343-1fb5-46bb-8dbb-322537ebe2a7.5c7d4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl46",
+      "width": 720,
+      "height": 1000,
+      "before": 576560,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/9b/9bb62e08-42d5-4794-a018-3e8b6a3512e3.38076.astc",
+        "remote/native/9b/9bb62e08-42d5-4794-a018-3e8b6a3512e3.38076.png",
+        "remote/native/9b/9bb62e08-42d5-4794-a018-3e8b6a3512e3.38076.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl94",
+      "width": 720,
+      "height": 1000,
+      "before": 733853,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/a3/a31b603a-0c6c-4f51-99df-6e5b452b51ad.50e10.astc",
+        "remote/native/a3/a31b603a-0c6c-4f51-99df-6e5b452b51ad.50e10.png",
+        "remote/native/a3/a31b603a-0c6c-4f51-99df-6e5b452b51ad.50e10.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl107",
+      "width": 720,
+      "height": 1000,
+      "before": 687779,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/a7/a782e73c-206c-42b5-930c-04469700360c.2c4b1.astc",
+        "remote/native/a7/a782e73c-206c-42b5-930c-04469700360c.2c4b1.png",
+        "remote/native/a7/a782e73c-206c-42b5-930c-04469700360c.2c4b1.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl71",
+      "width": 720,
+      "height": 1000,
+      "before": 799493,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/a7/a7ed31d5-9d53-4c10-be32-5d7f18a31859.37f0d.astc",
+        "remote/native/a7/a7ed31d5-9d53-4c10-be32-5d7f18a31859.37f0d.png",
+        "remote/native/a7/a7ed31d5-9d53-4c10-be32-5d7f18a31859.37f0d.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl76",
+      "width": 720,
+      "height": 1000,
+      "before": 545781,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/a8/a8cefe53-7f67-4970-97eb-9a370cd02a80.2ab7a.astc",
+        "remote/native/a8/a8cefe53-7f67-4970-97eb-9a370cd02a80.2ab7a.png",
+        "remote/native/a8/a8cefe53-7f67-4970-97eb-9a370cd02a80.2ab7a.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl64",
+      "width": 720,
+      "height": 1000,
+      "before": 670089,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/a9/a9c801d1-e53d-4736-91e5-dd1cab7df513.48330.astc",
+        "remote/native/a9/a9c801d1-e53d-4736-91e5-dd1cab7df513.48330.png",
+        "remote/native/a9/a9c801d1-e53d-4736-91e5-dd1cab7df513.48330.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl69",
+      "width": 720,
+      "height": 1000,
+      "before": 525477,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/aa/aa904a78-1605-4f6f-9637-f8b5f63e3173.35ce1.astc",
+        "remote/native/aa/aa904a78-1605-4f6f-9637-f8b5f63e3173.35ce1.png",
+        "remote/native/aa/aa904a78-1605-4f6f-9637-f8b5f63e3173.35ce1.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl52",
+      "width": 720,
+      "height": 1000,
+      "before": 553501,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/ae/ae68fd18-8276-4288-8fdf-cae4f4f141ad.ba784.astc",
+        "remote/native/ae/ae68fd18-8276-4288-8fdf-cae4f4f141ad.ba784.png",
+        "remote/native/ae/ae68fd18-8276-4288-8fdf-cae4f4f141ad.ba784.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl57",
+      "width": 720,
+      "height": 1000,
+      "before": 534045,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b2/b26e1b64-ba19-42c7-bc66-e8819158b0fd.a932e.astc",
+        "remote/native/b2/b26e1b64-ba19-42c7-bc66-e8819158b0fd.a932e.png",
+        "remote/native/b2/b26e1b64-ba19-42c7-bc66-e8819158b0fd.a932e.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl1",
+      "width": 720,
+      "height": 1000,
+      "before": 626772,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b2/b289f7a1-053c-4bfd-8751-82f24faaa34d.50b71.astc",
+        "remote/native/b2/b289f7a1-053c-4bfd-8751-82f24faaa34d.50b71.png",
+        "remote/native/b2/b289f7a1-053c-4bfd-8751-82f24faaa34d.50b71.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl2",
+      "width": 720,
+      "height": 1000,
+      "before": 663524,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b3/b3962d99-af58-470a-951a-6dcf74dbefc3.73633.astc",
+        "remote/native/b3/b3962d99-af58-470a-951a-6dcf74dbefc3.73633.png",
+        "remote/native/b3/b3962d99-af58-470a-951a-6dcf74dbefc3.73633.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl66",
+      "width": 720,
+      "height": 1000,
+      "before": 755938,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b4/b409db54-6ade-498a-a22e-d80c8bb0e17b.706aa.astc",
+        "remote/native/b4/b409db54-6ade-498a-a22e-d80c8bb0e17b.706aa.png",
+        "remote/native/b4/b409db54-6ade-498a-a22e-d80c8bb0e17b.706aa.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl61",
+      "width": 720,
+      "height": 1000,
+      "before": 684754,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b7/b7250cef-8bda-4743-b685-5cc31ade3ad3.5141b.astc",
+        "remote/native/b7/b7250cef-8bda-4743-b685-5cc31ade3ad3.5141b.png",
+        "remote/native/b7/b7250cef-8bda-4743-b685-5cc31ade3ad3.5141b.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl86",
+      "width": 720,
+      "height": 1000,
+      "before": 656479,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b8/b8dcbf34-ba2e-4967-b2f6-ad43f3cef01c.15a97.astc",
+        "remote/native/b8/b8dcbf34-ba2e-4967-b2f6-ad43f3cef01c.15a97.png",
+        "remote/native/b8/b8dcbf34-ba2e-4967-b2f6-ad43f3cef01c.15a97.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl7",
+      "width": 720,
+      "height": 1000,
+      "before": 581142,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/b8/b8dd039c-45a0-41a0-86ff-8eb2faba2f8a.c9b00.astc",
+        "remote/native/b8/b8dd039c-45a0-41a0-86ff-8eb2faba2f8a.c9b00.png",
+        "remote/native/b8/b8dd039c-45a0-41a0-86ff-8eb2faba2f8a.c9b00.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl39",
+      "width": 720,
+      "height": 1000,
+      "before": 681576,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/ba/ba501690-d0f3-4a09-b47a-47bf26f95b51.63386.astc",
+        "remote/native/ba/ba501690-d0f3-4a09-b47a-47bf26f95b51.63386.png",
+        "remote/native/ba/ba501690-d0f3-4a09-b47a-47bf26f95b51.63386.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl109",
+      "width": 720,
+      "height": 1000,
+      "before": 557698,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/bc/bcb7cc7c-d319-4d52-a57e-2662c84d6fb9.48ac4.astc",
+        "remote/native/bc/bcb7cc7c-d319-4d52-a57e-2662c84d6fb9.48ac4.png",
+        "remote/native/bc/bcb7cc7c-d319-4d52-a57e-2662c84d6fb9.48ac4.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl89",
+      "width": 720,
+      "height": 1000,
+      "before": 712883,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/be/be84200a-a279-4746-99aa-5971a9f1fdf4.d2ba5.astc",
+        "remote/native/be/be84200a-a279-4746-99aa-5971a9f1fdf4.d2ba5.png",
+        "remote/native/be/be84200a-a279-4746-99aa-5971a9f1fdf4.d2ba5.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl20",
+      "width": 720,
+      "height": 1000,
+      "before": 593446,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/c1/c14e0d96-ffdc-49ac-a758-fbceba1cb1bd.a6bba.astc",
+        "remote/native/c1/c14e0d96-ffdc-49ac-a758-fbceba1cb1bd.a6bba.png",
+        "remote/native/c1/c14e0d96-ffdc-49ac-a758-fbceba1cb1bd.a6bba.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl114",
+      "width": 720,
+      "height": 1000,
+      "before": 702122,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/c1/c1d39ee2-4ca4-478d-a8ae-4c15b19b75c6.dd612.astc",
+        "remote/native/c1/c1d39ee2-4ca4-478d-a8ae-4c15b19b75c6.dd612.png",
+        "remote/native/c1/c1d39ee2-4ca4-478d-a8ae-4c15b19b75c6.dd612.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl10",
+      "width": 720,
+      "height": 1000,
+      "before": 563120,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/c1/c1f4980e-32ea-419b-90fe-1a1936bcf359.1d060.astc",
+        "remote/native/c1/c1f4980e-32ea-419b-90fe-1a1936bcf359.1d060.png",
+        "remote/native/c1/c1f4980e-32ea-419b-90fe-1a1936bcf359.1d060.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl54",
+      "width": 720,
+      "height": 1000,
+      "before": 676222,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/c6/c62fbc47-0d7b-48dc-9211-67305bac2d91.782b0.astc",
+        "remote/native/c6/c62fbc47-0d7b-48dc-9211-67305bac2d91.782b0.png",
+        "remote/native/c6/c62fbc47-0d7b-48dc-9211-67305bac2d91.782b0.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl26",
+      "width": 720,
+      "height": 1000,
+      "before": 542627,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/c8/c854e4a8-1aff-420f-8f3b-5c08fa65500d.3aefa.astc",
+        "remote/native/c8/c854e4a8-1aff-420f-8f3b-5c08fa65500d.3aefa.png",
+        "remote/native/c8/c854e4a8-1aff-420f-8f3b-5c08fa65500d.3aefa.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl103",
+      "width": 720,
+      "height": 1000,
+      "before": 527679,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/ca/ca8879ab-a7d0-4d98-ab73-881543509784.23350.astc",
+        "remote/native/ca/ca8879ab-a7d0-4d98-ab73-881543509784.23350.png",
+        "remote/native/ca/ca8879ab-a7d0-4d98-ab73-881543509784.23350.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl82",
+      "width": 720,
+      "height": 1000,
+      "before": 516986,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/cd/cd2aa26f-85a4-4c37-9a1c-e5df0cbd4b19.c5aeb.astc",
+        "remote/native/cd/cd2aa26f-85a4-4c37-9a1c-e5df0cbd4b19.c5aeb.png",
+        "remote/native/cd/cd2aa26f-85a4-4c37-9a1c-e5df0cbd4b19.c5aeb.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl79",
+      "width": 720,
+      "height": 1000,
+      "before": 688567,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/cd/cdb5d1a3-061f-4241-a964-daf7c0549e8e.f71af.astc",
+        "remote/native/cd/cdb5d1a3-061f-4241-a964-daf7c0549e8e.f71af.png",
+        "remote/native/cd/cdb5d1a3-061f-4241-a964-daf7c0549e8e.f71af.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl22",
+      "width": 720,
+      "height": 1000,
+      "before": 820842,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/d0/d02d3a9b-1002-4ce2-8204-003ca8595ded.8c037.astc",
+        "remote/native/d0/d02d3a9b-1002-4ce2-8204-003ca8595ded.8c037.png",
+        "remote/native/d0/d02d3a9b-1002-4ce2-8204-003ca8595ded.8c037.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl116",
+      "width": 720,
+      "height": 1000,
+      "before": 649071,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/d2/d25e230d-f4cd-4c75-a9ea-eada91730d00.98e1a.astc",
+        "remote/native/d2/d25e230d-f4cd-4c75-a9ea-eada91730d00.98e1a.png",
+        "remote/native/d2/d25e230d-f4cd-4c75-a9ea-eada91730d00.98e1a.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl31",
+      "width": 720,
+      "height": 1000,
+      "before": 533306,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/d7/d71d76e7-4b11-4dc1-9a2b-bcf8e974536e.3fbfe.astc",
+        "remote/native/d7/d71d76e7-4b11-4dc1-9a2b-bcf8e974536e.3fbfe.png",
+        "remote/native/d7/d71d76e7-4b11-4dc1-9a2b-bcf8e974536e.3fbfe.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl12",
+      "width": 720,
+      "height": 1000,
+      "before": 556505,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/d7/d7b11580-6c98-495f-b9d8-4145873c7484.374ef.astc",
+        "remote/native/d7/d7b11580-6c98-495f-b9d8-4145873c7484.374ef.png",
+        "remote/native/d7/d7b11580-6c98-495f-b9d8-4145873c7484.374ef.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl30",
+      "width": 720,
+      "height": 1000,
+      "before": 647712,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/d9/d988fcd4-c580-49cb-8cf8-65760bf09df5.6b404.astc",
+        "remote/native/d9/d988fcd4-c580-49cb-8cf8-65760bf09df5.6b404.png",
+        "remote/native/d9/d988fcd4-c580-49cb-8cf8-65760bf09df5.6b404.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl115",
+      "width": 720,
+      "height": 1000,
+      "before": 612069,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/da/da87fee6-e315-4540-8d4f-9f9359b359f7.66d3a.astc",
+        "remote/native/da/da87fee6-e315-4540-8d4f-9f9359b359f7.66d3a.png",
+        "remote/native/da/da87fee6-e315-4540-8d4f-9f9359b359f7.66d3a.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl17",
+      "width": 720,
+      "height": 1000,
+      "before": 462302,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/de/debcb0ba-4299-4f35-9ca7-79f55167c947.e40cd.astc",
+        "remote/native/de/debcb0ba-4299-4f35-9ca7-79f55167c947.e40cd.png",
+        "remote/native/de/debcb0ba-4299-4f35-9ca7-79f55167c947.e40cd.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl99",
+      "width": 720,
+      "height": 1000,
+      "before": 637022,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/e4/e44177e7-c8c0-41fa-bda6-bfe06df7c2cc.015a7.astc",
+        "remote/native/e4/e44177e7-c8c0-41fa-bda6-bfe06df7c2cc.015a7.png",
+        "remote/native/e4/e44177e7-c8c0-41fa-bda6-bfe06df7c2cc.015a7.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl100",
+      "width": 720,
+      "height": 1000,
+      "before": 744719,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/e5/e519283e-73dd-4bd6-932b-88df61230f06.44433.astc",
+        "remote/native/e5/e519283e-73dd-4bd6-932b-88df61230f06.44433.png",
+        "remote/native/e5/e519283e-73dd-4bd6-932b-88df61230f06.44433.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl78",
+      "width": 720,
+      "height": 1000,
+      "before": 494805,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/e6/e672c55c-e2b3-4fda-855d-d12aa7bc2982.29b92.astc",
+        "remote/native/e6/e672c55c-e2b3-4fda-855d-d12aa7bc2982.29b92.png",
+        "remote/native/e6/e672c55c-e2b3-4fda-855d-d12aa7bc2982.29b92.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl50",
+      "width": 720,
+      "height": 1000,
+      "before": 584604,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/eb/ebb95624-803b-4db6-a6d9-7ee3a9cd4345.47f45.astc",
+        "remote/native/eb/ebb95624-803b-4db6-a6d9-7ee3a9cd4345.47f45.png",
+        "remote/native/eb/ebb95624-803b-4db6-a6d9-7ee3a9cd4345.47f45.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl92",
+      "width": 720,
+      "height": 1000,
+      "before": 601688,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/ed/ed217394-4211-424f-8879-c1a66bc91bd1.c5bbe.astc",
+        "remote/native/ed/ed217394-4211-424f-8879-c1a66bc91bd1.c5bbe.png",
+        "remote/native/ed/ed217394-4211-424f-8879-c1a66bc91bd1.c5bbe.webp"
+      ]
+    },
+    {
+      "path": "Texture/settlement/bg_blur",
+      "width": 579,
+      "height": 393,
+      "before": 24250,
+      "after": 962,
+      "removedVariants": [
+        "remote/native/f5/f57a1487-878e-4f85-9a82-c22945af1191.3e7da.png"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl38",
+      "width": 720,
+      "height": 1000,
+      "before": 583603,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/f5/f5b8f87a-1d4b-48a4-9953-6a30f1001a26.7782f.astc",
+        "remote/native/f5/f5b8f87a-1d4b-48a4-9953-6a30f1001a26.7782f.png",
+        "remote/native/f5/f5b8f87a-1d4b-48a4-9953-6a30f1001a26.7782f.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl60",
+      "width": 720,
+      "height": 1000,
+      "before": 716810,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/f6/f62d5c6e-521e-4302-a9f3-b6c449957f59.50125.astc",
+        "remote/native/f6/f62d5c6e-521e-4302-a9f3-b6c449957f59.50125.png",
+        "remote/native/f6/f62d5c6e-521e-4302-a9f3-b6c449957f59.50125.webp"
+      ]
+    },
+    {
+      "path": "Texture/gameMap/lvl83",
+      "width": 720,
+      "height": 1000,
+      "before": 623989,
+      "after": 2872,
+      "removedVariants": [
+        "remote/native/f9/f9ca3cc2-e738-4627-b244-f262370e167d.9f1fa.astc",
+        "remote/native/f9/f9ca3cc2-e738-4627-b244-f262370e167d.9f1fa.png",
+        "remote/native/f9/f9ca3cc2-e738-4627-b244-f262370e167d.9f1fa.webp"
+      ]
+    }
+  ]
+}

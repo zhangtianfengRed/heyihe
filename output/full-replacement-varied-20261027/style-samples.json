@@ -1,0 +1,32 @@
+[
+  {
+    "key": "celadon",
+    "name": "青绿釉·暗刻莲瓣水盂",
+    "prompt": "A broad squat celadon water vessel with short opening and low foot. PALETTE: jade sage-green, soft ivory-green highlights, medium grey-green ornament. Large clean quiet unpainted upper half, fine incised stylized lotus-lappet lines only in a graceful lower band, a small symmetric embossed cloud emblem. Tonal glaze with subtle simple lobed divisions, NO cobalt, no blue painted flowers, no dense all-over ornament. Restrained silky green surface, elegant large negative space."
+  },
+  {
+    "key": "copper-red",
+    "name": "釉里红·折枝花赏瓶",
+    "prompt": "A slender-neck pear-body ivory porcelain vase. PALETTE: warm creamy white and muted brick / cinnabar red, absolutely no blue. One graceful LARGE abstract branching camellia motif with flat stylized blossoms, broad red petals and fine reserved-white detail; sparse dots and curling red leaves; extremely thin red double line at neck and foot. Very airy composition, about 75% blank ivory. Fine clean ornamental shapes, not naturalistic botanical painting."
+  },
+  {
+    "key": "cizhou",
+    "name": "磁州风·黑白刻花笔筒",
+    "prompt": "A broad short cylindrical brush pot, no brushes, front elevation. PALETTE: creamy ivory and warm charcoal black, no cobalt or blue. Bold flowing stylized carved peony/foliate scrolls as broad ivory reserved silhouettes in a DARK middle band. Broad QUIET ivory top and bottom bands, a simple black brush-line border. Graphic black-white carved-decoration logic, matte smooth glaze, no fuzzy ink wash, no photorealistic flowers."
+  },
+  {
+    "key": "amber-glass",
+    "name": "琥珀料器·几何切面罐",
+    "prompt": "A broad squat AMBER HONEY GLASS closed jar, low seated lid with solid round knob. PALETTE warm golden amber, caramel brown, pale creamy gold, absolutely no cobalt and no blue. OPAQUE / translucent-looking but body alpha fully solid so game fragments remain visible. Large clean simple diamond-facet panels and a very narrow rhythmic ripple band; NO floral porcelain decals. Stylized calm glass material with 2-3 broad restrained bright bands, no shiny realistic highlights, not 3D render. Elegant geometric surface."
+  },
+  {
+    "key": "polychrome",
+    "name": "粉彩风·花鸟瓷盒",
+    "prompt": "A broad oval closed porcelain trinket box, PERPENDICULAR decorated lid-face view, almost no sidewall. PALETTE warm ivory ground, dusty rose pink, muted sage leaves, restrained ochre accents, thin dark brown ornament lines, NO dominant blue. An asymmetrically placed stylized ornamental bird with curling tail among two flat graphic five-petal flower shapes; large calm ivory negative space; narrow linked-petal edge border. Refined stylized enamel decoration rather than realistic botanical illustration."
+  },
+  {
+    "key": "teal-glass",
+    "name": "蓝绿套料·水波纹瓶",
+    "prompt": "A broad flattened oval MILKY GLASS perfume bottle with a short solid stopper. PALETTE deep petrol teal / peacock green and opaque pale aqua, no cobalt or white-blue porcelain styling. Broad shallow cameo overlay in three flowing wave curls with large smooth unpatterned pale aqua panels, a small geometric cloud emblem. Restrained stylized glass substance, quiet broad sheen only, body opaque for fragment readability. NO fine floral all-over decoration, no translucent background showing through body."
+  }
+]

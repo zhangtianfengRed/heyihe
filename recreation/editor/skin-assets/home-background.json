@@ -1,0 +1,8 @@
+{
+  "key": "home-background",
+  "alpha": false,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/12-reference-casual-home.png",
+  "prompt": "Create a production mobile-game BACKGROUND ONLY, portrait 720:1560 ratio. Use this approved scene as reference for the same charming warm wood ceramic-repair studio, mint wall, softly stylized casual-game materials. Remove ALL UI, logo, buttons, badges, wood note rail, collectible notes, text, main central standing vase and bottom toolbar. Leave a completely EMPTY central display space. Keep a pale cream repair cloth at lower center around 72% down, with a light oak worktable occupying lower45%, quiet mint wall and soft shelf background above. Edge-only small pot with brushes and a white bowl permitted, kept out of central 65% width. No cutout hole where removed objects were, natural continuous clean surfaces. Broad smooth game-art shading with sparse wood grain, not a photograph or puffy cartoon. Background fills canvas edge to edge, NO transparent background. No objects in bottom18%, leave unobstructed wood for a separately overlaid start button. No main vase, no text or UI whatsoever.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-a35a4594-deca-4fa2-81bb-e06075b7a404.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/home-background.png"
+}

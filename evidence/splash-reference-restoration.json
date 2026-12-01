@@ -1,0 +1,53 @@
+{
+  "source": "D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\native\\original\\start-scene\\native\\1d\\1df57be71.fdea6.png",
+  "sourceSHA256": "2e6810e06b1c46396b827d13d7649c1557405e1438a53adaab8df0a723df4ca3",
+  "spriteFrame": {
+    "name": "default_sprite_splash",
+    "rect": {
+      "x": 147,
+      "y": 3,
+      "width": 2,
+      "height": 2
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 2,
+      "height": 2
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  },
+  "method": "PNG palette/filter decode and exact atlas crop; reconstructed standalone ImageAsset/Texture2D wrapper for dangling published redirects",
+  "outputs": [
+    {
+      "relative": "start-scene/import/3a/3aea4a71-5379-4731-b99b-4d69b7e3b36d.json",
+      "bytes": 71,
+      "sha256": "ad170120ff0c004c01480f7de89e55db37a55b07ef873c65c9d64c7fb732de7c"
+    },
+    {
+      "relative": "start-scene/import/3a/3aea4a71-5379-4731-b99b-4d69b7e3b36d@6c48a.json",
+      "bytes": 117,
+      "sha256": "a30005a006b008af74d848940cdbefe5b5775d9226028e7fdb081a538763eaf2"
+    },
+    {
+      "relative": "start-scene/native/3a/3aea4a71-5379-4731-b99b-4d69b7e3b36d.png",
+      "bytes": 71,
+      "sha256": "8de1139cc6f6b0f2202d1c911d9232bed5fa38976272bd4f0812bba44a4ff2fc"
+    }
+  ]
+}

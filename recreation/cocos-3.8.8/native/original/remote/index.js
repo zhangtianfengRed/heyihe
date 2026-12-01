@@ -1,0 +1,1 @@
+/* Original remote bundle has no independent game code. */

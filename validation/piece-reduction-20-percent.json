@@ -1,0 +1,522 @@
+[
+  {
+    "level": 2,
+    "before": 20,
+    "after": 16
+  },
+  {
+    "level": 3,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 4,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 5,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 6,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 7,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 8,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 9,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 10,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 11,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 12,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 13,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 14,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 15,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 16,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 17,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 18,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 19,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 20,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 21,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 22,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 23,
+    "before": 31,
+    "after": 25
+  },
+  {
+    "level": 24,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 25,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 26,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 27,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 28,
+    "before": 33,
+    "after": 26
+  },
+  {
+    "level": 29,
+    "before": 33,
+    "after": 26
+  },
+  {
+    "level": 30,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 31,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 32,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 33,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 34,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 35,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 36,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 37,
+    "before": 31,
+    "after": 25
+  },
+  {
+    "level": 38,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 39,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 40,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 41,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 42,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 43,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 44,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 45,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 46,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 47,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 48,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 49,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 50,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 51,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 52,
+    "before": 31,
+    "after": 25
+  },
+  {
+    "level": 53,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 54,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 55,
+    "before": 33,
+    "after": 26
+  },
+  {
+    "level": 56,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 57,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 58,
+    "before": 28,
+    "after": 22
+  },
+  {
+    "level": 59,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 60,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 61,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 62,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 63,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 64,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 65,
+    "before": 34,
+    "after": 27
+  },
+  {
+    "level": 66,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 67,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 68,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 69,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 70,
+    "before": 33,
+    "after": 26
+  },
+  {
+    "level": 71,
+    "before": 34,
+    "after": 27
+  },
+  {
+    "level": 72,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 73,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 74,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 75,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 76,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 77,
+    "before": 32,
+    "after": 26
+  },
+  {
+    "level": 78,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 79,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 80,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 81,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 82,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 83,
+    "before": 34,
+    "after": 27
+  },
+  {
+    "level": 84,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 85,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 86,
+    "before": 33,
+    "after": 26
+  },
+  {
+    "level": 87,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 88,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 89,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 90,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 91,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 92,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 93,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 94,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 95,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 96,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 97,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 98,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 99,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 100,
+    "before": 35,
+    "after": 28
+  },
+  {
+    "level": 101,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 102,
+    "before": 45,
+    "after": 36
+  },
+  {
+    "level": 103,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 104,
+    "before": 30,
+    "after": 24
+  },
+  {
+    "level": 105,
+    "before": 45,
+    "after": 36
+  }
+]

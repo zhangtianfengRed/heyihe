@@ -1,0 +1,9 @@
+C:\Users\admin\AppData\Roaming\Douyin\microGameCache\resource\packages\ttfcd48a6962b4dd9802\preview\wasmcode\game.js
+C:\Users\admin\AppData\Roaming\Douyin\microGameCache\resource\packages\ttfcd48a6962b4dd9802\preview\umeng\umtrack-game.js
+C:\Users\admin\AppData\Roaming\Douyin\IndexedDB\https_minigame.zijieapi.com_0.indexeddb.leveldb\MANIFEST-000001
+C:\Users\admin\AppData\Roaming\Douyin\IndexedDB\https_minigame.zijieapi.com_0.indexeddb.leveldb\LOG
+C:\Users\admin\AppData\Roaming\Douyin\IndexedDB\https_minigame.zijieapi.com_0.indexeddb.leveldb\LOCK
+C:\Users\admin\AppData\Roaming\Douyin\IndexedDB\https_minigame.zijieapi.com_0.indexeddb.leveldb\CURRENT
+C:\Users\admin\AppData\Roaming\Douyin\microGameCache\resource\jssdk\4.31.0.0\d.ts\game\api\minigame-lynx-view-message.d.ts
+C:\Users\admin\AppData\Roaming\Douyin\microGameCache\resource\packages\ttfcd48a6962b4dd9802\preview\game.js
+C:\Users\admin\AppData\Roaming\Douyin\microGameCache\resource\packages\ttfcd48a6962b4dd9802\preview\data-package\game.js

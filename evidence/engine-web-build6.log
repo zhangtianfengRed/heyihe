@@ -1,0 +1,164 @@
+Module source "internal-constants":
+function tryDefineGlobal (name, value) {
+    const _global = typeof window === 'undefined' ? global : window;
+    if (typeof _global[name] === 'undefined') {
+        return (_global[name] = value);
+    } else {
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-return
+        return _global[name];
+    }
+}
+export const HTML5 = true;
+
+export const NATIVE = false;
+
+export const ANDROID = false;
+
+export const IOS = false;
+
+export const MAC = false;
+
+export const WINDOWS = false;
+
+export const LINUX = false;
+
+export const OHOS = false;
+
+export const OPEN_HARMONY = false;
+
+export const WECHAT = false;
+tryDefineGlobal('CC_WECHAT', false);
+
+export const WECHAT_MINI_PROGRAM = false;
+
+export const XIAOMI = false;
+tryDefineGlobal('CC_XIAOMI', false);
+
+export const ALIPAY = false;
+tryDefineGlobal('CC_ALIPAY', false);
+
+export const TAOBAO = false;
+
+export const TAOBAO_MINIGAME = false;
+
+export const BYTEDANCE = false;
+tryDefineGlobal('CC_BYTEDANCE', false);
+
+export const OPPO = false;
+tryDefineGlobal('CC_OPPO', false);
+
+export const VIVO = false;
+tryDefineGlobal('CC_VIVO', false);
+
+export const HUAWEI = false;
+tryDefineGlobal('CC_HUAWEI', false);
+
+export const MIGU = false;
+tryDefineGlobal('CC_MIGU', false);
+
+export const HONOR = false;
+tryDefineGlobal('CC_HONOR', false);
+
+export const COCOS_RUNTIME = false;
+tryDefineGlobal('CC_COCOS_RUNTIME', false);
+
+export const EDITOR = false;
+tryDefineGlobal('CC_EDITOR', false);
+
+export const EDITOR_NOT_IN_PREVIEW = false;
+
+export const PREVIEW = false;
+tryDefineGlobal('CC_PREVIEW', false);
+
+export const BUILD = true;
+tryDefineGlobal('CC_BUILD', true);
+
+export const TEST = false;
+tryDefineGlobal('CC_TEST', false);
+
+export const DEBUG = true;
+tryDefineGlobal('CC_DEBUG', true);
+
+export const SERVER_MODE = false;
+
+export const DEV = false;
+tryDefineGlobal('CC_DEV', false);
+
+export const MINIGAME = false;
+tryDefineGlobal('CC_MINIGAME', false);
+
+export const RUNTIME_BASED = false;
+tryDefineGlobal('CC_RUNTIME_BASED', false);
+
+export const SUPPORT_JIT = true;
+tryDefineGlobal('CC_SUPPORT_JIT', true);
+
+export const JSB = false;
+tryDefineGlobal('CC_JSB', false);
+
+export const NOT_PACK_PHYSX_LIBS = false;
+
+export const NET_MODE = 0;
+
+export const WEBGPU = false;
+
+export const NATIVE_CODE_BUNDLE_MODE = 2;
+
+export const WASM_SUBPACKAGE = false;
+
+export const CULL_MESHOPT = true;
+
+export const LOAD_SPINE_MANUALLY = false;
+
+export const LOAD_BOX2D_MANUALLY = false;
+
+export const LOAD_BULLET_MANUALLY = false;
+
+export const LOAD_PHYSX_MANUALLY = false;
+
+export const USE_3D = true;
+
+export const USE_UI_SKEW = false;
+
+export const USE_XR = false;
+
+export const USE_SORTING_2D = false;
+
+
+Module source "cc":
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts';
+Redirect module internal:native to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\native-binding\impl.ts
+Redirect module pal/system-info to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\system-info\web\system-info.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d-empty.ts
+Redirect module pal/screen-adapter to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\screen-adapter\web\screen-adapter.ts
+Redirect module pal/env to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\env\web\env.ts
+Redirect module pal/pacer to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\pacer\pacer-web.ts
+Redirect module pal/input to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\input\web\index.ts
+Redirect module pal/audio to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\audio\web\player.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\runtime-exports.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\index-empty.ts
+Redirect module pal/minigame to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\minigame\non-minigame.ts
+Redirect module pal/wasm to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\wasm\wasm-web.ts
+==== Performance ====
+{"# BUILD":[16835.720599999997,1527005208,1729163480],"## initialize":[8966.255,710398064,912566016],"- plugin 6 (node-resolve) - buildStart":[0.1411000000000513,7688,202186528],"- plugin 8 (commonjs) - buildStart":[0.1956000000000131,12224,202200200],"- plugin 9 (@cocos/typescript) - buildStart":[8965.7751,710361688,912562432],"## generate module graph":[6605.0584,731412840,1643980632],"- plugin 0 (commonjs--resolver) - resolveId":[10.710600000011254,13751056,1667284416],"- plugin 1 (@cocos/ccbuild|external-loader) - resolveId":[4.339200000085839,1746160,1667311728],"- plugin 2 (@cocos/ccbuild|module-overrides) - resolveId":[5.790499999975509,939824,1667334144],"- plugin 3 (virtual) - resolveId":[12.910800000017844,6034840,1667383984],"- plugin 1 (@cocos/ccbuild|external-loader) - load":[1.4355000000086875,-63648,1669799824],"- plugin 2 (@cocos/ccbuild|module-overrides) - load":[3.3879000000106316,152816,1669823136],"- plugin 3 (virtual) - load":[0.8599000000158412,-78680,1669838256],"- plugin 7 (json) - transform":[1.4747999999581225,54592,1671275896],"- plugin 8 (commonjs) - transform":[1.5926999999846885,482416,1671319240],"- plugin 10 (babel) - transform":[288.2293000000154,90468256,1672366760],"generate ast":[417.85290000008354,457048504,1667147072],"- plugin 4 (@cocos/ccbuild|module-query-plugin) - resolveId":[6.82469999989371,3657688,1667422016],"- plugin 5 (ts-paths) - resolveId":[3.7296000001679204,450104,1667443888],"- plugin 9 (@cocos/typescript) - resolveId":[881.169200000013,134680592,1669487680],"- plugin 10 (babel) - resolveId":[0.7452000000102998,171960,1660664960],"- plugin 6 (node-resolve) - resolveId":[2.2379999999920983,414216,1641431056],"- plugin 6 (node-resolve) - load":[0.8259000000070955,-322024,1669853376],"- plugin 8 (commonjs) - load":[1.064200000020719,212096,1669868496],"- plugin 9 (@cocos/typescript) - load":[14.411600000019462,13073520,1670219800],"- plugin 10 (babel) - load":[128.33489999999438,8439160,1640008016],"## sort and bind modules":[100.54589999999735,29477304,1673457968],"## mark included statements":[1153.7566000000006,54637696,1728095696],"treeshaking pass 1":[219.9431000000004,58768848,1732659632],"treeshaking pass 2":[300.9449999999997,16099752,1748759416],"treeshaking pass 3":[125.92710000000079,-26469992,1722289456],"treeshaking pass 4":[93.84549999999945,52776296,1775065784],"treeshaking pass 5":[65.56999999999971,2574952,1777640768],"treeshaking pass 6":[59.58220000000074,-10487456,1767153344],"treeshaking pass 7":[53.251899999999296,-17936568,1749216808],"treeshaking pass 8":[47.71689999999944,37949968,1787166808],"treeshaking pass 9":[47.38009999999849,-29163664,1758003176],"treeshaking pass 10":[46.09679999999935,-31614328,1726388880],"treeshaking pass 11":[43.629399999997986,34313376,1760702288],"treeshaking pass 12":[49.03229999999894,-32607056,1728095264],"- plugin 8 (commonjs) - buildEnd":[0.0897000000004482,1480,1728101736],"- plugin 9 (@cocos/typescript) - buildEnd":[9.715399999997317,1060832,1729162600]}
+====             ====
+{"out":"D:\\rev\\projects\\合一合\\recreation\\cocos-3.8.8\\build\\web","engineExports":{"cc":"cc.js"},"success":true}

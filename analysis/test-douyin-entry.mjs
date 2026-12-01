@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const source=fs.readFileSync(new URL('../recreation/editor/douyin-entry.js',import.meta.url),'utf8');
+const {createDouyinEntry}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const values=new Map();const localStorage={getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v),removeItem:k=>values.delete(k)};
+let onShow,added=false,cancel=false;
+const tt={onShow(fn){onShow=fn;},offShow(){},getLaunchOptionsSync:()=>({}),checkScene:o=>o.success({isExist:true}),checkShortcut:o=>o.success({status:{exist:added}}),addShortcut:o=>{if(cancel)o.fail({errMsg:'cancel'});else{added=true;o.success({});}},navigateToScene:o=>cancel?o.fail({errMsg:'cancel'}):o.success({})};
+const service=createDouyinEntry({tt,localStorage});await service.refresh();
+assert.equal(service.state.desktopAdded,false);
+cancel=true;await assert.rejects(service.addDesktop());assert.equal(service.state.desktopAdded,false);
+await assert.rejects(service.goSidebar());assert.equal(values.has('brain:sidebar-pending'),false);
+cancel=false;await service.goSidebar();assert.equal(service.state.sidebarDone,false);
+onShow({launch_from:'other',location:'other'});assert.equal(service.state.sidebarDone,false);
+onShow({launch_from:'homepage',location:'sidebar_card'});assert.equal(service.state.sidebarDone,true);
+await service.addDesktop();assert.equal(service.state.desktopAdded,true);
+const restored=createDouyinEntry({tt,localStorage});assert.equal(restored.state.desktopAdded,true);assert.equal(restored.state.sidebarDone,true);
+added=false;await restored.refresh();assert.equal(restored.state.desktopAdded,true);
+console.log('PASS: cancel, navigation-only, unrelated return, sidebar return, desktop confirmation, persistent completion');

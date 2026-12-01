@@ -1,0 +1,636 @@
+{
+  "scope": "all 105 regenerate and replace",
+  "preservePieceCounts": true,
+  "levels": [
+    {
+      "level": 1,
+      "name": "青绿暗纹·圆瓷盘·团鱼水波纹",
+      "block": 6,
+      "image": "/custom-levels/assets/simplified-level-001.png"
+    },
+    {
+      "level": 2,
+      "name": "青花·六方笔筒·团鱼水波纹",
+      "block": 20,
+      "image": "/custom-levels/assets/simplified-level-002.png"
+    },
+    {
+      "level": 3,
+      "name": "蓝绿套料水波纹瓶",
+      "block": 45,
+      "image": "/custom-levels/assets/fine-pattern-level-003.png"
+    },
+    {
+      "level": 4,
+      "name": "青绿釉暗纹瓶",
+      "block": 30,
+      "image": "/custom-levels/assets/fine-pattern-level-004.png"
+    },
+    {
+      "level": 5,
+      "name": "黑白刻花笔筒",
+      "block": 30,
+      "image": "/custom-levels/assets/fine-pattern-level-005.png"
+    },
+    {
+      "level": 6,
+      "name": "青花·青花赏瓶·莲瓣卷云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-006.png"
+    },
+    {
+      "level": 7,
+      "name": "青花·莲子瓷碗·绶带花结纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-007.png"
+    },
+    {
+      "level": 8,
+      "name": "琥珀套料·忍冬锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-008.png"
+    },
+    {
+      "level": 9,
+      "name": "红白折枝花卉瓶",
+      "block": 45,
+      "image": "/custom-levels/assets/level-009.png"
+    },
+    {
+      "level": 10,
+      "name": "红白釉彩·彩釉陶枕·海水祥云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-010.png"
+    },
+    {
+      "level": 11,
+      "name": "青花·瓷水盂·折枝四瓣纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-011.png"
+    },
+    {
+      "level": 12,
+      "name": "青花·盖碗·宝相团花纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-012.png"
+    },
+    {
+      "level": 13,
+      "name": "蓝绿套料·蕉叶云头纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-013.png"
+    },
+    {
+      "level": 14,
+      "name": "柔彩·瓷香炉·双蝶缠枝纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-014.png"
+    },
+    {
+      "level": 15,
+      "name": "黑白刻花·陶水盂·菱花回纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-015.png"
+    },
+    {
+      "level": 16,
+      "name": "青花·扁壁瓶·双蝶缠枝纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-016.png"
+    },
+    {
+      "level": 17,
+      "name": "青花·方瓷盒·菱花回纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-017.png"
+    },
+    {
+      "level": 18,
+      "name": "琥珀套料·如意卷草纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-018.png"
+    },
+    {
+      "level": 19,
+      "name": "青花·如意瓷枕·如意卷草纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-001.png"
+    },
+    {
+      "level": 20,
+      "name": "红白釉彩·陶香盒·山形云水纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-020.png"
+    },
+    {
+      "level": 21,
+      "name": "青花·如意瓷枕·瑞鸟云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-021.png"
+    },
+    {
+      "level": 22,
+      "name": "青花·六方笔筒·钱纹卷草纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-022.png"
+    },
+    {
+      "level": 23,
+      "name": "蓝绿套料·莲瓣卷云纹",
+      "block": 31,
+      "image": "/custom-levels/assets/level-023.png"
+    },
+    {
+      "level": 24,
+      "name": "红白釉彩·八棱瓷盒·绶带花结纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-024.png"
+    },
+    {
+      "level": 25,
+      "name": "黑白刻花·瑞兔陶塑·忍冬锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-025.png"
+    },
+    {
+      "level": 26,
+      "name": "青花·青花赏瓶·云鹤锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-026.png"
+    },
+    {
+      "level": 27,
+      "name": "青花·莲子瓷碗·海水祥云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-027.png"
+    },
+    {
+      "level": 28,
+      "name": "琥珀套料·折枝四瓣纹",
+      "block": 33,
+      "image": "/custom-levels/assets/level-028.png"
+    },
+    {
+      "level": 29,
+      "name": "柔彩·花口瓷盘·宝相团花纹",
+      "block": 33,
+      "image": "/custom-levels/assets/level-029.png"
+    },
+    {
+      "level": 30,
+      "name": "红白釉彩·彩釉陶碗·蕉叶云头纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-030.png"
+    },
+    {
+      "level": 31,
+      "name": "青花·瓷水盂·宝相团花纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-031.png"
+    },
+    {
+      "level": 32,
+      "name": "青花·盖碗·蕉叶云头纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-032.png"
+    },
+    {
+      "level": 33,
+      "name": "蓝绿套料·双蝶缠枝纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-033.png"
+    },
+    {
+      "level": 34,
+      "name": "青绿暗纹·瓷香炉·菱花回纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-034.png"
+    },
+    {
+      "level": 35,
+      "name": "黑白刻花·彩釉陶盒·如意卷草纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-035.png"
+    },
+    {
+      "level": 36,
+      "name": "青花·扁壁瓶·团鱼水波纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-036.png"
+    },
+    {
+      "level": 37,
+      "name": "青花·方瓷盒·山形云水纹",
+      "block": 31,
+      "image": "/custom-levels/assets/level-037.png"
+    },
+    {
+      "level": 38,
+      "name": "琥珀套料·瑞鸟云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-038.png"
+    },
+    {
+      "level": 39,
+      "name": "红白釉彩·圆瓷盘·钱纹卷草纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-039.png"
+    },
+    {
+      "level": 40,
+      "name": "红白釉彩·彩釉陶枕·莲瓣卷云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-040.png"
+    },
+    {
+      "level": 41,
+      "name": "青花·如意瓷枕·绶带花结纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-041.png"
+    },
+    {
+      "level": 42,
+      "name": "青花·六方笔筒·忍冬锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-042.png"
+    },
+    {
+      "level": 43,
+      "name": "蓝绿套料·云鹤锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-043.png"
+    },
+    {
+      "level": 44,
+      "name": "柔彩·八棱瓷盒·海水祥云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-044.png"
+    },
+    {
+      "level": 45,
+      "name": "黑白刻花·陶水盂·折枝四瓣纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-045.png"
+    },
+    {
+      "level": 46,
+      "name": "青花·青花赏瓶·海水祥云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-046.png"
+    },
+    {
+      "level": 47,
+      "name": "青花·莲子瓷碗·折枝四瓣纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-047.png"
+    },
+    {
+      "level": 48,
+      "name": "琥珀套料·宝相团花纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-048.png"
+    },
+    {
+      "level": 49,
+      "name": "青绿暗纹·花口瓷盘·蕉叶云头纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-049.png"
+    },
+    {
+      "level": 50,
+      "name": "红白釉彩·陶香盒·双蝶缠枝纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-050.png"
+    },
+    {
+      "level": 51,
+      "name": "青花·瓷水盂·菱花回纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-051.png"
+    },
+    {
+      "level": 52,
+      "name": "青花·盖碗·如意卷草纹",
+      "block": 31,
+      "image": "/custom-levels/assets/level-052.png"
+    },
+    {
+      "level": 53,
+      "name": "蓝绿套料·团鱼水波纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-053.png"
+    },
+    {
+      "level": 54,
+      "name": "红白釉彩·瓷香炉·山形云水纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-054.png"
+    },
+    {
+      "level": 55,
+      "name": "黑白刻花·瑞兔陶塑·瑞鸟云纹",
+      "block": 33,
+      "image": "/custom-levels/assets/level-055.png"
+    },
+    {
+      "level": 56,
+      "name": "青花·扁壁瓶·钱纹卷草纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-056.png"
+    },
+    {
+      "level": 57,
+      "name": "青花·方瓷盒·莲瓣卷云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-057.png"
+    },
+    {
+      "level": 58,
+      "name": "琥珀套料·绶带花结纹",
+      "block": 28,
+      "image": "/custom-levels/assets/level-058.png"
+    },
+    {
+      "level": 59,
+      "name": "柔彩·圆瓷盘·忍冬锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-059.png"
+    },
+    {
+      "level": 60,
+      "name": "红白釉彩·彩釉陶碗·云鹤锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-060.png"
+    },
+    {
+      "level": 61,
+      "name": "青花·如意瓷枕·忍冬锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-061.png"
+    },
+    {
+      "level": 62,
+      "name": "青花·六方笔筒·云鹤锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-062.png"
+    },
+    {
+      "level": 63,
+      "name": "蓝绿套料·海水祥云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-063.png"
+    },
+    {
+      "level": 64,
+      "name": "青绿暗纹·八棱瓷盒·折枝四瓣纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-064.png"
+    },
+    {
+      "level": 65,
+      "name": "黑白刻花·彩釉陶盒·宝相团花纹",
+      "block": 34,
+      "image": "/custom-levels/assets/level-065.png"
+    },
+    {
+      "level": 66,
+      "name": "青花·青花赏瓶·蕉叶云头纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-066.png"
+    },
+    {
+      "level": 67,
+      "name": "青花·莲子瓷碗·双蝶缠枝纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-067.png"
+    },
+    {
+      "level": 68,
+      "name": "琥珀套料·菱花回纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-068.png"
+    },
+    {
+      "level": 69,
+      "name": "红白釉彩·花口瓷盘·如意卷草纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-069.png"
+    },
+    {
+      "level": 70,
+      "name": "红白釉彩·彩釉陶枕·团鱼水波纹",
+      "block": 33,
+      "image": "/custom-levels/assets/level-070.png"
+    },
+    {
+      "level": 71,
+      "name": "青花·瓷水盂·山形云水纹",
+      "block": 34,
+      "image": "/custom-levels/assets/level-071.png"
+    },
+    {
+      "level": 72,
+      "name": "青花·盖碗·瑞鸟云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-072.png"
+    },
+    {
+      "level": 73,
+      "name": "蓝绿套料·钱纹卷草纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-073.png"
+    },
+    {
+      "level": 74,
+      "name": "柔彩·瓷香炉·莲瓣卷云纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-074.png"
+    },
+    {
+      "level": 75,
+      "name": "黑白刻花·陶水盂·绶带花结纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-075.png"
+    },
+    {
+      "level": 76,
+      "name": "青花·扁壁瓶·莲瓣卷云纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-076.png"
+    },
+    {
+      "level": 77,
+      "name": "青花·方瓷盒·绶带花结纹",
+      "block": 32,
+      "image": "/custom-levels/assets/level-077.png"
+    },
+    {
+      "level": 78,
+      "name": "琥珀套料·忍冬锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-078.png"
+    },
+    {
+      "level": 79,
+      "name": "青绿暗纹·圆瓷盘·云鹤锦纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-079.png"
+    },
+    {
+      "level": 80,
+      "name": "红白釉彩·陶香盒·海水祥云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-080.png"
+    },
+    {
+      "level": 81,
+      "name": "青花·如意瓷枕·折枝四瓣纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-081.png"
+    },
+    {
+      "level": 82,
+      "name": "青花·六方笔筒·宝相团花纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-082.png"
+    },
+    {
+      "level": 83,
+      "name": "蓝绿套料·蕉叶云头纹",
+      "block": 34,
+      "image": "/custom-levels/assets/level-083.png"
+    },
+    {
+      "level": 84,
+      "name": "红白釉彩·八棱瓷盒·双蝶缠枝纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-084.png"
+    },
+    {
+      "level": 85,
+      "name": "黑白刻花·瑞兔陶塑·菱花回纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-085.png"
+    },
+    {
+      "level": 86,
+      "name": "青花·青花赏瓶·如意卷草纹",
+      "block": 33,
+      "image": "/custom-levels/assets/level-086.png"
+    },
+    {
+      "level": 87,
+      "name": "青花·莲子瓷碗·团鱼水波纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-087.png"
+    },
+    {
+      "level": 88,
+      "name": "琥珀套料·山形云水纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-088.png"
+    },
+    {
+      "level": 89,
+      "name": "柔彩·花口瓷盘·瑞鸟云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-089.png"
+    },
+    {
+      "level": 90,
+      "name": "红白釉彩·彩釉陶碗·钱纹卷草纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-090.png"
+    },
+    {
+      "level": 91,
+      "name": "青花·瓷水盂·瑞鸟云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-091.png"
+    },
+    {
+      "level": 92,
+      "name": "青花·盖碗·钱纹卷草纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-092.png"
+    },
+    {
+      "level": 93,
+      "name": "蓝绿套料·莲瓣卷云纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-093.png"
+    },
+    {
+      "level": 94,
+      "name": "青绿暗纹·瓷香炉·绶带花结纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-094.png"
+    },
+    {
+      "level": 95,
+      "name": "黑白刻花·彩釉陶盒·忍冬锦纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-095.png"
+    },
+    {
+      "level": 96,
+      "name": "青花·扁壁瓶·云鹤锦纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-096.png"
+    },
+    {
+      "level": 97,
+      "name": "青花·方瓷盒·海水祥云纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-097.png"
+    },
+    {
+      "level": 98,
+      "name": "琥珀套料·折枝四瓣纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-098.png"
+    },
+    {
+      "level": 99,
+      "name": "红白釉彩·圆瓷盘·宝相团花纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-099.png"
+    },
+    {
+      "level": 100,
+      "name": "红白釉彩·彩釉陶枕·蕉叶云头纹",
+      "block": 35,
+      "image": "/custom-levels/assets/level-100.png"
+    },
+    {
+      "level": 101,
+      "name": "青花·如意瓷枕·双蝶缠枝纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-101.png"
+    },
+    {
+      "level": 102,
+      "name": "青花·六方笔筒·菱花回纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-102.png"
+    },
+    {
+      "level": 103,
+      "name": "蓝绿套料·如意卷草纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-103.png"
+    },
+    {
+      "level": 104,
+      "name": "柔彩·八棱瓷盒·团鱼水波纹",
+      "block": 30,
+      "image": "/custom-levels/assets/level-104.png"
+    },
+    {
+      "level": 105,
+      "name": "黑白刻花·陶水盂·山形云水纹",
+      "block": 45,
+      "image": "/custom-levels/assets/level-105.png"
+    }
+  ]
+}

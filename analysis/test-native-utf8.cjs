@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const {load}=require('./lib/runtime-fixture.cjs');
+const runtime=load(true,{globals:{TextDecoder:undefined,TextEncoder:undefined,ArrayBuffer,DataView}});
+assert.equal(vm.runInContext('typeof TextDecoder',runtime.context),'undefined');
+runtime.load('utf8.ts');
+assert.equal(vm.runInContext('typeof TextDecoder',runtime.context),'function');
+const decoder=vm.runInContext('new TextDecoder("utf-8")',runtime.context);
+const text='脑子跟不上：青花瓷 🏺 '+ '中文关卡配置'.repeat(30),bytes=new Uint8Array(Buffer.from(text,'utf8'));
+assert.equal(decoder.decode(bytes),text);assert.equal(decoder.decode(bytes.buffer),text);
+const padded=new Uint8Array(bytes.length+6);padded.set(bytes,3);assert.equal(decoder.decode(padded.subarray(3,3+bytes.length)),text);
+assert.equal(decoder.decode(new DataView(padded.buffer,3,bytes.length)),text);
+assert.equal(decoder.decode(new Uint8Array([239,187,191,65])),'A');
+const strict=vm.runInContext('new TextDecoder("utf-8",{fatal:true})',runtime.context);assert.throws(()=>strict.decode(new Uint8Array([255])),/UTF-8/);
+const record=runtime.load('utf8.js'),cjs=runtime.load('cjs-loader.mjs').default,utf8=cjs.require(record.__cjsMetaURL);
+assert.equal(utf8.read(bytes,0,bytes.length),text);assert.equal(utf8.readStrict(bytes,0,bytes.length),text);
+const existing=load(true),NativeDecoder=class{};existing.context.TextDecoder=NativeDecoder;existing.load('utf8.ts');assert.equal(existing.context.TextDecoder,NativeDecoder);
+const source=fs.readFileSync('recreation/cocos-3.8.8/assets/RestoreBootstrap.ts','utf8');assert(source.indexOf('load(utf8Compat)')>source.indexOf("for(const id of factories.keys())if(!id.startsWith('@swc/'))nativeRequire(id)"));assert(source.indexOf('load(utf8Compat)')<source.indexOf("for(const id of [...records.keys()])if(id!=='cc')instantiate(id)"));
+console.log('PASS: missing native TextDecoder, Chinese/emoji, ArrayBuffer and view offsets, BOM, invalid UTF-8, real protobuf UTF-8 module initialization, preserved native implementation, bootstrap order');

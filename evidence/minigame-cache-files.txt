@@ -1,0 +1,4 @@
+/sdcard/Android/data/com.ss.android.ugc.aweme/cache/bdp/feedback/tmg/appVConsole.txt
+/sdcard/Android/data/com.ss.android.ugc.aweme/cache/bdp/feedback/tmg/feedbackALogger.txt
+/sdcard/Android/data/com.ss.android.ugc.aweme/cache/bdp/feedback/tmg/performance.txt
+/sdcard/Android/data/com.ss.android.ugc.aweme/cache/bdp/feedback/tmg/eventLog.txt

@@ -1,0 +1,474 @@
+{
+  "version": "painted-wood-first-five-20261028",
+  "assets": {
+    "home-background": {
+      "file": "home-background.png",
+      "width": 852,
+      "height": 1847,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 852,
+        "height": 1847
+      },
+      "transparentPixels": 0
+    },
+    "game-background": {
+      "file": "game-background.png",
+      "width": 852,
+      "height": 1846,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 852,
+        "height": 1846
+      },
+      "transparentPixels": 0
+    },
+    "game-work-mat": {
+      "file": "game-work-mat-warm-v2.png",
+      "width": 958,
+      "height": 1642,
+      "rect": {
+        "x": 22,
+        "y": 29,
+        "width": 915,
+        "height": 1583
+      }
+    },
+    "work-mat": {
+      "file": "work-mat.png",
+      "width": 958,
+      "height": 1642,
+      "rect": {
+        "x": 22,
+        "y": 29,
+        "width": 915,
+        "height": 1583
+      },
+      "transparentPixels": 111443
+    },
+    "settings-panel": {
+      "file": "settings-panel.png",
+      "width": 1122,
+      "height": 1402,
+      "rect": {
+        "x": 47,
+        "y": 55,
+        "width": 1033,
+        "height": 1271
+      },
+      "transparentPixels": 251477
+    },
+    "hint-panel": {
+      "file": "hint-panel.png",
+      "width": 1191,
+      "height": 1321,
+      "rect": {
+        "x": 58,
+        "y": 52,
+        "width": 1084,
+        "height": 1210
+      },
+      "transparentPixels": 274631
+    },
+    "success-background": {
+      "file": "success-background.png",
+      "width": 853,
+      "height": 1844,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 853,
+        "height": 1844
+      },
+      "transparentPixels": 0
+    },
+    "tutorial-hand": {
+      "file": "tutorial-hand.png",
+      "width": 1237,
+      "height": 1271,
+      "rect": {
+        "x": 139,
+        "y": 106,
+        "width": 1015,
+        "height": 1101
+      },
+      "transparentPixels": 1108002
+    },
+    "photo-panel": {
+      "file": "photo-panel.png",
+      "width": 1166,
+      "height": 1349,
+      "rect": {
+        "x": 29,
+        "y": 36,
+        "width": 1110,
+        "height": 1239
+      },
+      "transparentPixels": 199821
+    },
+    "photo-button": {
+      "file": "photo-button.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 150,
+        "y": 170,
+        "width": 955,
+        "height": 916
+      },
+      "transparentPixels": 689475
+    },
+    "title-logo": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 17,
+        "y": 162,
+        "width": 612,
+        "height": 228
+      },
+      "transparentPixels": 869570
+    },
+    "nameplate": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 653,
+        "y": 234,
+        "width": 584,
+        "height": 98
+      },
+      "transparentPixels": 869570
+    },
+    "start-button": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 18,
+        "y": 553,
+        "width": 653,
+        "height": 215
+      },
+      "transparentPixels": 869570
+    },
+    "hint-button": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 714,
+        "y": 554,
+        "width": 524,
+        "height": 213
+      },
+      "transparentPixels": 869570
+    },
+    "settings-button": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 109,
+        "y": 899,
+        "width": 299,
+        "height": 288
+      },
+      "transparentPixels": 869570
+    },
+    "energy-badge": {
+      "file": "controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 562,
+        "y": 942,
+        "width": 646,
+        "height": 205
+      },
+      "transparentPixels": 869570
+    },
+    "home-title-brain": {
+      "rect": {
+        "width": 2057,
+        "x": 0,
+        "height": 764,
+        "y": 0
+      },
+      "file": "home-title-brain.png"
+    },
+      "home-title-taptap": {
+        "rect": {
+          "width": 2057,
+          "x": 0,
+          "height": 764,
+          "y": 0
+        },
+        "file": "home-title-taptap.png"
+      },
+      "home-repair-board": {
+      "rect": {
+        "y": 0,
+        "x": 0,
+        "width": 1254,
+        "height": 1254
+      },
+      "file": "home-repair-board-tools-v2.png"
+    },
+    "home-prop-0": {
+      "rect": {
+        "width": 355,
+        "x": 30,
+        "height": 320,
+        "y": 725
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-1": {
+      "rect": {
+        "width": 355,
+        "x": 750,
+        "height": 230,
+        "y": 780
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-2": {
+      "rect": {
+        "width": 310,
+        "x": 420,
+        "height": 310,
+        "y": 740
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-3": {
+      "rect": {
+        "width": 330,
+        "x": 1090,
+        "height": 310,
+        "y": 740
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-4": {
+      "rect": {
+        "width": 345,
+        "x": 25,
+        "height": 300,
+        "y": 410
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-5": {
+      "rect": {
+        "width": 280,
+        "x": 430,
+        "height": 300,
+        "y": 420
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-6": {
+      "rect": {
+        "width": 280,
+        "x": 780,
+        "height": 300,
+        "y": 420
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-7": {
+      "rect": {
+        "width": 250,
+        "x": 1140,
+        "height": 230,
+        "y": 470
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-8": {
+      "rect": {
+        "width": 275,
+        "x": 1135,
+        "height": 270,
+        "y": 100
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-9": {
+      "rect": {
+        "width": 300,
+        "x": 750,
+        "height": 280,
+        "y": 100
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-10": {
+      "rect": {
+        "width": 280,
+        "x": 65,
+        "height": 320,
+        "y": 65
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "home-prop-11": {
+      "rect": {
+        "width": 290,
+        "x": 405,
+        "height": 290,
+        "y": 75
+      },
+      "file": "home-accessories-atlas.png"
+    },
+    "sidebar-guide": {
+      "file": "sidebar-guide.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "height": 1166,
+        "width": 816
+      }
+    },
+    "desktop-icon": {
+      "rect": {
+        "y": 0,
+        "x": 0,
+        "width": 597,
+        "height": 563
+      },
+      "file": "desktop-icon-red-round.png"
+    },
+    "sidebar-icon": {
+      "rect": {
+        "y": 0,
+        "x": 0,
+        "width": 597,
+        "height": 563
+      },
+      "file": "sidebar-icon-red-round.png"
+    },
+    "energy-panel": {
+      "file": "energy-panel.png",
+      "width": 1122,
+      "height": 1402,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1122,
+        "height": 1402
+      },
+      "transparentPixels": 156221
+    },
+    "reference-button": {
+      "file": "reference-controls-atlas.png",
+      "width": 1254,
+      "height": 1254,
+      "rect": {
+        "x": 714,
+        "y": 554,
+        "width": 524,
+        "height": 213
+      },
+      "transparentPixels": 869570
+    },
+    "dialog-panel": {
+      "file": "dialog-panel.png",
+      "width": 1104,
+      "height": 1424,
+      "rect": {
+        "x": 22,
+        "y": 90,
+        "width": 1060,
+        "height": 1240
+      }
+    },
+    "dialog-close": {
+      "file": "dialog-close.png",
+      "width": 175,
+      "height": 175,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 175,
+        "height": 175
+      },
+      "transparentPixels": 8998
+    },
+    "dialog-video": {
+      "file": "dialog-video.png",
+      "width": 215,
+      "height": 150,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 215,
+        "height": 150
+      },
+      "transparentPixels": 5862
+    },
+    "dialog-reward": {
+      "file": "dialog-reward.png",
+      "width": 625,
+      "height": 205,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 625,
+        "height": 205
+      },
+      "transparentPixels": 17519
+    },
+    "reference-dialog-diagram": {
+      "file": "reference-dialog-diagram.png",
+      "width": 600,
+      "height": 565,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 565
+      },
+      "transparentPixels": 96981
+    },
+    "timeout-diagram": {
+      "file": "timeout-diagram.png",
+      "width": 1080,
+      "height": 660,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 660
+      }
+    },
+    "dialog-retry": {
+      "file": "dialog-retry.png",
+      "width": 920,
+      "height": 290,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 920,
+        "height": 290
+      }
+    },
+    "dialog-retry-icon": {
+      "file": "dialog-retry-icon.png",
+      "width": 250,
+      "height": 240,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 240
+      }
+    }
+  }
+}

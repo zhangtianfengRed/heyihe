@@ -1,0 +1,20 @@
+{
+  "families": {
+    "blue-white": 42,
+    "teal-glass": 11,
+    "celadon": 7,
+    "cizhou": 11,
+    "amber-glass": 10,
+    "copper-red": 17,
+    "polychrome": 7
+  },
+  "version": "replacement-20261027",
+  "count": 105,
+  "level3": 45,
+  "categoryCounts": {
+    "瓷器": 63,
+    "玻璃": 21,
+    "彩釉陶器": 21
+  },
+  "audit": "105 original cutter checks passed"
+}

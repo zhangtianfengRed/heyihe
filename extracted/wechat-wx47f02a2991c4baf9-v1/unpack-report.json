@@ -1,0 +1,292 @@
+[
+  {
+    "filename": "_cocos-js_assets_.wxapkg",
+    "originalBytes": 205141,
+    "decryptedBytes": 205134,
+    "count": 3,
+    "entries": [
+      {
+        "name": "/cocos-js/assets/meshopt_decoder.wasm.wasm",
+        "offset": 147,
+        "length": 4895,
+        "sha256": "bedd883e1cbe813373d9f2219bbc046ebd47195b726fc6533129de87cb6bce95"
+      },
+      {
+        "name": "/cocos-js/assets/spine.wasm",
+        "offset": 5042,
+        "length": 198912,
+        "sha256": "ac8c224c0ef18007b0faac381ead66b101b247c24130ad4ebfafbe2f6af0023b"
+      },
+      {
+        "name": "/cocos-js/assets/game.js",
+        "offset": 203954,
+        "length": 1180,
+        "sha256": "ddb8280f93cfac675ff6eeccb6c6c2a6b25f5b17f44c3915cd1df1e093100cec"
+      }
+    ]
+  },
+  {
+    "filename": "_cocos-js_chunks_.wxapkg",
+    "originalBytes": 27199,
+    "decryptedBytes": 27192,
+    "count": 1,
+    "entries": [
+      {
+        "name": "/cocos-js/chunks/game.js",
+        "offset": 54,
+        "length": 27138,
+        "sha256": "8942929f024315f04be1d56b283ab6813fdc52434bad99be064fb91ad251129c"
+      }
+    ]
+  },
+  {
+    "filename": "_subpackages_config_.wxapkg",
+    "originalBytes": 30274,
+    "decryptedBytes": 30267,
+    "count": 3,
+    "entries": [
+      {
+        "name": "/subpackages/config/config.36a98.json",
+        "offset": 195,
+        "length": 331,
+        "sha256": "726c67a8af0780a2df737f52ea79c0d40e8381ed6d1de3a5b814277eec637e88"
+      },
+      {
+        "name": "/subpackages/config/import/e3/e358a1fe-0fd3-41f4-a2a3-e15f857b1729.90c7d.json",
+        "offset": 526,
+        "length": 28271,
+        "sha256": "6ecd2860367a163532795eb06ca70c64e37afb3a1128051c80800c0d6faa43f7"
+      },
+      {
+        "name": "/subpackages/config/game.js",
+        "offset": 28797,
+        "length": 1470,
+        "sha256": "f9f4a6f7352aa1bdf9a777ebdb3b3a724940518a41987cfac4fccacb2ef80955"
+      }
+    ]
+  },
+  {
+    "filename": "_subpackages_main_.wxapkg",
+    "originalBytes": 1830,
+    "decryptedBytes": 1823,
+    "count": 2,
+    "entries": [
+      {
+        "name": "/subpackages/main/config.7cd7a.json",
+        "offset": 102,
+        "length": 261,
+        "sha256": "af0bc043146c31cdc04babe46a1f0232216483e279f10d8a8f8536c385860464"
+      },
+      {
+        "name": "/subpackages/main/game.js",
+        "offset": 363,
+        "length": 1460,
+        "sha256": "8a426f724a4a8f741343d9387528b3226612b387052e6f5110a676b4e944957e"
+      }
+    ]
+  },
+  {
+    "filename": "_subpackages_resources_.wxapkg",
+    "originalBytes": 175625,
+    "decryptedBytes": 175618,
+    "count": 18,
+    "entries": [
+      {
+        "name": "/subpackages/resources/config.7a82a.json",
+        "offset": 1318,
+        "length": 2299,
+        "sha256": "21edac87c47add5057b9eedeed10ee91371f138eddfa6697b4df9e2c59135abb"
+      },
+      {
+        "name": "/subpackages/resources/import/02/028c56bbe.fdb57.json",
+        "offset": 3617,
+        "length": 9924,
+        "sha256": "33c5108dd616bee40b6cd83ba1d9cdd4afee78c87d988fff3563955f30c500d9"
+      },
+      {
+        "name": "/subpackages/resources/import/02/02f099b75.e1efe.json",
+        "offset": 13541,
+        "length": 599,
+        "sha256": "9b1ad2805894d2cf130ae2cd8c06c8a5f5a74065850618237d59ecf4936c9874"
+      },
+      {
+        "name": "/subpackages/resources/import/04/048443a35.d0778.json",
+        "offset": 14140,
+        "length": 12823,
+        "sha256": "76c78034548f2386b9ac9f03206b568b92e2a7814febeb039e073614e85f92f0"
+      },
+      {
+        "name": "/subpackages/resources/import/07/074629f05.db1ec.json",
+        "offset": 26963,
+        "length": 10299,
+        "sha256": "16d3b23238267f6d4b8ad895c7166322abee59a8aeb46fb3b58ba4a3583ba7ac"
+      },
+      {
+        "name": "/subpackages/resources/import/0a/0a6840fb0.4b42d.json",
+        "offset": 37262,
+        "length": 595,
+        "sha256": "96776ac19a52a2b56202830648641493da694056037a81d9a279b8a41e95d735"
+      },
+      {
+        "name": "/subpackages/resources/import/0a/0a7955789.41483.json",
+        "offset": 37857,
+        "length": 13118,
+        "sha256": "f0164360cd4b01241dc153dfed319aa17bac8b3e10c32aeb8495b71d0d1d113e"
+      },
+      {
+        "name": "/subpackages/resources/import/0d/0d25ad000.fdf17.json",
+        "offset": 50975,
+        "length": 28749,
+        "sha256": "8bad5b23b383a80873a7e78557d37ca21d56e88e25a1d41f6379ed4041f44049"
+      },
+      {
+        "name": "/subpackages/resources/import/1a/1a6840fb0.4fbd3.json",
+        "offset": 79724,
+        "length": 76,
+        "sha256": "5d34a43c958e6ab7b4aa4024892081170e5c87ed4d3054caa3feb4c7eebc1b9a"
+      },
+      {
+        "name": "/subpackages/resources/import/1a/1a6840fb0@6c48a.0f2fb.json",
+        "offset": 79800,
+        "length": 91,
+        "sha256": "8a6846df980bb8a563be6c32b294f8314d15fb17199ee8265beaf296e1c5ef7d"
+      },
+      {
+        "name": "/subpackages/resources/import/27/2750736b-8988-403b-82c7-7bb3fea7b6ed.d0cd6.json",
+        "offset": 79891,
+        "length": 2474,
+        "sha256": "0ed86646a303439bcf045302bc37875683068b892d933f6969499fc2dcc2994f"
+      },
+      {
+        "name": "/subpackages/resources/import/68/688b3cc3-118b-4ea1-ad2a-a8ed492b5bbc.c490c.json",
+        "offset": 82365,
+        "length": 1980,
+        "sha256": "cd7756640bd45ba38aeea25300924dc0bc63935d76a861a046b34b6bad6ebd38"
+      },
+      {
+        "name": "/subpackages/resources/import/8f/8f839300-2233-48d6-997f-8414861beb0d.4d2e1.json",
+        "offset": 84345,
+        "length": 2156,
+        "sha256": "79aca737e28371fe21d645c53af4e158cdfb8dd51928e7864ca72494e167ebe3"
+      },
+      {
+        "name": "/subpackages/resources/import/b8/b8740ff8-191b-4312-b41b-9a557ed87607.2c717.json",
+        "offset": 86501,
+        "length": 3603,
+        "sha256": "db9604769e07bf1d2011d0a6650d84277331a5b99d6c117216248c8e256e9734"
+      },
+      {
+        "name": "/subpackages/resources/import/eb/ebd48408-a430-43d6-b7db-60774521498c.c8b6e.bin",
+        "offset": 90104,
+        "length": 270,
+        "sha256": "543436ee288fc4918f08f6d937378c61f67a5a2b5a17f8c82e9c1d2112da6e79"
+      },
+      {
+        "name": "/subpackages/resources/import/eb/ebd48408-a430-43d6-b7db-60774521498c.c8b6e.json",
+        "offset": 90374,
+        "length": 2401,
+        "sha256": "d199009fcb50a45be893059d9c1d4561d3a9bd99c06277ac49aeabf835d088f2"
+      },
+      {
+        "name": "/subpackages/resources/native/1a/1a6840fb0.d8d60.png",
+        "offset": 92775,
+        "length": 81358,
+        "sha256": "467fa0e43a1fc83dada18a78378c03f1d13c79b703ac72266ec27f4325d64104"
+      },
+      {
+        "name": "/subpackages/resources/game.js",
+        "offset": 174133,
+        "length": 1485,
+        "sha256": "2f9d44752f675a738d6c63404dfecfcbf029c62e3f23e1c4ea502fb38a20e3c9"
+      }
+    ]
+  },
+  {
+    "filename": "_subpackages_Script_bundle_.wxapkg",
+    "originalBytes": 162413,
+    "decryptedBytes": 162406,
+    "count": 2,
+    "entries": [
+      {
+        "name": "/subpackages/Script_bundle/config.6fe92.json",
+        "offset": 120,
+        "length": 270,
+        "sha256": "4dcb176ef65f59643ff9c94baee5282c74eb5f8b3711b497fa04cec0df5607b5"
+      },
+      {
+        "name": "/subpackages/Script_bundle/game.js",
+        "offset": 390,
+        "length": 162016,
+        "sha256": "7d19b18e60d5bc6c94a5c0a158574aef054995a3c5df1ca8a67026ce84c43acc"
+      }
+    ]
+  },
+  {
+    "filename": "__APP__.wxapkg",
+    "originalBytes": 2702406,
+    "decryptedBytes": 2702399,
+    "count": 10,
+    "entries": [
+      {
+        "name": "/assets/internal/config.27cac.json",
+        "offset": 451,
+        "length": 1856,
+        "sha256": "8faef23656c9cc3d1791256c8afc3b6eb9a64abfa3db2d723952cff7a9aae61c"
+      },
+      {
+        "name": "/assets/internal/import/02/02d925cee.dc530.json",
+        "offset": 2307,
+        "length": 95640,
+        "sha256": "c14fe57b30cd3c5d84509cc84417e52169a365f31051594a16a779be04fefa21"
+      },
+      {
+        "name": "/assets/start-scene/config.72e07.json",
+        "offset": 97947,
+        "length": 767,
+        "sha256": "003d6d2ca2e4c78dfbaed6c572ff0d552872f6bd0b988f06f3748c3bbeb23c8e"
+      },
+      {
+        "name": "/assets/start-scene/import/0d/0d96918d8.cf40f.json",
+        "offset": 98714,
+        "length": 5646,
+        "sha256": "14a488e2158a4187047ed3a6b449334dfc5f9ee8fa989041db5216edf9e0bc68"
+      },
+      {
+        "name": "/assets/start-scene/native/1d/1df57be71.fdea6.png",
+        "offset": 104360,
+        "length": 2641,
+        "sha256": "2e6810e06b1c46396b827d13d7649c1557405e1438a53adaab8df0a723df4ca3"
+      },
+      {
+        "name": "/openDataContext/render/avatar.png",
+        "offset": 107001,
+        "length": 95816,
+        "sha256": "45cb272603048bc3fd09c53337993bb1117e00b4f0530f3559450f0572a2c459"
+      },
+      {
+        "name": "/src/settings.b3691.json",
+        "offset": 202817,
+        "length": 2229,
+        "sha256": "68efd5709c7ec4aaa377e22064ee410fefc4aeb76a36e1d4231e8dcad7f1e33b"
+      },
+      {
+        "name": "/game.js",
+        "offset": 205046,
+        "length": 2431223,
+        "sha256": "b3fe381505d22b8aba9b3778a805585252c00d28fc97967d10bd576f7b6772a5"
+      },
+      {
+        "name": "/app-config.json",
+        "offset": 2636269,
+        "length": 580,
+        "sha256": "f6fb7429fef6c2f4fe06eb17bef40b920723f69fa7155ff194baa1946ce7b850"
+      },
+      {
+        "name": "/subContext.js",
+        "offset": 2636849,
+        "length": 65550,
+        "sha256": "8d888831db8784c5a4494baa39034763c1ad869cd6c42ab655467bc46ce46bbf"
+      }
+    ]
+  }
+]

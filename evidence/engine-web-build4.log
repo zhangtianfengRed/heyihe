@@ -1,0 +1,251 @@
+Module source "internal-constants":
+function tryDefineGlobal (name, value) {
+    const _global = typeof window === 'undefined' ? global : window;
+    if (typeof _global[name] === 'undefined') {
+        return (_global[name] = value);
+    } else {
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-return
+        return _global[name];
+    }
+}
+export const HTML5 = true;
+
+export const NATIVE = false;
+
+export const ANDROID = false;
+
+export const IOS = false;
+
+export const MAC = false;
+
+export const WINDOWS = false;
+
+export const LINUX = false;
+
+export const OHOS = false;
+
+export const OPEN_HARMONY = false;
+
+export const WECHAT = false;
+tryDefineGlobal('CC_WECHAT', false);
+
+export const WECHAT_MINI_PROGRAM = false;
+
+export const XIAOMI = false;
+tryDefineGlobal('CC_XIAOMI', false);
+
+export const ALIPAY = false;
+tryDefineGlobal('CC_ALIPAY', false);
+
+export const TAOBAO = false;
+
+export const TAOBAO_MINIGAME = false;
+
+export const BYTEDANCE = false;
+tryDefineGlobal('CC_BYTEDANCE', false);
+
+export const OPPO = false;
+tryDefineGlobal('CC_OPPO', false);
+
+export const VIVO = false;
+tryDefineGlobal('CC_VIVO', false);
+
+export const HUAWEI = false;
+tryDefineGlobal('CC_HUAWEI', false);
+
+export const MIGU = false;
+tryDefineGlobal('CC_MIGU', false);
+
+export const HONOR = false;
+tryDefineGlobal('CC_HONOR', false);
+
+export const COCOS_RUNTIME = false;
+tryDefineGlobal('CC_COCOS_RUNTIME', false);
+
+export const EDITOR = false;
+tryDefineGlobal('CC_EDITOR', false);
+
+export const EDITOR_NOT_IN_PREVIEW = false;
+
+export const PREVIEW = false;
+tryDefineGlobal('CC_PREVIEW', false);
+
+export const BUILD = true;
+tryDefineGlobal('CC_BUILD', true);
+
+export const TEST = false;
+tryDefineGlobal('CC_TEST', false);
+
+export const DEBUG = true;
+tryDefineGlobal('CC_DEBUG', true);
+
+export const SERVER_MODE = false;
+
+export const DEV = false;
+tryDefineGlobal('CC_DEV', false);
+
+export const MINIGAME = false;
+tryDefineGlobal('CC_MINIGAME', false);
+
+export const RUNTIME_BASED = false;
+tryDefineGlobal('CC_RUNTIME_BASED', false);
+
+export const SUPPORT_JIT = true;
+tryDefineGlobal('CC_SUPPORT_JIT', true);
+
+export const JSB = false;
+tryDefineGlobal('CC_JSB', false);
+
+export const NOT_PACK_PHYSX_LIBS = false;
+
+export const NET_MODE = 0;
+
+export const WEBGPU = false;
+
+export const NATIVE_CODE_BUNDLE_MODE = 2;
+
+export const WASM_SUBPACKAGE = false;
+
+export const CULL_MESHOPT = true;
+
+export const LOAD_SPINE_MANUALLY = false;
+
+export const LOAD_BOX2D_MANUALLY = false;
+
+export const LOAD_BULLET_MANUALLY = false;
+
+export const LOAD_PHYSX_MANUALLY = false;
+
+export const USE_3D = true;
+
+export const USE_UI_SKEW = false;
+
+export const USE_XR = false;
+
+export const USE_SORTING_2D = false;
+
+
+Module source "cc":
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts';
+SyntaxError: C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\webgl2\webgl2-device.ts: Missing class properties transform.
+  104 |         return this._swapchain!.blitManager;
+  105 |     }
+> 106 |     private _swapchain: WebGL2Swapchain | null = null;
+      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  107 |     private _context: WebGL2RenderingContext | null = null;
+  108 |     private _bindingMappings: IWebGL2BindingMapping | null = null;
+  109 |     protected _textureExclusive = new Array<boolean>(Format.COUNT);
+    at File.buildCodeFrameError (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\transformation\file\file.js:249:12)
+    at NodePath.buildCodeFrameError (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\index.js:106:21)
+    at pushBody (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-classes\lib\transformClass.js:113:20)
+    at buildBody (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-classes\lib\transformClass.js:94:5)
+    at classTransformer (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-classes\lib\transformClass.js:475:5)
+    at transformClass (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-classes\lib\transformClass.js:505:10)
+    at PluginPass.ClassExpression (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-classes\lib\index.js:54:77)
+    at newFn (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\visitors.js:159:21)
+    at NodePath._call (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:46:20)
+    at NodePath.call (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:36:17)
+    at NodePath.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:84:31)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:96:16)
+    at TraversalContext.visitSingle (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:72:19)
+    at TraversalContext.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:121:19)
+    at traverseNode (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\traverse-node.js:18:17)
+    at NodePath.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:90:52)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:96:16)
+    at TraversalContext.visitMultiple (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:67:17)
+    at TraversalContext.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:119:19)
+    at traverseNode (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\traverse-node.js:18:17)
+    at NodePath.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:90:52)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:96:16)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:101:21)
+    at TraversalContext.visitSingle (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:72:19)
+    at TraversalContext.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:121:19)
+    at traverseNode (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\traverse-node.js:18:17)
+    at NodePath.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:90:52)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:96:16)
+    at TraversalContext.visitMultiple (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:67:17)
+    at TraversalContext.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:119:19)
+    at traverseNode (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\traverse-node.js:18:17)
+    at NodePath.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\path\context.js:90:52)
+    at TraversalContext.visitQueue (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:96:16)
+    at TraversalContext.visitSingle (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:72:19)
+    at TraversalContext.visit (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\context.js:121:19)
+    at traverseNode (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\traverse-node.js:18:17)
+    at traverse (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\traverse\lib\index.js:50:34)
+    at transformFile (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\transformation\index.js:108:29)
+    at transformFile.next (<anonymous>)
+    at run (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\transformation\index.js:35:12)
+    at run.next (<anonymous>)
+    at transform (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\transform.js:29:41)
+    at transform.next (<anonymous>)
+    at step (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\gensync\index.js:261:32)
+    at C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\gensync\index.js:273:13
+    at async.call.result.err.err (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\gensync\index.js:223:11) {
+  code: 'PLUGIN_ERROR',
+  pluginCode: 'BABEL_TRANSFORM_ERROR',
+  plugin: 'babel',
+  hook: 'transform',
+  id: 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\webgl2\\webgl2-device.ts',
+  watchFiles: [
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\animation\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\sorting\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\webgl2\\webgl2-device.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\global-exports.ts'
+  ]
+}
+Redirect module internal:native to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\native-binding\impl.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version-3.8.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\runtime-exports.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\index-empty.ts
+Redirect module pal/system-info to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\system-info\web\system-info.ts
+Redirect module pal/audio to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\audio\web\player.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate-3.8.ts
+Redirect module pal/screen-adapter to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\screen-adapter\web\screen-adapter.ts
+Redirect module pal/wasm to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\wasm\wasm-web.ts
+"@cocos/dragonbones-js" is imported by "cocos/dragon-bones/index.ts", but could not be resolved – treating it as an external dependency.

@@ -1,0 +1,19 @@
+{
+  "total": 105,
+  "originalPieceCountsPreserved": true,
+  "level3Pieces": 45,
+  "browserPassed": 105,
+  "manualGameScreensChecked": [
+    1,
+    3,
+    25,
+    105
+  ],
+  "editorLevel3Preview": {
+    "target": 45,
+    "actual": 45
+  },
+  "visualGalleryReviewed": true,
+  "installed": "D:/合一合关卡编辑器",
+  "backup": "D:/合一合关卡编辑器/backups/before-full-replacement-20261027"
+}

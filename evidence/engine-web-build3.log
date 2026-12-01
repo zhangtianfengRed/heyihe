@@ -1,0 +1,205 @@
+Module source "internal-constants":
+function tryDefineGlobal (name, value) {
+    const _global = typeof window === 'undefined' ? global : window;
+    if (typeof _global[name] === 'undefined') {
+        return (_global[name] = value);
+    } else {
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-return
+        return _global[name];
+    }
+}
+export const HTML5 = true;
+
+export const NATIVE = false;
+
+export const ANDROID = false;
+
+export const IOS = false;
+
+export const MAC = false;
+
+export const WINDOWS = false;
+
+export const LINUX = false;
+
+export const OHOS = false;
+
+export const OPEN_HARMONY = false;
+
+export const WECHAT = false;
+tryDefineGlobal('CC_WECHAT', false);
+
+export const WECHAT_MINI_PROGRAM = false;
+
+export const XIAOMI = false;
+tryDefineGlobal('CC_XIAOMI', false);
+
+export const ALIPAY = false;
+tryDefineGlobal('CC_ALIPAY', false);
+
+export const TAOBAO = false;
+
+export const TAOBAO_MINIGAME = false;
+
+export const BYTEDANCE = false;
+tryDefineGlobal('CC_BYTEDANCE', false);
+
+export const OPPO = false;
+tryDefineGlobal('CC_OPPO', false);
+
+export const VIVO = false;
+tryDefineGlobal('CC_VIVO', false);
+
+export const HUAWEI = false;
+tryDefineGlobal('CC_HUAWEI', false);
+
+export const MIGU = false;
+tryDefineGlobal('CC_MIGU', false);
+
+export const HONOR = false;
+tryDefineGlobal('CC_HONOR', false);
+
+export const COCOS_RUNTIME = false;
+tryDefineGlobal('CC_COCOS_RUNTIME', false);
+
+export const EDITOR = false;
+tryDefineGlobal('CC_EDITOR', false);
+
+export const EDITOR_NOT_IN_PREVIEW = false;
+
+export const PREVIEW = false;
+tryDefineGlobal('CC_PREVIEW', false);
+
+export const BUILD = true;
+tryDefineGlobal('CC_BUILD', true);
+
+export const TEST = false;
+tryDefineGlobal('CC_TEST', false);
+
+export const DEBUG = true;
+tryDefineGlobal('CC_DEBUG', true);
+
+export const SERVER_MODE = false;
+
+export const DEV = false;
+tryDefineGlobal('CC_DEV', false);
+
+export const MINIGAME = false;
+tryDefineGlobal('CC_MINIGAME', false);
+
+export const RUNTIME_BASED = false;
+tryDefineGlobal('CC_RUNTIME_BASED', false);
+
+export const SUPPORT_JIT = true;
+tryDefineGlobal('CC_SUPPORT_JIT', true);
+
+export const JSB = false;
+tryDefineGlobal('CC_JSB', false);
+
+export const NOT_PACK_PHYSX_LIBS = false;
+
+export const NET_MODE = 0;
+
+export const WEBGPU = false;
+
+export const NATIVE_CODE_BUNDLE_MODE = 2;
+
+export const WASM_SUBPACKAGE = false;
+
+export const CULL_MESHOPT = true;
+
+export const LOAD_SPINE_MANUALLY = false;
+
+export const LOAD_BOX2D_MANUALLY = false;
+
+export const LOAD_BULLET_MANUALLY = false;
+
+export const LOAD_PHYSX_MANUALLY = false;
+
+export const USE_3D = true;
+
+export const USE_UI_SKEW = false;
+
+export const USE_XR = false;
+
+export const USE_SORTING_2D = false;
+
+
+Module source "cc":
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts';
+Error: Cannot find module '@babel/preset-env'
+Require stack:
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\babel.config.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\config\files\module-types.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\config\files\configuration.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\config\files\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\helper-remap-async-to-generator\lib\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\plugin-transform-async-generator-functions\lib\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\node_modules\@babel\preset-env\lib\available-plugins.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\node_modules\@babel\preset-env\lib\filter-items.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\node_modules\@babel\preset-env\lib\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\modules\transformer\lib\babel\presets.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\modules\transformer\lib\babel\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\modules\transformer\lib\index.js
+- C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\ccbuild\lib\src\index.js
+- D:\rev\projects\合一合\analysis\build-web.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1116:12)
+    at Module._load (node:internal/modules/cjs/loader:1285:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1600:12)
+    at require (node:internal/modules/helpers:153:16)
+    at module.exports (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\babel.config.js:6:14)
+    at startHiding - secret - don't use this - v1 (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\@babel\core\lib\errors\rewrite-stack-trace.js:59:12) {
+  code: 'PLUGIN_ERROR',
+  requireStack: [
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\babel.config.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\core\\lib\\config\\files\\module-types.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\core\\lib\\config\\files\\configuration.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\core\\lib\\config\\files\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\core\\lib\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\helper-remap-async-to-generator\\lib\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@babel\\plugin-transform-async-generator-functions\\lib\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\node_modules\\@babel\\preset-env\\lib\\available-plugins.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\node_modules\\@babel\\preset-env\\lib\\filter-items.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\node_modules\\@babel\\preset-env\\lib\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\modules\\transformer\\lib\\babel\\presets.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\modules\\transformer\\lib\\babel\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\modules\\transformer\\lib\\index.js',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\node_modules\\@cocos\\ccbuild\\lib\\src\\index.js',
+    'D:\\rev\\projects\\合一合\\analysis\\build-web.cjs'
+  ],
+  pluginCode: 'MODULE_NOT_FOUND',
+  plugin: 'babel',
+  hook: 'transform',
+  id: 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts',
+  watchFiles: [
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts'
+  ]
+}

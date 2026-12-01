@@ -1,0 +1,305 @@
+Module source "internal-constants":
+function tryDefineGlobal (name, value) {
+    const _global = typeof window === 'undefined' ? global : window;
+    if (typeof _global[name] === 'undefined') {
+        return (_global[name] = value);
+    } else {
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-return
+        return _global[name];
+    }
+}
+export const HTML5 = true;
+
+export const NATIVE = false;
+
+export const ANDROID = false;
+
+export const IOS = false;
+
+export const MAC = false;
+
+export const WINDOWS = false;
+
+export const LINUX = false;
+
+export const OHOS = false;
+
+export const OPEN_HARMONY = false;
+
+export const WECHAT = false;
+tryDefineGlobal('CC_WECHAT', false);
+
+export const WECHAT_MINI_PROGRAM = false;
+
+export const XIAOMI = false;
+tryDefineGlobal('CC_XIAOMI', false);
+
+export const ALIPAY = false;
+tryDefineGlobal('CC_ALIPAY', false);
+
+export const TAOBAO = false;
+
+export const TAOBAO_MINIGAME = false;
+
+export const BYTEDANCE = false;
+tryDefineGlobal('CC_BYTEDANCE', false);
+
+export const OPPO = false;
+tryDefineGlobal('CC_OPPO', false);
+
+export const VIVO = false;
+tryDefineGlobal('CC_VIVO', false);
+
+export const HUAWEI = false;
+tryDefineGlobal('CC_HUAWEI', false);
+
+export const MIGU = false;
+tryDefineGlobal('CC_MIGU', false);
+
+export const HONOR = false;
+tryDefineGlobal('CC_HONOR', false);
+
+export const COCOS_RUNTIME = false;
+tryDefineGlobal('CC_COCOS_RUNTIME', false);
+
+export const EDITOR = false;
+tryDefineGlobal('CC_EDITOR', false);
+
+export const EDITOR_NOT_IN_PREVIEW = false;
+
+export const PREVIEW = false;
+tryDefineGlobal('CC_PREVIEW', false);
+
+export const BUILD = true;
+tryDefineGlobal('CC_BUILD', true);
+
+export const TEST = false;
+tryDefineGlobal('CC_TEST', false);
+
+export const DEBUG = true;
+tryDefineGlobal('CC_DEBUG', true);
+
+export const SERVER_MODE = false;
+
+export const DEV = false;
+tryDefineGlobal('CC_DEV', false);
+
+export const MINIGAME = false;
+tryDefineGlobal('CC_MINIGAME', false);
+
+export const RUNTIME_BASED = false;
+tryDefineGlobal('CC_RUNTIME_BASED', false);
+
+export const SUPPORT_JIT = true;
+tryDefineGlobal('CC_SUPPORT_JIT', true);
+
+export const JSB = false;
+tryDefineGlobal('CC_JSB', false);
+
+export const NOT_PACK_PHYSX_LIBS = false;
+
+export const NET_MODE = 0;
+
+export const WEBGPU = false;
+
+export const NATIVE_CODE_BUNDLE_MODE = 2;
+
+export const WASM_SUBPACKAGE = false;
+
+export const CULL_MESHOPT = true;
+
+export const LOAD_SPINE_MANUALLY = false;
+
+export const LOAD_BOX2D_MANUALLY = false;
+
+export const LOAD_BULLET_MANUALLY = false;
+
+export const LOAD_PHYSX_MANUALLY = false;
+
+export const USE_3D = true;
+
+export const USE_UI_SKEW = false;
+
+export const USE_XR = false;
+
+export const USE_SORTING_2D = false;
+
+
+Module source "cc":
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-box2d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-framework.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts';
+export * from 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts';
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d-empty.ts
+Redirect module internal:native to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\native-binding\impl.ts
+Redirect module pal/system-info to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\system-info\web\system-info.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version-3.8.ts
+Redirect module pal/audio to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\audio\web\player.ts
+Redirect module pal/screen-adapter to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\screen-adapter\web\screen-adapter.ts
+Redirect module pal/env to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\env\web\env.ts
+Redirect module pal/pacer to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\pacer\pacer-web.ts
+Redirect module pal/input to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\input\web\index.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\runtime-exports.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\index-empty.ts
+Redirect module pal/minigame to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\minigame\non-minigame.ts
+Redirect module C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate.ts to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate-3.8.ts
+Redirect module pal/wasm to C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\pal\wasm\wasm-web.ts
+Error [RollupError]: Could not resolve "../../../DebugInfos" from "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/core/platform/debug.ts"
+    at getRollupError (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\rollup\dist\shared\parseAst.js:285:41)
+    at Object.error (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\rollup\dist\shared\parseAst.js:281:42)
+    at ModuleLoader.handleInvalidResolvedId (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\rollup\dist\shared\rollup.js:21313:36)
+    at C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\rollup\dist\shared\rollup.js:21273:26 {
+  code: 'UNRESOLVED_IMPORT',
+  exporter: '../../../DebugInfos',
+  id: 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\platform\\debug.ts',
+  watchFiles: [
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-framework.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\3d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-box2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\audio\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\webgl\\webgl-device.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\global-exports.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\sorting\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\assembler\\graphics\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\components\\graphics.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\math\\affine-transform.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\predefine.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\legacy.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\render-scene\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\core\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\rendering\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\scene-graph\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\misc\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\game\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\root.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\serialization\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\asset\\assets\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\asset\\asset-manager\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\extensions\\ccpool\\node-pool.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\input\\types\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\input\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\native-binding\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\particle-2d\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\components\\mask.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\animation\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\webgl2\\webgl2-device.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\rendering\\custom\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\components\\rich-text.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\spine\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\ui\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\physics-2d\\builtin\\intersection-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\tween\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\physics-2d\\framework\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\tiledmap\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\web-view\\web-view.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\profiler\\profiler.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\video\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\particle\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\3d\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\physics-2d\\box2d\\instantiate.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\assembler\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\render-data.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\mesh-buffer.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\stencil-manager.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\event\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\batcher-2d.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\assets\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\framework\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\components\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\base.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\renderer\\deprecated.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\2d\\utils\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\audio\\audio-downloader.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\audio\\audio-source.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\audio\\deprecated.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\audio\\audio-clip.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\pal\\audio\\type.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\CCFactory.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\CCSlot.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\CCTextureData.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\CCArmatureDisplay.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\ArmatureCache.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\DragonBonesAsset.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\DragonBonesAtlasAsset.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\ArmatureDisplay.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\AttachUtil.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\dragon-bones\\assembler\\index.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\base\\device.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\base\\states\\sampler.ts',
+    'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\cocos\\gfx\\webgl\\webgl-descriptor-set.ts',
+    ... 682 more items
+  ]
+}
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/CCArmatureDisplay.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/index.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/ArmatureDisplay.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/CCSlot.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/physics-world.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/CCTextureData.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/CCFactory.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/rigid-body.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/physics-contact.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/dragonbones-js" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/dragon-bones/ArmatureCache.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/shapes/shape-2d.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/hinge-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/distance-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/platform/physics-ray-cast-callback.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/wheel-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/shapes/polygon-shape-2d.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/platform/physics-debug-draw.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/relative-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/shapes/box-shape-2d.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/mouse-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/platform/physics-aabb-query-callback.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/slider-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/fixed-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/shapes/circle-shape-2d.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/joints/spring-joint.ts", but could not be resolved – treating it as an external dependency.
+"@cocos/box2d" is imported by "../../C:/ProgramData/Cocos/editors/Creator/3.8.8/resources/resources/3d/engine/cocos/physics-2d/box2d/platform/physics-contact-listener.ts", but could not be resolved – treating it as an external dependency.

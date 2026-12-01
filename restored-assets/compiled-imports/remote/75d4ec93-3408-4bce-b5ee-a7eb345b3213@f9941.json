@@ -1,0 +1,59 @@
+[
+  1,
+  [
+    "1dc3b1034@6c48a"
+  ],
+  [
+    "_textureSource"
+  ],
+  [
+    "cc.SpriteFrame"
+  ],
+  0,
+  [
+    {
+      "name": "titlebg",
+      "rect": {
+        "x": 279,
+        "y": 318,
+        "width": 253,
+        "height": 66
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 66
+      },
+      "rotated": true,
+      "capInsets": [
+        98,
+        0,
+        98,
+        0
+      ],
+      "packable": true,
+      "pixelsToUnit": 100,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "meshType": 0
+    }
+  ],
+  [
+    0
+  ],
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "moduleRegistrations": 119,
+  "exactComparisons": 807,
+  "includes": "all 105 current outlines, 3 seeds, strict/non-strict, boundaries, holes, triangulation",
+  "refactoredManifest": {
+    "renamedBindings": 6548,
+    "extractedImplementations": 619,
+    "mergedAsyncForwarders": 60,
+    "expandedSequences": 1213,
+    "explicitBranches": 562,
+    "separatedDeclarations": 2147
+  }
+}

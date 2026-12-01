@@ -1,0 +1,85 @@
+[
+  1,
+  [
+    "033K2o85ZAA7+kPl9zeSQ2"
+  ],
+  [
+    "_effectAsset"
+  ],
+  [
+    [
+      "cc.EffectAsset",
+      [
+        "_name",
+        "shaders",
+        "techniques"
+      ],
+      0
+    ],
+    [
+      "cc.Material",
+      [
+        "_name",
+        "_props",
+        "_states",
+        "_defines"
+      ],
+      -1
+    ]
+  ],
+  [
+    [
+      0,
+      0,
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      3,
+      5
+    ]
+  ],
+  [
+    [
+      1,
+      "blendOne",
+      [
+        {}
+      ],
+      [
+        {
+          "rasterizerState": {},
+          "depthStencilState": {},
+          "blendState": {
+            "targets": [
+              {
+                "blendDst": 1
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "USE_TEXTURE": true
+        }
+      ]
+    ]
+  ],
+  0,
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

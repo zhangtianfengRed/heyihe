@@ -1,0 +1,59 @@
+[
+  1,
+  [
+    "1dc3b1034@6c48a"
+  ],
+  [
+    "_textureSource"
+  ],
+  [
+    "cc.SpriteFrame"
+  ],
+  0,
+  [
+    {
+      "name": "btntext_get_ad",
+      "rect": {
+        "x": 369,
+        "y": 697,
+        "width": 164,
+        "height": 41
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "originalSize": {
+        "width": 164,
+        "height": 41
+      },
+      "rotated": true,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "packable": true,
+      "pixelsToUnit": 100,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "meshType": 0
+    }
+  ],
+  [
+    0
+  ],
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

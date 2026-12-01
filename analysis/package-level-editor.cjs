@@ -1,0 +1,17 @@
+const fs=require('node:fs'),path=require('node:path');
+const source=path.resolve(__dirname,'..'),dest=path.resolve(process.argv[2]||'');
+if(!process.argv[2]||dest===source||fs.existsSync(dest))throw Error('请指定一个尚不存在的新文件夹');
+fs.mkdirSync(dest,{recursive:true});
+const copy=(from,to)=>{fs.mkdirSync(path.dirname(path.join(dest,to)),{recursive:true});fs.cpSync(path.join(source,from),path.join(dest,to),{recursive:true});};
+for(const file of ['serve.cjs','editor-api.cjs','level-editor.html','editor','custom-levels','关卡编辑器说明.md'])copy('recreation/'+file,'recreation/'+file);
+const manual=path.join(dest,'recreation/关卡编辑器说明.md');fs.writeFileSync(manual,fs.readFileSync(manual,'utf8').replaceAll('127.0.0.1:7457','127.0.0.1:7467').replaceAll('E:/nodejs/node.exe',dest.replaceAll('\\','/')+'/runtime/node.exe').replaceAll('D:/rev/projects/合一合/recreation/serve.cjs',dest.replaceAll('\\','/')+'/recreation/serve.cjs').replace('serve.cjs\' --offline','serve.cjs\' --offline --port 7467'));
+copy('recreation/cocos-3.8.8/native','recreation/cocos-3.8.8/native');
+for(const file of ['engine-web','index.html','RestoreBootstrap.js','settings.json'])copy('recreation/cocos-3.8.8/build/web/'+file,'recreation/cocos-3.8.8/build/web/'+file);
+copy('restored-assets/level-assets.json','restored-assets/level-assets.json');
+copy('restored-assets/native/remote/Texture/gameMap','restored-assets/native/remote/Texture/gameMap');
+for(const folder of ['validation','evidence','runtime'])fs.mkdirSync(path.join(dest,folder),{recursive:true});
+fs.copyFileSync('E:/nodejs/node.exe',path.join(dest,'runtime/node.exe'));
+fs.copyFileSync(path.join(__dirname,'editor-launch.ps1'),path.join(dest,'start.ps1'));
+fs.writeFileSync(path.join(dest,'启动关卡编辑器.cmd'),'@echo off\r\npowershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0start.ps1"\r\nif errorlevel 1 pause\r\n');
+fs.writeFileSync(path.join(dest,'使用说明.txt'),'合一合关卡编辑器\r\n\r\n双击「启动关卡编辑器.cmd」。已自带运行环境，无需安装Node或Cocos。\r\n打开 http://127.0.0.1:7467/level-editor.html\r\n\r\n左侧浏览105个原关卡，另有106号示例关。\r\n可以换图、描轮廓和孔洞、调碎片数、预览、保存及新增。\r\n保存并进入游戏试玩后，在游戏首页点击开始游戏。\r\n\r\n关卡数据：recreation\\custom-levels\\levels.json\r\n上次保存备份：同名文件加.bak\r\n完整说明：recreation\\关卡编辑器说明.md\r\n服务日志：evidence\\server.log 和 server-error.log\r\n\r\n本文件夹可整体搬移。原版游戏资源包含在内，运行不依赖原项目目录。\r\n');
+let bytes=0,files=0;function scan(dir){for(const f of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,f.name);if(f.isDirectory())scan(p);else{bytes+=fs.statSync(p).size;files++;}}}scan(dest);console.log(JSON.stringify({dest,files,bytes,megabytes:Math.round(bytes/1024/1024)}));

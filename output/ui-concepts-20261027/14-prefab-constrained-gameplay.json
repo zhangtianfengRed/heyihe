@@ -1,0 +1,53 @@
+{
+  "prompt": "Edit IMAGE1 actual running game screenshot into the polished UI art style of IMAGE2. Output ONE complete portrait gameplay screenshot. CRITICAL: geometry is grounded in decoded Cocos PREFAB/CODE, not an artistic redesign. Logical design canvas 720x1560. Actual playable mapNode is a rectangle x=10..710, y=218..1418 (700x1200). This is 97.2% screen width and 76.92% height; keep these precise relative proportions. mapNode's cc.Widget top218 bottom142 is part of existing layout, do NOT compress board. The board must be near-edge-to-edge, starting just under header and ending immediately above footer. Keep all TWENTY blue-white porcelain shards from IMAGE1, SAME positions, sizes, shape silhouettes, cutout surface patterns, same four-column/five-row loose scatter; only background and UI appearance may change. Do NOT enlarge the shards, change their count or arrange them into a vase. Image1 has geometry authority ONLY for shard positions; the explicit numerical prefab geometry above has authority for layout. Preserve the readable object-name line EXACTLY '青花·六方笔筒·团鱼水波纹', located directly ABOVE the board and BELOW level label, around y=190, with a calm narrow name-label region about420x50 logical units. Do not omit or replace the object name with helper instructions. Header y=0..218 ONLY: an ivory/white-rimmed CYAN gear settings button approximately78x86 at x28,y26; small clear '关卡2' label near x28,y140; if energy shown, one compact white capsule with coral heart5/5 at upper right safely within header. No extra home/back/collection/menu actions. Footer y=1418..1560 ONLY: ONE compact clearly touchable coral red or cyan '提示' button, rounded rectangular game button with thick WHITE outline, a lightbulb icon and shallow lower edge. Logical hint button214x98, centered horizontally, bottom32.1 => top1429.9, bottom1527.9. It must occupy only 30% screen width / 6.3% height, NOT a huge circular action control. NO floating menu, no collectibles, no currency, no ad/count badges. UI STYLE from IMAGE2: cheerful crisp white outline rims, friendly rounded cyan controls and coral accent, red-brown wooden rail accents. Apply to ONLY existing control slots; no large title logo, no taped cards or excessive home-screen styling. Background is a simple warm wood repair tabletop, sparse clean graphic wood grain, a pale ivory/sage work mat EXACTLY fills mapNode's playable rectangle. Thin mat edge/border at most2 logical units, no thick frame, no perspective taper of the playable mat. The mat must not shrink inside a decorative desk illustration. Wood is visible as slim margins/header/footer. No cups, brushes, tools, plants, cabinets, desk legs, heavy shadows or props inside the board or over any shards. Use clean gently shaded casual-game surface art matching approved main-screen button style, not photography, not thick clay fracture sides. Maintain maximum open interaction space and faithfully readable blue-white original fragments. Do not add '长按拖动碎片' across the board; all space is for actual pieces. Scene visual changes only; gameplay region, fragment positions and readable name are invariants. No phone frame or additional comparison panels. No gold ornate border, no busy floral wallpaper.",
+  "layout": {
+    "basis": "Decoded cc.Prefab and cc.Widget data, verified active standalone asset-pack hashes; NOT screenshot-estimated geometry",
+    "canvas": {
+      "width": 720,
+      "height": 1560
+    },
+    "playArea": {
+      "node": "mapNode",
+      "width": 700,
+      "height": 1200,
+      "top": 218,
+      "bottom": 142,
+      "left": 10,
+      "right": 10
+    },
+    "visualBorder": {
+      "node": "movearea",
+      "width": 704,
+      "height": 1204,
+      "insetFromPlay": -2
+    },
+    "pieceSource": {
+      "node": "pieceNode",
+      "width": 720,
+      "height": 1180,
+      "purpose": "Source polygon coordinate reference; not drag bounds"
+    },
+    "hint": {
+      "width": 214,
+      "height": 98,
+      "bottom": 32.1
+    },
+    "name": {
+      "field": "gameMap.nameLabel",
+      "node": "info/name",
+      "width": 420,
+      "height": 50.4
+    },
+    "runtime": [
+      "onTouchMove clamps group bounds against mapNode UITransform via gamePosition.clampGroupDelta",
+      "scatter createBreakPositions uses mapNode UITransform",
+      "mapNode vertical Widget top=218,bottom=142; parent aligns to main safe-area top"
+    ],
+    "prefabs": [
+      "restored-assets/compiled-imports/remote/2fad5877-91df-458e-b3b4-85e742458f1e.json",
+      "restored-assets/compiled-imports/remote/773595f8-576e-4678-90cf-ec0e8dc4266c.json"
+    ]
+  },
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-dbe95ff1-6743-47bf-9f2a-eda50fe662c6.png",
+  "file": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png"
+}

@@ -1,0 +1,48 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "fine-level-062.png",
+  "subjects": [
+    [
+      82,
+      "tall open hexagonal brush holder, muted indigo on warm ivory, exquisite layered medallion flowers with fine inner petal divisions, small curling leaf stems and varied thin bands"
+    ],
+    [
+      83,
+      "round flattened bottle with short narrow neck and round stopper, pale mint green body with dark emerald teal banana-leaf bands and curling clouds, fine veins and small connecting stems. All pigments green, not blue"
+    ],
+    [
+      84,
+      "low octagonal lidded ceramic box, terracotta red on ivory, two butterflies with finely divided wings amid slender flowering vines, narrow fret borders"
+    ],
+    [
+      85,
+      "sitting upright rabbit ceramic figurine, large upright ears and round body, charcoal and ivory diamond flowers and fine geometric fret bands integrated on body, subtle brushed pigment, recognizable friendly rabbit but no face exaggeration"
+    ],
+    [
+      86,
+      "slender pear-shaped vase with narrow neck and flared mouth, muted indigo on ivory, ruyi cloud-heads and fine curling leafy vines with thin internal leaf veins and tiny blossoms"
+    ],
+    [
+      87,
+      "flared small-footed round bowl, muted indigo on ivory, paired circular swimming fish with finely divided scales surrounded by layered thin waves, differently spaced borders"
+    ],
+    [
+      88,
+      "tall slightly tapered open glass-style beaker, amber ochre and ivory decoration of layered mountains curling clouds and river waves with many thin contour divisions, opaque hand-painted game representation not transparent glass or realistic glass"
+    ],
+    [
+      89,
+      "scalloped round plate straight face-on, soft dusty rose sage and warm ochre on ivory, auspicious birds with fine feathers, thin cloud scrolls and delicate leafy tendrils, narrow varied rim bands"
+    ],
+    [
+      90,
+      "flared rounded ceramic bowl on small foot, terracotta red on ivory, round coin motif with square hole DRAWN SOLID ivory within motif not an actual hole, surrounded by refined thin curling vines, little blossoms and differentiated borders"
+    ],
+    [
+      91,
+      "short round water jar with open flared neck and small foot, muted indigo on ivory, auspicious birds with finely articulated feathers and curly clouds amidst fine leafy stems, small narrow rim bands"
+    ]
+  ],
+  "tail": ". Match the reference's MATTE HAND-PAINTED GOUACHE CASUAL GAME ART, subtle brushed pigment and slightly imperfect thin lines and uneven silhouette. Refined smaller motifs and thin internal divisions for puzzle recognition, no huge solid blobs. Two small hard-edged shade patches only. NO smooth glaze, shine, specular reflections, photorealism, 3D render or mechanically perfect vector shapes. Entire intact artifact front-on centered fully visible with transparent margin. Genuine transparent alpha directly outside precise silhouette, NO colored halo, glow, atmosphere, shadow, ground, props or text.",
+  "fix84": "Preserve this exact low octagonal ceramic lidded box silhouette, proportions and clean transparent cutout. Repaint sage green decoration with terracotta red on ivory, two butterflies with fine wing divisions, slender flowering vines with leaf veins and varied thin fret borders. Matte gouache casual-game illustration, visible gentle brushed pigment and slightly imperfect outlines. NO glossy gradients, no realistic material, no 3D render, no vector perfection. Entire artifact opaque. Preserve transparent alpha immediately outside exact silhouette. Absolutely no colored halo, glow, backdrop, shadow, props or text."
+}

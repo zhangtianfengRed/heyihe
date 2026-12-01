@@ -1,0 +1,8 @@
+{
+  "key": "game-background",
+  "alpha": false,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png",
+  "prompt": "Create a production portrait 720:1560 BACKGROUND ONLY for this approved in-game UI. The only content is a warm light honey WOOD TABLETOP viewed perfectly top-down, broad clean stylized wood grain and very subtle soft warm lighting. Remove EVERYTHING else: all ceramic fragments, all icons and buttons, heart, name label, text, the pale work mat and its border, foliage, props, large cast shadows. The tabletop must be smooth and unobstructed from edge to edge so a separate work mat and actual gameplay fragments can overlay it. No perspective, no scene room, no vase, no UI. Stylized softly shaded casual mobile game background matching the approved reference, not photorealistic wood grain. Entire canvas opaque.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-cc035fde-223e-4293-84fe-e572efaa8290.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/game-background.png"
+}

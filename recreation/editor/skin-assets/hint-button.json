@@ -1,0 +1,8 @@
+{
+  "key": "hint-button",
+  "alpha": true,
+  "ref": "D:/rev/projects/合一合/output/ui-concepts-20261027/14-prefab-constrained-gameplay.png",
+  "prompt": "Generate ONE isolated horizontal coral-red rounded rectangular HINT BUTTON matching this approved reference, aspect214:98. Thick clean white outline, very shallow darker coral lower edge, gentle warm top highlight, friendly readable casual-game UI. Include a simple bold WHITE LIGHTBULB ICON in left third; leave right60% of the face completely EMPTY for runtime text. No letters, Chinese, numbers, count badge, wood background or other controls. Genuine transparent alpha outside button, 4% padding, tiny restrained lower shadow. One button only, smooth polished 2D UI art, not thick glossy candy.",
+  "source": "C:\\Users\\admin\\.codex\\generated_images\\01a17b54-509c-7d93-98b6-0765e0e39ebd\\exec-8d1ba1a2-da7c-4251-b81a-b1f54b5ed088.png",
+  "file": "D:/rev/projects/合一合/recreation/editor/skin-assets/hint-button.png"
+}

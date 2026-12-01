@@ -1,0 +1,1593 @@
+{
+  "version": 1,
+  "baselineHash": "27c1c2ba4e2c117bd8bba0f40db45f3fdd3a3dd3c59cddd8a4a1130e9e8d6dfe",
+  "registeredModules": 112,
+  "files": [
+    "state.js",
+    "services.js",
+    "compatibility.js",
+    "screens.js",
+    "interaction.js",
+    "geometry.js"
+  ],
+  "totals": {
+    "renamedBindings": 6548,
+    "extractedImplementations": 619,
+    "mergedAsyncForwarders": 60,
+    "expandedSequences": 1213,
+    "explicitBranches": 562,
+    "separatedDeclarations": 2147
+  },
+  "modules": [
+    {
+      "id": "chunks:///_virtual/debug-view-runtime-control.ts",
+      "module": "debug-view-runtime-control.ts",
+      "group": "state",
+      "key": "registerModule001",
+      "captures": [],
+      "renamedBindings": 97,
+      "extractedImplementations": 11,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 24,
+      "explicitBranches": 4,
+      "separatedDeclarations": 33
+    },
+    {
+      "id": "chunks:///_virtual/internal",
+      "module": "internal",
+      "group": "state",
+      "key": "registerModule002",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/AudioMgr.ts",
+      "module": "AudioMgr.ts",
+      "group": "state",
+      "key": "registerModule003",
+      "captures": [],
+      "renamedBindings": 33,
+      "extractedImplementations": 11,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 12,
+      "explicitBranches": 9,
+      "separatedDeclarations": 4
+    },
+    {
+      "id": "chunks:///_virtual/base-layer.ts",
+      "module": "base-layer.ts",
+      "group": "state",
+      "key": "registerModule004",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 46,
+      "extractedImplementations": 9,
+      "mergedAsyncForwarders": 4,
+      "expandedSequences": 9,
+      "explicitBranches": 0,
+      "separatedDeclarations": 11
+    },
+    {
+      "id": "chunks:///_virtual/base-panel.ts",
+      "module": "base-panel.ts",
+      "group": "state",
+      "key": "registerModule005",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 80,
+      "extractedImplementations": 12,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 16,
+      "explicitBranches": 9,
+      "separatedDeclarations": 24
+    },
+    {
+      "id": "chunks:///_virtual/bytedance.ts",
+      "module": "bytedance.ts",
+      "group": "state",
+      "key": "registerModule006",
+      "captures": [],
+      "renamedBindings": 3,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/CCCExtension.ts",
+      "module": "CCCExtension.ts",
+      "group": "state",
+      "key": "registerModule007",
+      "captures": [],
+      "renamedBindings": 98,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 15,
+      "explicitBranches": 12,
+      "separatedDeclarations": 28
+    },
+    {
+      "id": "chunks:///_virtual/common.ts",
+      "module": "common.ts",
+      "group": "services",
+      "key": "registerModule008",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 70,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 12,
+      "explicitBranches": 13,
+      "separatedDeclarations": 10
+    },
+    {
+      "id": "chunks:///_virtual/config.js",
+      "module": "config.js",
+      "group": "compatibility",
+      "key": "registerModule009",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/config.mjs_cjs=&original=.js",
+      "module": "config.mjs_cjs=&original=.js",
+      "group": "compatibility",
+      "key": "registerModule010",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/const.ts",
+      "module": "const.ts",
+      "group": "state",
+      "key": "registerModule011",
+      "captures": [],
+      "renamedBindings": 5,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 1
+    },
+    {
+      "id": "chunks:///_virtual/env.ts",
+      "module": "env.ts",
+      "group": "services",
+      "key": "registerModule012",
+      "captures": [],
+      "renamedBindings": 10,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 4,
+      "explicitBranches": 0,
+      "separatedDeclarations": 5
+    },
+    {
+      "id": "chunks:///_virtual/events.ts",
+      "module": "events.ts",
+      "group": "services",
+      "key": "registerModule013",
+      "captures": [],
+      "renamedBindings": 6,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 2,
+      "explicitBranches": 0,
+      "separatedDeclarations": 1
+    },
+    {
+      "id": "chunks:///_virtual/gameTicket.ts",
+      "module": "gameTicket.ts",
+      "group": "state",
+      "key": "registerModule014",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 113,
+      "extractedImplementations": 9,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 26,
+      "explicitBranches": 14,
+      "separatedDeclarations": 47
+    },
+    {
+      "id": "chunks:///_virtual/global.ts",
+      "module": "global.ts",
+      "group": "state",
+      "key": "registerModule015",
+      "captures": [],
+      "renamedBindings": 9,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 4,
+      "explicitBranches": 1,
+      "separatedDeclarations": 4
+    },
+    {
+      "id": "chunks:///_virtual/gm-base.ts",
+      "module": "gm-base.ts",
+      "group": "services",
+      "key": "registerModule016",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 28,
+      "extractedImplementations": 3,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 5,
+      "explicitBranches": 0,
+      "separatedDeclarations": 7
+    },
+    {
+      "id": "chunks:///_virtual/http.ts",
+      "module": "http.ts",
+      "group": "services",
+      "key": "registerModule017",
+      "captures": [
+        "o",
+        "r"
+      ],
+      "renamedBindings": 150,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 37,
+      "explicitBranches": 18,
+      "separatedDeclarations": 44
+    },
+    {
+      "id": "chunks:///_virtual/layer-manager.ts",
+      "module": "layer-manager.ts",
+      "group": "services",
+      "key": "registerModule018",
+      "captures": [
+        "o",
+        "r",
+        "s"
+      ],
+      "renamedBindings": 162,
+      "extractedImplementations": 8,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 34,
+      "explicitBranches": 10,
+      "separatedDeclarations": 65
+    },
+    {
+      "id": "chunks:///_virtual/level.js",
+      "module": "level.js",
+      "group": "compatibility",
+      "key": "registerModule019",
+      "captures": [
+        "s",
+        "r"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/level.mjs_cjs=&original=.js",
+      "module": "level.mjs_cjs=&original=.js",
+      "group": "compatibility",
+      "key": "registerModule020",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/LevelRender.ts",
+      "module": "LevelRender.ts",
+      "group": "state",
+      "key": "registerModule021",
+      "captures": [],
+      "renamedBindings": 46,
+      "extractedImplementations": 7,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 17,
+      "explicitBranches": 4,
+      "separatedDeclarations": 9
+    },
+    {
+      "id": "chunks:///_virtual/loading.ts",
+      "module": "loading.ts",
+      "group": "screens",
+      "key": "registerModule022",
+      "captures": [],
+      "renamedBindings": 31,
+      "extractedImplementations": 2,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 6,
+      "explicitBranches": 1,
+      "separatedDeclarations": 15
+    },
+    {
+      "id": "chunks:///_virtual/loadLayer.ts",
+      "module": "loadLayer.ts",
+      "group": "screens",
+      "key": "registerModule023",
+      "captures": [
+        "o",
+        "r"
+      ],
+      "renamedBindings": 91,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 4,
+      "expandedSequences": 24,
+      "explicitBranches": 5,
+      "separatedDeclarations": 45
+    },
+    {
+      "id": "chunks:///_virtual/main.ts",
+      "module": "main.ts",
+      "group": "screens",
+      "key": "registerModule024",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 115,
+      "extractedImplementations": 14,
+      "mergedAsyncForwarders": 4,
+      "expandedSequences": 33,
+      "explicitBranches": 25,
+      "separatedDeclarations": 51
+    },
+    {
+      "id": "chunks:///_virtual/mainLayer.ts",
+      "module": "mainLayer.ts",
+      "group": "screens",
+      "key": "registerModule025",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 72,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 5,
+      "expandedSequences": 14,
+      "explicitBranches": 7,
+      "separatedDeclarations": 32
+    },
+    {
+      "id": "chunks:///_virtual/message.js",
+      "module": "message.js",
+      "group": "compatibility",
+      "key": "registerModule026",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/message.mjs_cjs=&original=.js",
+      "module": "message.mjs_cjs=&original=.js",
+      "group": "compatibility",
+      "key": "registerModule027",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/mini-layer.ts",
+      "module": "mini-layer.ts",
+      "group": "state",
+      "key": "registerModule028",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 49,
+      "extractedImplementations": 8,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 12,
+      "explicitBranches": 5,
+      "separatedDeclarations": 16
+    },
+    {
+      "id": "chunks:///_virtual/modalPanel.ts",
+      "module": "modalPanel.ts",
+      "group": "screens",
+      "key": "registerModule029",
+      "captures": [],
+      "renamedBindings": 42,
+      "extractedImplementations": 3,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 8,
+      "explicitBranches": 0,
+      "separatedDeclarations": 23
+    },
+    {
+      "id": "chunks:///_virtual/moveIcon.ts",
+      "module": "moveIcon.ts",
+      "group": "interaction",
+      "key": "registerModule030",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 63,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 10,
+      "explicitBranches": 4,
+      "separatedDeclarations": 28
+    },
+    {
+      "id": "chunks:///_virtual/newOneLine.ts",
+      "module": "newOneLine.ts",
+      "group": "state",
+      "key": "registerModule031",
+      "captures": [],
+      "renamedBindings": 32,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 9,
+      "explicitBranches": 6,
+      "separatedDeclarations": 7
+    },
+    {
+      "id": "chunks:///_virtual/panel-manager.ts",
+      "module": "panel-manager.ts",
+      "group": "services",
+      "key": "registerModule032",
+      "captures": [
+        "o",
+        "r"
+      ],
+      "renamedBindings": 147,
+      "extractedImplementations": 16,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 33,
+      "explicitBranches": 13,
+      "separatedDeclarations": 53
+    },
+    {
+      "id": "chunks:///_virtual/platform-const.ts",
+      "module": "platform-const.ts",
+      "group": "services",
+      "key": "registerModule033",
+      "captures": [],
+      "renamedBindings": 10,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 5
+    },
+    {
+      "id": "chunks:///_virtual/platform.ts",
+      "module": "platform.ts",
+      "group": "services",
+      "key": "registerModule034",
+      "captures": [],
+      "renamedBindings": 5,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 2,
+      "explicitBranches": 0,
+      "separatedDeclarations": 1
+    },
+    {
+      "id": "chunks:///_virtual/player-info.ts",
+      "module": "player-info.ts",
+      "group": "state",
+      "key": "registerModule035",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 115,
+      "extractedImplementations": 22,
+      "mergedAsyncForwarders": 4,
+      "expandedSequences": 24,
+      "explicitBranches": 11,
+      "separatedDeclarations": 33
+    },
+    {
+      "id": "chunks:///_virtual/player.js",
+      "module": "player.js",
+      "group": "compatibility",
+      "key": "registerModule036",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/player.mjs_cjs=&original=.js",
+      "module": "player.mjs_cjs=&original=.js",
+      "group": "compatibility",
+      "key": "registerModule037",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/prefab.ts",
+      "module": "prefab.ts",
+      "group": "state",
+      "key": "registerModule038",
+      "captures": [],
+      "renamedBindings": 2,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/resources.ts",
+      "module": "resources.ts",
+      "group": "services",
+      "key": "registerModule039",
+      "captures": [
+        "o",
+        "r"
+      ],
+      "renamedBindings": 235,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 35,
+      "explicitBranches": 15,
+      "separatedDeclarations": 57
+    },
+    {
+      "id": "chunks:///_virtual/router.ts",
+      "module": "router.ts",
+      "group": "state",
+      "key": "registerModule040",
+      "captures": [],
+      "renamedBindings": 2,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/sound.ts",
+      "module": "sound.ts",
+      "group": "services",
+      "key": "registerModule041",
+      "captures": [
+        "o",
+        "r"
+      ],
+      "renamedBindings": 72,
+      "extractedImplementations": 8,
+      "mergedAsyncForwarders": 2,
+      "expandedSequences": 28,
+      "explicitBranches": 15,
+      "separatedDeclarations": 18
+    },
+    {
+      "id": "chunks:///_virtual/start-scene",
+      "module": "start-scene",
+      "group": "screens",
+      "key": "registerModule042",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/switch-button.ts",
+      "module": "switch-button.ts",
+      "group": "state",
+      "key": "registerModule043",
+      "captures": [
+        "s"
+      ],
+      "renamedBindings": 42,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 7,
+      "explicitBranches": 1,
+      "separatedDeclarations": 22
+    },
+    {
+      "id": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.js",
+      "module": "tdanalytics.mg.cocoscreator.min.js",
+      "group": "compatibility",
+      "key": "registerModule044",
+      "captures": [
+        "i",
+        "r",
+        "s"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js",
+      "module": "tdanalytics.mg.cocoscreator.min.mjs_cjs=&original=.js",
+      "group": "compatibility",
+      "key": "registerModule045",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/time.ts",
+      "module": "time.ts",
+      "group": "state",
+      "key": "registerModule046",
+      "captures": [
+        "s"
+      ],
+      "renamedBindings": 63,
+      "extractedImplementations": 3,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 9,
+      "explicitBranches": 5,
+      "separatedDeclarations": 20
+    },
+    {
+      "id": "chunks:///_virtual/toast.ts",
+      "module": "toast.ts",
+      "group": "state",
+      "key": "registerModule047",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 56,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 9,
+      "explicitBranches": 3,
+      "separatedDeclarations": 27
+    },
+    {
+      "id": "chunks:///_virtual/tool.ts",
+      "module": "tool.ts",
+      "group": "services",
+      "key": "registerModule048",
+      "captures": [],
+      "renamedBindings": 121,
+      "extractedImplementations": 15,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 21,
+      "explicitBranches": 17,
+      "separatedDeclarations": 19
+    },
+    {
+      "id": "chunks:///_virtual/toolGmNode.ts",
+      "module": "toolGmNode.ts",
+      "group": "services",
+      "key": "registerModule049",
+      "captures": [],
+      "renamedBindings": 73,
+      "extractedImplementations": 15,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 16,
+      "explicitBranches": 5,
+      "separatedDeclarations": 36
+    },
+    {
+      "id": "chunks:///_virtual/typed-event.ts",
+      "module": "typed-event.ts",
+      "group": "state",
+      "key": "registerModule050",
+      "captures": [],
+      "renamedBindings": 20,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 8,
+      "explicitBranches": 2,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/user-data.ts",
+      "module": "user-data.ts",
+      "group": "state",
+      "key": "registerModule051",
+      "captures": [],
+      "renamedBindings": 112,
+      "extractedImplementations": 35,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 30,
+      "explicitBranches": 18,
+      "separatedDeclarations": 15
+    },
+    {
+      "id": "chunks:///_virtual/utf8.ts",
+      "module": "utf8.ts",
+      "group": "state",
+      "key": "registerModule052",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 25,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 9,
+      "explicitBranches": 11,
+      "separatedDeclarations": 4
+    },
+    {
+      "id": "chunks:///_virtual/video-button.ts",
+      "module": "video-button.ts",
+      "group": "state",
+      "key": "registerModule053",
+      "captures": [
+        "o"
+      ],
+      "renamedBindings": 80,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 16,
+      "explicitBranches": 9,
+      "separatedDeclarations": 46
+    },
+    {
+      "id": "chunks:///_virtual/web.ts",
+      "module": "web.ts",
+      "group": "state",
+      "key": "registerModule054",
+      "captures": [],
+      "renamedBindings": 3,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/wechat-ad.ts",
+      "module": "wechat-ad.ts",
+      "group": "state",
+      "key": "registerModule055",
+      "captures": [],
+      "renamedBindings": 9,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 2,
+      "explicitBranches": 0,
+      "separatedDeclarations": 4
+    },
+    {
+      "id": "chunks:///_virtual/wechat.ts",
+      "module": "wechat.ts",
+      "group": "state",
+      "key": "registerModule056",
+      "captures": [
+        "o",
+        "s"
+      ],
+      "renamedBindings": 275,
+      "extractedImplementations": 50,
+      "mergedAsyncForwarders": 3,
+      "expandedSequences": 67,
+      "explicitBranches": 42,
+      "separatedDeclarations": 62
+    },
+    {
+      "id": "chunks:///_virtual/remote",
+      "module": "remote",
+      "group": "state",
+      "key": "registerModule057",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/aspromise.js",
+      "module": "aspromise.js",
+      "group": "compatibility",
+      "key": "registerModule058",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/base64.js",
+      "module": "base64.js",
+      "group": "compatibility",
+      "key": "registerModule059",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/cjs-loader.mjs",
+      "module": "cjs-loader.mjs",
+      "group": "compatibility",
+      "key": "registerModule060",
+      "captures": [
+        "require"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/env",
+      "module": "env",
+      "group": "services",
+      "key": "registerModule061",
+      "captures": [],
+      "renamedBindings": 1,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 1,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/eventemitter.js",
+      "module": "eventemitter.js",
+      "group": "compatibility",
+      "key": "registerModule062",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/float.js",
+      "module": "float.js",
+      "group": "compatibility",
+      "key": "registerModule063",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/index-minimal.js",
+      "module": "index-minimal.js",
+      "group": "compatibility",
+      "key": "registerModule064",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/index.js",
+      "module": "index.js",
+      "group": "compatibility",
+      "key": "registerModule065",
+      "captures": [
+        "define",
+        "e"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/longbits.js",
+      "module": "longbits.js",
+      "group": "compatibility",
+      "key": "registerModule066",
+      "captures": [
+        "t"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/minimal.js",
+      "module": "minimal.js",
+      "group": "compatibility",
+      "key": "registerModule067",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/minimal2.js",
+      "module": "minimal2.js",
+      "group": "compatibility",
+      "key": "registerModule068",
+      "captures": [
+        "t"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/pool.js",
+      "module": "pool.js",
+      "group": "compatibility",
+      "key": "registerModule069",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/reader_buffer.js",
+      "module": "reader_buffer.js",
+      "group": "compatibility",
+      "key": "registerModule070",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/reader.js",
+      "module": "reader.js",
+      "group": "compatibility",
+      "key": "registerModule071",
+      "captures": [
+        "t"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/rollupPluginModLoBabelHelpers.js",
+      "module": "rollupPluginModLoBabelHelpers.js",
+      "group": "compatibility",
+      "key": "registerModule072",
+      "captures": [
+        "e"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/roots.js",
+      "module": "roots.js",
+      "group": "compatibility",
+      "key": "registerModule073",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/rpc.js",
+      "module": "rpc.js",
+      "group": "compatibility",
+      "key": "registerModule074",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/service.js",
+      "module": "service.js",
+      "group": "compatibility",
+      "key": "registerModule075",
+      "captures": [
+        "t"
+      ],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/utf8.js",
+      "module": "utf8.js",
+      "group": "compatibility",
+      "key": "registerModule076",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/writer_buffer.js",
+      "module": "writer_buffer.js",
+      "group": "compatibility",
+      "key": "registerModule077",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/writer.js",
+      "module": "writer.js",
+      "group": "compatibility",
+      "key": "registerModule078",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/main",
+      "module": "main",
+      "group": "state",
+      "key": "registerModule079",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/resources",
+      "module": "resources",
+      "group": "services",
+      "key": "registerModule080",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/config",
+      "module": "config",
+      "group": "state",
+      "key": "registerModule081",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/addTimePanel.ts",
+      "module": "addTimePanel.ts",
+      "group": "screens",
+      "key": "registerModule082",
+      "captures": [],
+      "renamedBindings": 43,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 11,
+      "explicitBranches": 1,
+      "separatedDeclarations": 20
+    },
+    {
+      "id": "chunks:///_virtual/animCallBack.ts",
+      "module": "animCallBack.ts",
+      "group": "state",
+      "key": "registerModule083",
+      "captures": [],
+      "renamedBindings": 20,
+      "extractedImplementations": 3,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 5,
+      "explicitBranches": 1,
+      "separatedDeclarations": 4
+    },
+    {
+      "id": "chunks:///_virtual/developPanel.ts",
+      "module": "developPanel.ts",
+      "group": "screens",
+      "key": "registerModule084",
+      "captures": [],
+      "renamedBindings": 45,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 12,
+      "explicitBranches": 5,
+      "separatedDeclarations": 16
+    },
+    {
+      "id": "chunks:///_virtual/game.ts",
+      "module": "game.ts",
+      "group": "screens",
+      "key": "registerModule085",
+      "captures": [
+        "r",
+        "a"
+      ],
+      "renamedBindings": 201,
+      "extractedImplementations": 14,
+      "mergedAsyncForwarders": 11,
+      "expandedSequences": 60,
+      "explicitBranches": 30,
+      "separatedDeclarations": 86
+    },
+    {
+      "id": "chunks:///_virtual/gameGuide.ts",
+      "module": "gameGuide.ts",
+      "group": "interaction",
+      "key": "registerModule086",
+      "captures": [],
+      "renamedBindings": 81,
+      "extractedImplementations": 12,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 17,
+      "explicitBranches": 11,
+      "separatedDeclarations": 36
+    },
+    {
+      "id": "chunks:///_virtual/gameInfo.ts",
+      "module": "gameInfo.ts",
+      "group": "state",
+      "key": "registerModule087",
+      "captures": [],
+      "renamedBindings": 24,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 8,
+      "explicitBranches": 3,
+      "separatedDeclarations": 3
+    },
+    {
+      "id": "chunks:///_virtual/gameItem.ts",
+      "module": "gameItem.ts",
+      "group": "interaction",
+      "key": "registerModule088",
+      "captures": [],
+      "renamedBindings": 140,
+      "extractedImplementations": 13,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 14,
+      "explicitBranches": 1,
+      "separatedDeclarations": 47
+    },
+    {
+      "id": "chunks:///_virtual/gameLvl.ts",
+      "module": "gameLvl.ts",
+      "group": "state",
+      "key": "registerModule089",
+      "captures": [],
+      "renamedBindings": 34,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 5,
+      "explicitBranches": 0,
+      "separatedDeclarations": 22
+    },
+    {
+      "id": "chunks:///_virtual/gameMap.ts",
+      "module": "gameMap.ts",
+      "group": "interaction",
+      "key": "registerModule090",
+      "captures": [
+        "r",
+        "a"
+      ],
+      "renamedBindings": 589,
+      "extractedImplementations": 51,
+      "mergedAsyncForwarders": 3,
+      "expandedSequences": 87,
+      "explicitBranches": 49,
+      "separatedDeclarations": 226
+    },
+    {
+      "id": "chunks:///_virtual/gamePiecePolygon.ts",
+      "module": "gamePiecePolygon.ts",
+      "group": "geometry",
+      "key": "registerModule091",
+      "captures": [],
+      "renamedBindings": 431,
+      "extractedImplementations": 31,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 33,
+      "explicitBranches": 21,
+      "separatedDeclarations": 84
+    },
+    {
+      "id": "chunks:///_virtual/gamePosition.ts",
+      "module": "gamePosition.ts",
+      "group": "state",
+      "key": "registerModule092",
+      "captures": [],
+      "renamedBindings": 99,
+      "extractedImplementations": 7,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 8,
+      "explicitBranches": 1,
+      "separatedDeclarations": 19
+    },
+    {
+      "id": "chunks:///_virtual/gameTime.ts",
+      "module": "gameTime.ts",
+      "group": "state",
+      "key": "registerModule093",
+      "captures": [],
+      "renamedBindings": 50,
+      "extractedImplementations": 9,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 11,
+      "explicitBranches": 4,
+      "separatedDeclarations": 18
+    },
+    {
+      "id": "chunks:///_virtual/getEnergyPanel.ts",
+      "module": "getEnergyPanel.ts",
+      "group": "screens",
+      "key": "registerModule094",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 46,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 12,
+      "explicitBranches": 3,
+      "separatedDeclarations": 18
+    },
+    {
+      "id": "chunks:///_virtual/getPropPanel.ts",
+      "module": "getPropPanel.ts",
+      "group": "screens",
+      "key": "registerModule095",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 51,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 12,
+      "explicitBranches": 3,
+      "separatedDeclarations": 23
+    },
+    {
+      "id": "chunks:///_virtual/GPRoundBoxAssembler.ts",
+      "module": "GPRoundBoxAssembler.ts",
+      "group": "state",
+      "key": "registerModule096",
+      "captures": [],
+      "renamedBindings": 124,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 15,
+      "explicitBranches": 11,
+      "separatedDeclarations": 38
+    },
+    {
+      "id": "chunks:///_virtual/GPRoundBoxSprite.ts",
+      "module": "GPRoundBoxSprite.ts",
+      "group": "state",
+      "key": "registerModule097",
+      "captures": [],
+      "renamedBindings": 50,
+      "extractedImplementations": 2,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 13,
+      "explicitBranches": 8,
+      "separatedDeclarations": 27
+    },
+    {
+      "id": "chunks:///_virtual/httpMsg.ts",
+      "module": "httpMsg.ts",
+      "group": "services",
+      "key": "registerModule098",
+      "captures": [
+        "a",
+        "r"
+      ],
+      "renamedBindings": 73,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 10,
+      "explicitBranches": 3,
+      "separatedDeclarations": 40
+    },
+    {
+      "id": "chunks:///_virtual/ListView.ts",
+      "module": "ListView.ts",
+      "group": "state",
+      "key": "registerModule099",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 165,
+      "extractedImplementations": 35,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 34,
+      "explicitBranches": 17,
+      "separatedDeclarations": 41
+    },
+    {
+      "id": "chunks:///_virtual/losePanel.ts",
+      "module": "losePanel.ts",
+      "group": "screens",
+      "key": "registerModule100",
+      "captures": [
+        "a",
+        "r"
+      ],
+      "renamedBindings": 91,
+      "extractedImplementations": 9,
+      "mergedAsyncForwarders": 2,
+      "expandedSequences": 17,
+      "explicitBranches": 9,
+      "separatedDeclarations": 40
+    },
+    {
+      "id": "chunks:///_virtual/mergeParticle.ts",
+      "module": "mergeParticle.ts",
+      "group": "interaction",
+      "key": "registerModule101",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 34,
+      "extractedImplementations": 1,
+      "mergedAsyncForwarders": 1,
+      "expandedSequences": 6,
+      "explicitBranches": 0,
+      "separatedDeclarations": 17
+    },
+    {
+      "id": "chunks:///_virtual/pieceGroup.ts",
+      "module": "pieceGroup.ts",
+      "group": "interaction",
+      "key": "registerModule102",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 95,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 12,
+      "explicitBranches": 3,
+      "separatedDeclarations": 39
+    },
+    {
+      "id": "chunks:///_virtual/pieceHolePartition.ts",
+      "module": "pieceHolePartition.ts",
+      "group": "geometry",
+      "key": "registerModule103",
+      "captures": [
+        "i"
+      ],
+      "renamedBindings": 506,
+      "extractedImplementations": 37,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 38,
+      "explicitBranches": 20,
+      "separatedDeclarations": 96
+    },
+    {
+      "id": "chunks:///_virtual/PolygonSprite.ts",
+      "module": "PolygonSprite.ts",
+      "group": "geometry",
+      "key": "registerModule104",
+      "captures": [],
+      "renamedBindings": 92,
+      "extractedImplementations": 8,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 14,
+      "explicitBranches": 4,
+      "separatedDeclarations": 39
+    },
+    {
+      "id": "chunks:///_virtual/PolygonSpriteAssembler.ts",
+      "module": "PolygonSpriteAssembler.ts",
+      "group": "geometry",
+      "key": "registerModule105",
+      "captures": [],
+      "renamedBindings": 143,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 16,
+      "explicitBranches": 7,
+      "separatedDeclarations": 33
+    },
+    {
+      "id": "chunks:///_virtual/remoteSpritFrame.ts",
+      "module": "remoteSpritFrame.ts",
+      "group": "state",
+      "key": "registerModule106",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 48,
+      "extractedImplementations": 6,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 13,
+      "explicitBranches": 7,
+      "separatedDeclarations": 12
+    },
+    {
+      "id": "chunks:///_virtual/Script_bundle",
+      "module": "Script_bundle",
+      "group": "state",
+      "key": "registerModule107",
+      "captures": [],
+      "renamedBindings": 0,
+      "extractedImplementations": 0,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 0,
+      "explicitBranches": 0,
+      "separatedDeclarations": 0
+    },
+    {
+      "id": "chunks:///_virtual/settingPanel.ts",
+      "module": "settingPanel.ts",
+      "group": "screens",
+      "key": "registerModule108",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 79,
+      "extractedImplementations": 13,
+      "mergedAsyncForwarders": 3,
+      "expandedSequences": 20,
+      "explicitBranches": 5,
+      "separatedDeclarations": 42
+    },
+    {
+      "id": "chunks:///_virtual/sidebarPanel.ts",
+      "module": "sidebarPanel.ts",
+      "group": "screens",
+      "key": "registerModule109",
+      "captures": [
+        "a"
+      ],
+      "renamedBindings": 25,
+      "extractedImplementations": 4,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 4,
+      "explicitBranches": 1,
+      "separatedDeclarations": 6
+    },
+    {
+      "id": "chunks:///_virtual/touchRoadTip.ts",
+      "module": "touchRoadTip.ts",
+      "group": "state",
+      "key": "registerModule110",
+      "captures": [],
+      "renamedBindings": 45,
+      "extractedImplementations": 5,
+      "mergedAsyncForwarders": 0,
+      "expandedSequences": 10,
+      "explicitBranches": 2,
+      "separatedDeclarations": 18
+    },
+    {
+      "id": "chunks:///_virtual/transitionPanel.ts",
+      "module": "transitionPanel.ts",
+      "group": "screens",
+      "key": "registerModule111",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 93,
+      "extractedImplementations": 7,
+      "mergedAsyncForwarders": 3,
+      "expandedSequences": 17,
+      "explicitBranches": 3,
+      "separatedDeclarations": 52
+    },
+    {
+      "id": "chunks:///_virtual/winPanel.ts",
+      "module": "winPanel.ts",
+      "group": "screens",
+      "key": "registerModule112",
+      "captures": [
+        "r"
+      ],
+      "renamedBindings": 112,
+      "extractedImplementations": 11,
+      "mergedAsyncForwarders": 3,
+      "expandedSequences": 23,
+      "explicitBranches": 15,
+      "separatedDeclarations": 53
+    }
+  ]
+}

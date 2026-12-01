@@ -1,0 +1,31 @@
+{
+  "level": 106,
+  "name": "明宣德青花莲子碗 · 副本",
+  "block": 20,
+  "seeds": 635,
+  "text": "敞口深弧腹，碗心花卉与内壁缠枝纹层层展开；器型因形似莲房而称莲子碗。",
+  "text_show": 0,
+  "ver": "editor-1",
+  "prefab": "gameLvl3",
+  "image": "/editor-assets/native/remote/Texture/gameMap/lvl25.png",
+  "aspect": 0.72,
+  "outline": [
+    {
+      "x": 0.03,
+      "y": 0.03
+    },
+    {
+      "x": 0.97,
+      "y": 0.03
+    },
+    {
+      "x": 0.97,
+      "y": 0.97
+    },
+    {
+      "x": 0.03,
+      "y": 0.97
+    }
+  ],
+  "holes": []
+}

@@ -1,0 +1,2312 @@
+[
+  {
+    "level": 1,
+    "block": 6,
+    "prefab": "gameLvl1",
+    "seeds": 380,
+    "name": "明宣德青花缠枝花卉纹盘",
+    "text": "盘心与盘沿分区绘花卉，盘绕的枝蔓串联花朵；青花与白釉留白衬出主纹。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "d7359544-f651-4d10-8298-786d239d229e",
+    "prefabImport": "remote/import/01/011874410.833c4.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/d7359544-f651-4d10-8298-786d239d229e.json",
+    "images": [
+      {
+        "uuid": "b289f7a1-053c-4bfd-8751-82f24faaa34d@f9941",
+        "path": "Texture/gameMap/lvl1/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl1.png"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "block": 20,
+    "prefab": "gameLvl25",
+    "seeds": 635,
+    "name": "明宣德青花莲子碗",
+    "text": "敞口深弧腹，碗心花卉与内壁缠枝纹层层展开；器型因形似莲房而称莲子碗。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "68af0fd9-023d-4615-b6a1-5ea9f4af9f7a",
+    "prefabImport": "remote/import/0f/0feb22d33.bd227.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/68af0fd9-023d-4615-b6a1-5ea9f4af9f7a.json",
+    "images": [
+      {
+        "uuid": "23e5d8b9-fe87-47d6-bd20-e886daac251e@f9941",
+        "path": "Texture/gameMap/lvl25/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl25.png"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "block": 45,
+    "prefab": "gameLvl6",
+    "seeds": 339,
+    "name": "青花缠枝花卉纹赏瓶",
+    "text": "雍正首创赏瓶形制，绘缠枝莲寓意清廉，为官窑标准器。2026荣宝斋深圳春拍，起拍价：12w元。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "17676613-82e0-413f-8245-8038762f6048",
+    "prefabImport": "remote/import/02/021627969.401a4.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/17676613-82e0-413f-8245-8038762f6048.json",
+    "images": [
+      {
+        "uuid": "16578704-7075-44e4-9944-e5af24bfb063@f9941",
+        "path": "Texture/gameMap/lvl6/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl6.png"
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "block": 30,
+    "prefab": "gameLvl4",
+    "seeds": 716,
+    "name": "宣德款青花缠枝莲纹豆",
+    "text": "仿青铜礼器的豆形，高足托起圆腹；缠枝花卉环绕器身，足部饰菊瓣纹，宣德御窑遗址曾出土同类器。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f18e4d78-f8af-46d0-926a-66aeaad60916",
+    "prefabImport": "remote/import/0b/0b9a593b7.82a39.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f18e4d78-f8af-46d0-926a-66aeaad60916.json",
+    "images": [
+      {
+        "uuid": "09466d00-24e5-4593-bd2e-786005088044@f9941",
+        "path": "Texture/gameMap/lvl4/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl4.png"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "block": 30,
+    "prefab": "gameLvl41",
+    "seeds": 880,
+    "name": "青花冰梅纹盘",
+    "text": "青花以含钴色料绘于瓷胎，罩釉烧成后，白釉托出蓝色笔触。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "d50a9f98-b70e-4ab5-aff3-060243974cc2",
+    "prefabImport": "remote/import/04/048532ae9.7146c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/d50a9f98-b70e-4ab5-aff3-060243974cc2.json",
+    "images": [
+      {
+        "uuid": "78791531-7db0-4173-9419-93c61068ccf7@f9941",
+        "path": "Texture/gameMap/lvl41/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl41.png"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "block": 45,
+    "prefab": "gameLvl3",
+    "seeds": 153,
+    "name": "元青花鬼谷子下山图罐",
+    "text": "元代青花罐以人物、山石、树木铺陈故事画面，青花浓淡有层次；2005年成交约合人民币2.3亿元。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "c2c662a3-0be1-4db5-921b-e46fd2d7c3c8",
+    "prefabImport": "remote/import/07/07ed7c1cd.13f6b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/c2c662a3-0be1-4db5-921b-e46fd2d7c3c8.json",
+    "images": [
+      {
+        "uuid": "230ec292-9371-4c9d-8dec-c53f7645f1b5@f9941",
+        "path": "Texture/gameMap/lvl3/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl3.png"
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "block": 30,
+    "prefab": "gameLvl11",
+    "seeds": 787,
+    "name": "青花釉里红寿桃玉壶春瓶",
+    "text": "青花勾画苍劲桃树，釉里红点出累累寿桃；传说西王母设蟠桃宴，桃纹因而寄托长寿之愿。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "82210f81-425b-4716-89c6-63a92ec1c960",
+    "prefabImport": "remote/import/0e/0e2391965.8095b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/82210f81-425b-4716-89c6-63a92ec1c960.json",
+    "images": [
+      {
+        "uuid": "30db6033-8ef6-4d99-a84d-fb1204f6cf7b@f9941",
+        "path": "Texture/gameMap/lvl11/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl11.png"
+      }
+    ]
+  },
+  {
+    "level": 8,
+    "block": 30,
+    "prefab": "gameLvl8",
+    "seeds": 9319,
+    "name": "青花人物故事罐",
+    "text": "蓝白两色是青花瓷最鲜明的视觉语言，纹饰在明亮的釉面下保持清晰。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "057d3fbf-f6d8-4e44-bd11-d54180ca5a12",
+    "prefabImport": "remote/import/0c/0c49c1d56.091f7.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/057d3fbf-f6d8-4e44-bd11-d54180ca5a12.json",
+    "images": [
+      {
+        "uuid": "4c34475c-95f9-4d1a-9995-ea797e4377fa@f9941",
+        "path": "Texture/gameMap/lvl8/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl8.png"
+      }
+    ]
+  },
+  {
+    "level": 9,
+    "block": 45,
+    "prefab": "gameLvl114",
+    "seeds": 18649,
+    "name": "祖传牛牛果盘",
+    "text": "本物由热心市民牛某提供，是他们的老祖宗传下来的，据说有几千年的历史，价值5000万。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "1e2a7f40-0993-473c-933e-5fba8fd0324e",
+    "prefabImport": "remote/import/0c/0c705aef4.d504d.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/1e2a7f40-0993-473c-933e-5fba8fd0324e.json",
+    "images": [
+      {
+        "uuid": "c1d39ee2-4ca4-478d-a8ae-4c15b19b75c6@f9941",
+        "path": "Texture/gameMap/lvl114/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl114.png"
+      }
+    ]
+  },
+  {
+    "level": 10,
+    "block": 30,
+    "prefab": "gameLvl28",
+    "seeds": 657,
+    "name": "清雍正斗彩缠枝宝相花纹盘",
+    "text": "青花以蓝纹衬白釉，釉下的线条经高温烧成，保留手绘纹样的层次。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a4dd0fc1-e71c-49a9-8497-57a21b3ece60",
+    "prefabImport": "remote/import/07/071a9e548.2b8ad.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a4dd0fc1-e71c-49a9-8497-57a21b3ece60.json",
+    "images": [
+      {
+        "uuid": "6094aa3e-d724-477a-bd7c-c8136d886b2b@f9941",
+        "path": "Texture/gameMap/lvl28/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl28.png"
+      }
+    ]
+  },
+  {
+    "level": 11,
+    "block": 35,
+    "prefab": "gameLvl68",
+    "seeds": 26049,
+    "name": "青花赏月图盘",
+    "text": "素衣女子临梅而坐，手持茶盏，案上壶盏俱全；旁有狸猫仰首相望，情态亲昵。背景新月初悬，远山含黛，亭台隐现于云水之间。口沿一圈梅花祥云边饰，青花发色淡雅，意境清幽。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "3088f438-5e15-40a0-980e-5d344ddad429",
+    "prefabImport": "remote/import/02/02ac65cbe.ea46b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/3088f438-5e15-40a0-980e-5d344ddad429.json",
+    "images": [
+      {
+        "uuid": "5a308888-e23e-466d-8dbe-a519d5395039@f9941",
+        "path": "Texture/gameMap/lvl68/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl68.png"
+      }
+    ]
+  },
+  {
+    "level": 12,
+    "block": 45,
+    "prefab": "gameLvl40",
+    "seeds": 640,
+    "name": "清乾隆御製青花釉里红九龙闹海纹梅瓶",
+    "text": "丰肩弧腹上，九条龙在风云海浪间腾跃；青花映衬釉里红。乾隆曾下旨改进红龙发色。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ae1bb8da-6e6c-42f5-87ca-7a0b2d3255bb",
+    "prefabImport": "remote/import/03/0361bb708.c0f7c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ae1bb8da-6e6c-42f5-87ca-7a0b2d3255bb.json",
+    "images": [
+      {
+        "uuid": "87c2f997-59ca-4676-b9d0-2dfdb0bffcf2@f9941",
+        "path": "Texture/gameMap/lvl40/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl40.png"
+      }
+    ]
+  },
+  {
+    "level": 13,
+    "block": 30,
+    "prefab": "gameLvl13",
+    "seeds": 13446,
+    "name": "明嘉靖青花缠枝莲托八吉祥纹碗",
+    "text": "莲枝托起法轮、海螺、宝伞等佛教八吉祥，沿碗外壁环绕；近底一圈莲瓣，与白釉内壁形成对照。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "c29ccd4a-bcd9-468c-bb01-ac82735c3b8e",
+    "prefabImport": "remote/import/07/07e6284ca.ab5a1.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/c29ccd4a-bcd9-468c-bb01-ac82735c3b8e.json",
+    "images": [
+      {
+        "uuid": "97b4a1dc-22b3-4b74-9198-1a0a953bd5ec@f9941",
+        "path": "Texture/gameMap/lvl13/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl13.png"
+      }
+    ]
+  },
+  {
+    "level": 14,
+    "block": 32,
+    "prefab": "gameLvl85",
+    "seeds": 5757,
+    "name": "青花釉里红狗狗莲纹瓶",
+    "text": "盖罐形制，宝珠钮盖，鼓腹敛底。腹部中心绘垂耳小犬一只，青花写毛发，系红彩领巾，憨态可掬；四周环绕缠枝莲花纹，蓝彩枝叶间点缀矾红莲花。颈、肩、近足各饰卷草、如意云头、莲瓣纹边饰，青花淡雅，红彩明艳。\r\n",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "81f53ec8-65ee-4563-a590-22799a4fe1f8",
+    "prefabImport": "remote/import/04/043a30eaf.a7125.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/81f53ec8-65ee-4563-a590-22799a4fe1f8.json",
+    "images": [
+      {
+        "uuid": "16559d09-3862-444f-bcd0-f772374b13ec@f9941",
+        "path": "Texture/gameMap/lvl85/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl85.png"
+      }
+    ]
+  },
+  {
+    "level": 15,
+    "block": 45,
+    "prefab": "gameLvl86",
+    "seeds": 600,
+    "name": "青花豹一豹葫芦瓶",
+    "text": "这件创意青花葫芦瓶，以传统蓝白瓷绘为底，浪涛祥云之间，一只软萌小海豹畅游其间，古雅瓷风碰撞可爱海洋元素。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "8d504ca2-8634-427c-84c4-d03fa0fbbc70",
+    "prefabImport": "remote/import/05/053da3bd0.b9c44.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/8d504ca2-8634-427c-84c4-d03fa0fbbc70.json",
+    "images": [
+      {
+        "uuid": "b8dcbf34-ba2e-4967-b2f6-ad43f3cef01c@f9941",
+        "path": "Texture/gameMap/lvl86/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl86.png"
+      }
+    ]
+  },
+  {
+    "level": 16,
+    "block": 30,
+    "prefab": "gameLvl65",
+    "seeds": 7815,
+    "name": "斗彩缠枝莲纹高足杯",
+    "text": "敞口深腹，下承竹节状高柄足。杯身以斗彩绘缠枝西番莲，红彩为瓣、青花为蕊，绿彩勾枝蔓，间以黄彩点缀小叶。口沿与足端各饰青花弦纹一道，色彩明丽，布局疏朗。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "bc3616a7-1c28-4e5e-8d55-ec60be0cf3dc",
+    "prefabImport": "remote/import/01/012d17851.94423.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/bc3616a7-1c28-4e5e-8d55-ec60be0cf3dc.json",
+    "images": [
+      {
+        "uuid": "3aee897e-b38e-43e3-905f-1737a67fbd31@f9941",
+        "path": "Texture/gameMap/lvl65/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl65.png"
+      }
+    ]
+  },
+  {
+    "level": 17,
+    "block": 30,
+    "prefab": "gameLvl17",
+    "seeds": 9246,
+    "name": "明成化青花荷莲纹碗\r\n",
+    "text": "莲花与荷叶沿碗壁舒展，花瓣、枝叶和留白交替；圆润碗形让连续纹饰自然环绕。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4a581397-034f-4bc3-9b17-bca9119ee31f",
+    "prefabImport": "remote/import/0c/0cecdb58d.4ead9.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4a581397-034f-4bc3-9b17-bca9119ee31f.json",
+    "images": [
+      {
+        "uuid": "debcb0ba-4299-4f35-9ca7-79f55167c947@f9941",
+        "path": "Texture/gameMap/lvl17/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl17.png"
+      }
+    ]
+  },
+  {
+    "level": 18,
+    "block": 45,
+    "prefab": "gameLvl111",
+    "seeds": 18694,
+    "name": "祖传青花瓷",
+    "text": "本件宝物是奥某某祖传之物，代代相传已有千年，描述的是他们祖上光辉事迹，价值1个小目标。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "cbb41879-a58f-43c9-b8b1-7eb6a573d17b",
+    "prefabImport": "remote/import/06/06c951fc4.08a06.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/cbb41879-a58f-43c9-b8b1-7eb6a573d17b.json",
+    "images": [
+      {
+        "uuid": "80ae4626-8f0a-4f85-859f-731ad54678ea@f9941",
+        "path": "Texture/gameMap/lvl111/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl111.png"
+      }
+    ]
+  },
+  {
+    "level": 19,
+    "block": 30,
+    "prefab": "gameLvl20",
+    "seeds": 21938,
+    "name": "清青花折枝花果瓶",
+    "text": "撇口束颈、鼓腹圈足，颈绘蕉叶、肩饰如意云头；腹部六组折枝花果，近足凸雕花瓣，青花布局秀雅。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f0b01e7a-2c04-4260-a0a7-d93bdc43b01f",
+    "prefabImport": "remote/import/09/092359e26.c2cf5.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f0b01e7a-2c04-4260-a0a7-d93bdc43b01f.json",
+    "images": [
+      {
+        "uuid": "c14e0d96-ffdc-49ac-a758-fbceba1cb1bd@f9941",
+        "path": "Texture/gameMap/lvl20/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl20.png"
+      }
+    ]
+  },
+  {
+    "level": 20,
+    "block": 35,
+    "prefab": "gameLvl61",
+    "seeds": 18067,
+    "name": "景德镇手工作品",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "930ef86b-4756-4c07-9725-1fd0ff14c49d",
+    "prefabImport": "remote/import/02/02f7cc22d.5ea69.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/930ef86b-4756-4c07-9725-1fd0ff14c49d.json",
+    "images": [
+      {
+        "uuid": "b7250cef-8bda-4743-b685-5cc31ade3ad3@f9941",
+        "path": "Texture/gameMap/lvl61/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl61.png"
+      }
+    ]
+  },
+  {
+    "level": 21,
+    "block": 45,
+    "prefab": "gameLvl67",
+    "seeds": 8567,
+    "name": "斗彩海马纹天字罐",
+    "text": "直口短颈，丰肩鼓腹，圈足。肩与近足各饰黄彩蕉叶纹一周。腹部绘红彩天马一匹，两膊生火焰，奔跃于青花祥云与绿彩海水江崖之间。口沿与底足饰黄蓝相间弦纹，色彩明丽。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "b492d3aa-8d1e-4eb9-bbcc-9f50958f39b1",
+    "prefabImport": "remote/import/01/01843c3e9.a7552.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/b492d3aa-8d1e-4eb9-bbcc-9f50958f39b1.json",
+    "images": [
+      {
+        "uuid": "97bbc1b4-d351-464c-a5bf-c02e30a6d451@f9941",
+        "path": "Texture/gameMap/lvl67/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl67.png"
+      }
+    ]
+  },
+  {
+    "level": 22,
+    "block": 30,
+    "prefab": "gameLvl22",
+    "seeds": 159,
+    "name": "青花束莲纹盘",
+    "text": "束莲聚于盘心，莲花、莲蓬、蓼草与茨菰扎作一束；水波纹和缠枝花卉沿盘沿依次展开。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4ed557d6-848f-45cf-9c9a-cbbe16a7292b",
+    "prefabImport": "remote/import/09/090f6c346.5d37b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4ed557d6-848f-45cf-9c9a-cbbe16a7292b.json",
+    "images": [
+      {
+        "uuid": "d02d3a9b-1002-4ce2-8204-003ca8595ded@f9941",
+        "path": "Texture/gameMap/lvl22/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl22.png"
+      }
+    ]
+  },
+  {
+    "level": 23,
+    "block": 31,
+    "prefab": "gameLvl103",
+    "seeds": 7454,
+    "name": "清雍正矾红彩鱼藻纹观音瓶",
+    "text": "雍正官窑瓷器，以矾红绘锦鲤、绿彩绘水草，寓意年年有余，鱼纹灵动写实，是清代彩瓷佳作。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "18d77cb3-7285-4ed2-b860-8ad07c37e54c",
+    "prefabImport": "remote/import/06/06f752e49.95181.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/18d77cb3-7285-4ed2-b860-8ad07c37e54c.json",
+    "images": [
+      {
+        "uuid": "ca8879ab-a7d0-4d98-ab73-881543509784@f9941",
+        "path": "Texture/gameMap/lvl103/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl103.png"
+      }
+    ]
+  },
+  {
+    "level": 24,
+    "block": 45,
+    "prefab": "gameLvl87",
+    "seeds": 15688,
+    "name": "祖传牛牛大罐",
+    "text": "纹样为踏云萌牛，据说能带来好运，重金求购者络绎不绝。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "81e47cb0-8fce-4851-b35a-a8705f791e15",
+    "prefabImport": "remote/import/0d/0d281edd1.ca67c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/81e47cb0-8fce-4851-b35a-a8705f791e15.json",
+    "images": [
+      {
+        "uuid": "1fd3b155-1ad5-46ac-ac4e-f44bd39465dd@f9941",
+        "path": "Texture/gameMap/lvl87/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl87.png"
+      }
+    ]
+  },
+  {
+    "level": 25,
+    "block": 30,
+    "prefab": "gameLvl44",
+    "seeds": 18985,
+    "name": "青花釉里红云龙纹天球瓶",
+    "text": "直口长颈下接浑圆球腹，釉里红龙在青花云海间时隐时现；蓝红两色同属釉下彩。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "58a5bdee-75bc-45d3-86e8-4e955e75a46d",
+    "prefabImport": "remote/import/08/080bce154.ad1a0.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/58a5bdee-75bc-45d3-86e8-4e955e75a46d.json",
+    "images": [
+      {
+        "uuid": "9641cf61-2d9e-48b1-b002-d993e4faed1d@f9941",
+        "path": "Texture/gameMap/lvl44/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl44.png"
+      }
+    ]
+  },
+  {
+    "level": 26,
+    "block": 45,
+    "prefab": "gameLvl26",
+    "seeds": 18424,
+    "name": "明成化青花缠枝花卉纹宫碗",
+    "text": "弧腹上花枝连绵，花朵与卷叶顺着碗形舒展；青花深浅勾染花瓣，白釉留白衬出纹饰的节奏。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "c793f355-02ab-46ee-bad3-64697d7856e7",
+    "prefabImport": "remote/import/0b/0b4dd3665.35062.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/c793f355-02ab-46ee-bad3-64697d7856e7.json",
+    "images": [
+      {
+        "uuid": "c854e4a8-1aff-420f-8f3b-5c08fa65500d@f9941",
+        "path": "Texture/gameMap/lvl26/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl26.png"
+      }
+    ]
+  },
+  {
+    "level": 27,
+    "block": 45,
+    "prefab": "gameLvl27",
+    "seeds": 283,
+    "name": "山水青花瓶",
+    "text": "钴蓝纹样藏在透明釉下，随笔触深浅呈现层次，白色瓷胎衬出画面的留白。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "77f9ed8a-a117-4e42-943a-bd8af273a330",
+    "prefabImport": "remote/import/0c/0cc62b53f.60da9.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/77f9ed8a-a117-4e42-943a-bd8af273a330.json",
+    "images": [
+      {
+        "uuid": "37c93fee-ddc0-43c1-889e-c870bcd927f6@f9941",
+        "path": "Texture/gameMap/lvl27/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl27.png"
+      }
+    ]
+  },
+  {
+    "level": 28,
+    "block": 33,
+    "prefab": "gameLvl107",
+    "seeds": 4511,
+    "name": "祖传青花瓷",
+    "text": "本件宝物是奥某某祖传之物，代代相传已有千年，描述的是他们祖上光辉事迹，价值1个小目标。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a452bd03-080f-4bc2-b650-766d8bee42c6",
+    "prefabImport": "remote/import/05/05b043239.188ee.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a452bd03-080f-4bc2-b650-766d8bee42c6.json",
+    "images": [
+      {
+        "uuid": "a782e73c-206c-42b5-930c-04469700360c@f9941",
+        "path": "Texture/gameMap/lvl107/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl107.png"
+      }
+    ]
+  },
+  {
+    "level": 29,
+    "block": 33,
+    "prefab": "gameLvl82",
+    "seeds": 25016,
+    "name": "清乾隆粉彩婴戏瓶",
+    "text": "撇口细颈，椭圆腹，口足描金，内壁施绿釉。瓶身绘童子燃放爆竹嬉戏，婴戏图寓意多子多福、喜乐吉祥，是乾隆粉彩婴戏题材经典作品。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a094f649-d496-4608-a04c-c4747d22a477",
+    "prefabImport": "remote/import/08/087819710.7cb77.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a094f649-d496-4608-a04c-c4747d22a477.json",
+    "images": [
+      {
+        "uuid": "cd2aa26f-85a4-4c37-9a1c-e5df0cbd4b19@f9941",
+        "path": "Texture/gameMap/lvl82/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl82.png"
+      }
+    ]
+  },
+  {
+    "level": 30,
+    "block": 45,
+    "prefab": "gameLvl30",
+    "seeds": 9585,
+    "name": "万历款青花龙凤纹出戟花觚",
+    "text": "仿青铜觚的宫廷陈设式样，撇口、出戟、高足；腹绘云龙云凤，颈绘洞石牡丹，青花蓝中泛紫。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ff9c5984-417c-452b-9dc1-0d5c20eef387",
+    "prefabImport": "remote/import/0d/0d4d373d1.b51c1.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ff9c5984-417c-452b-9dc1-0d5c20eef387.json",
+    "images": [
+      {
+        "uuid": "d988fcd4-c580-49cb-8cf8-65760bf09df5@f9941",
+        "path": "Texture/gameMap/lvl30/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl30.png"
+      }
+    ]
+  },
+  {
+    "level": 31,
+    "block": 45,
+    "prefab": "gameLvl72",
+    "seeds": 2618,
+    "name": "青花喵喵折梅瓶",
+    "text": "小口丰肩，鼓腹敛底。颈部饰菱形锦地纹，肩部一圈缠枝牡丹。腹部中心绘狸猫一只，前爪攀枝，抬首凝眸，情态憨然；四周大朵牡丹盛放，枝叶舒展。近足处饰蕉叶纹，底沿卷草纹收边，青花层次分明，画意生动。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f51c0aa3-d32e-4c81-bf68-724c9d865fdc",
+    "prefabImport": "remote/import/0b/0b917b39c.9e79b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f51c0aa3-d32e-4c81-bf68-724c9d865fdc.json",
+    "images": [
+      {
+        "uuid": "5972e285-f2e6-4aa9-b1cc-9fd508ba35e8@f9941",
+        "path": "Texture/gameMap/lvl72/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl72.png"
+      }
+    ]
+  },
+  {
+    "level": 32,
+    "block": 30,
+    "prefab": "gameLvl32",
+    "seeds": 16703,
+    "name": "青花人物场景净水碗",
+    "text": "唇口圆腹、高圈足，外壁青花绘山水人物；净水碗原为盛圣水的佛前供具，亦称“海灯”",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ec724bea-2673-4c97-af0e-3d74c8e893ab",
+    "prefabImport": "remote/import/08/08fe3c3e3.420f3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ec724bea-2673-4c97-af0e-3d74c8e893ab.json",
+    "images": [
+      {
+        "uuid": "394fd0d1-92ce-45df-98e7-993f4dd1f04b@f9941",
+        "path": "Texture/gameMap/lvl32/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl32.png"
+      }
+    ]
+  },
+  {
+    "level": 33,
+    "block": 45,
+    "prefab": "gameLvl78",
+    "seeds": 22049,
+    "name": "清雍正粉彩花蝶纹胆瓶",
+    "text": "胆瓶长颈垂腹，绘碧桃牡丹彩蝶，粉彩柔润，寓意富贵长春。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f2f484bf-5913-431c-b34f-d53f03840c4d",
+    "prefabImport": "remote/import/08/0822abaee.f9ac8.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f2f484bf-5913-431c-b34f-d53f03840c4d.json",
+    "images": [
+      {
+        "uuid": "e672c55c-e2b3-4fda-855d-d12aa7bc2982@f9941",
+        "path": "Texture/gameMap/lvl78/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl78.png"
+      }
+    ]
+  },
+  {
+    "level": 34,
+    "block": 32,
+    "prefab": "gameLvl108",
+    "seeds": 10497,
+    "name": "青花外星人跳舞瓶",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "16f31413-c055-494f-8ef3-d965d5a48600",
+    "prefabImport": "remote/import/0b/0b4e4d491.2ea66.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/16f31413-c055-494f-8ef3-d965d5a48600.json",
+    "images": [
+      {
+        "uuid": "21d765aa-b6bf-4a2d-882c-02cd940eac05@f9941",
+        "path": "Texture/gameMap/lvl108/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl108.png"
+      }
+    ]
+  },
+  {
+    "level": 35,
+    "block": 30,
+    "prefab": "gameLvl76",
+    "seeds": 28283,
+    "name": "五彩花鸟纹观音瓶",
+    "text": "撇口短颈，丰肩敛腹，圈足外撇。颈部绘折枝花卉山石，下饰绿彩如意云头边一周。腹部通景绘花鸟山水：蓝彩牡丹盛开，锦鸡栖于山石间，树木掩映，蝴蝶翩飞，设色明丽，画意生动。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "b46eb082-57d8-421a-aab9-2a099e47a741",
+    "prefabImport": "remote/import/07/074630e3d.86032.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/b46eb082-57d8-421a-aab9-2a099e47a741.json",
+    "images": [
+      {
+        "uuid": "a8cefe53-7f67-4970-97eb-9a370cd02a80@f9941",
+        "path": "Texture/gameMap/lvl76/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl76.png"
+      }
+    ]
+  },
+  {
+    "level": 36,
+    "block": 45,
+    "prefab": "gameLvl36",
+    "seeds": 18279,
+    "name": "青花山水人物图盖缸",
+    "text": "平顶环钮盖，短颈圆腹，青花绘山水高士渔翁，墨色层次分明。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "fe37a031-ca24-4e70-ab0c-9a9b583a048b",
+    "prefabImport": "remote/import/02/020d6d7cb.58b0e.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/fe37a031-ca24-4e70-ab0c-9a9b583a048b.json",
+    "images": [
+      {
+        "uuid": "4c88c8e0-7456-4054-a259-b1a7a256742f@f9941",
+        "path": "Texture/gameMap/lvl36/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl36.png"
+      }
+    ]
+  },
+  {
+    "level": 37,
+    "block": 31,
+    "prefab": "gameLvl52",
+    "seeds": 7163,
+    "name": "清青花冰梅纹瓶",
+    "text": "青花为地绘冰裂纹，白梅散落其间，深蓝与留白相映；这类冰梅纹在清康熙时期流行。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "9975485d-a4b2-4122-88b8-7b2813fb8c01",
+    "prefabImport": "remote/import/03/0334ff5dc.6f65d.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/9975485d-a4b2-4122-88b8-7b2813fb8c01.json",
+    "images": [
+      {
+        "uuid": "ae68fd18-8276-4288-8fdf-cae4f4f141ad@f9941",
+        "path": "Texture/gameMap/lvl52/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl52.png"
+      }
+    ]
+  },
+  {
+    "level": 38,
+    "block": 30,
+    "prefab": "gameLvl38",
+    "seeds": 14551,
+    "name": "嘉庆款青花松竹梅图玉壶春瓶",
+    "text": "松、竹、梅并称“岁寒三友”，分层绘于玉壶春瓶的颈腹，寄托坚贞品格。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4aa6e795-d6a5-4e01-8450-ec62cd7c2060",
+    "prefabImport": "remote/import/0d/0d794488e.5af05.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4aa6e795-d6a5-4e01-8450-ec62cd7c2060.json",
+    "images": [
+      {
+        "uuid": "f5b8f87a-1d4b-48a4-9953-6a30f1001a26@f9941",
+        "path": "Texture/gameMap/lvl38/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl38.png"
+      }
+    ]
+  },
+  {
+    "level": 39,
+    "block": 45,
+    "prefab": "gameLvl81",
+    "seeds": 2901,
+    "name": "清乾隆珐琅彩胭脂红山水图诗文瓶",
+    "text": "撇口筒腹，胭脂彩绘山水，题 “晚峰晴露巅” 诗句配红印，诗书画合一，清雅空灵。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "14b13b3b-c569-4895-ad3c-20af6bedb950",
+    "prefabImport": "remote/import/0c/0cb6afc80.7705c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/14b13b3b-c569-4895-ad3c-20af6bedb950.json",
+    "images": [
+      {
+        "uuid": "683eb82d-9ebc-42b7-8d37-a5ac1cb55877@f9941",
+        "path": "Texture/gameMap/lvl81/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl81.png"
+      }
+    ]
+  },
+  {
+    "level": 40,
+    "block": 30,
+    "prefab": "gameLvl106",
+    "seeds": 23362,
+    "name": "清康熙 斗彩缠枝花卉纹蒜头瓶",
+    "text": "蒜头口，细长颈，垂腹，圈足外撇。通体斗彩绘缠枝花卉，红彩花朵错落，绿彩枝蔓缠绕，间以黄、赭诸色点缀。口沿下青花卷草纹边饰，色彩明丽，线条流畅。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "1b87ef28-2194-4f4f-ba14-d622a8c87041",
+    "prefabImport": "remote/import/0c/0ca017e65.6e942.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/1b87ef28-2194-4f4f-ba14-d622a8c87041.json",
+    "images": [
+      {
+        "uuid": "235cea74-0c8a-4564-8c39-fddb4af3b95b@f9941",
+        "path": "Texture/gameMap/lvl106/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl106.png"
+      }
+    ]
+  },
+  {
+    "level": 41,
+    "block": 30,
+    "prefab": "gameLvl5",
+    "seeds": 1,
+    "name": "缠枝莲纹盘",
+    "text": "盘绘缠枝万寿藤，莲菊牡丹交织，寓意生生不息、富贵绵长。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ccbc4669-5cd6-42f5-90fc-9250f345748f",
+    "prefabImport": "remote/import/0d/0d3c3abf1.0d25f.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ccbc4669-5cd6-42f5-90fc-9250f345748f.json",
+    "images": [
+      {
+        "uuid": "82241f28-3517-4c10-87df-81ccde4837ec@f9941",
+        "path": "Texture/gameMap/lvl5/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl5.png"
+      }
+    ]
+  },
+  {
+    "level": 42,
+    "block": 45,
+    "prefab": "gameLvl99",
+    "seeds": 4630,
+    "name": "清康熙五彩麻姑献寿图盘",
+    "text": "康熙五彩盘，绘麻姑献寿，人物生动，为祝寿吉祥瓷。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "265a48a7-5e6e-42c6-9b7d-d3168f56a18d",
+    "prefabImport": "remote/import/0d/0da26c277.c415a.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/265a48a7-5e6e-42c6-9b7d-d3168f56a18d.json",
+    "images": [
+      {
+        "uuid": "e44177e7-c8c0-41fa-bda6-bfe06df7c2cc@f9941",
+        "path": "Texture/gameMap/lvl99/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl99.png"
+      }
+    ]
+  },
+  {
+    "level": 43,
+    "block": 45,
+    "prefab": "gameLvl43",
+    "seeds": 327,
+    "name": "元青花鱼藻纹罐",
+    "text": "腹绘莲池鱼藻，游鱼穿梭其间，借鱼喻余，寓意年年有余。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4c1d21d6-4fc6-4bbe-8d3d-94ddbf318a66",
+    "prefabImport": "remote/import/07/0784dd781.91aab.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4c1d21d6-4fc6-4bbe-8d3d-94ddbf318a66.json",
+    "images": [
+      {
+        "uuid": "0ec5db36-0635-49da-8788-10e9dfbdeb77@f9941",
+        "path": "Texture/gameMap/lvl43/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl43.png"
+      }
+    ]
+  },
+  {
+    "level": 44,
+    "block": 30,
+    "prefab": "gameLvl47",
+    "seeds": 11903,
+    "name": "青花矾红彩云龙纹盘",
+    "text": "盘敞口浅腹，圈足。盘心双圈内绘矾红五爪行龙一条，作赶珠之姿，鳞甲分明；四周衬青花祥云，云纹舒展。口沿饰青花双圈，红白相映，色彩明快。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "48e847a6-ec4d-4adf-a985-dadc9d18b619",
+    "prefabImport": "remote/import/02/02458904d.30c3c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/48e847a6-ec4d-4adf-a985-dadc9d18b619.json",
+    "images": [
+      {
+        "uuid": "85172749-9784-45ab-929d-9bfcc6a3a29b@f9941",
+        "path": "Texture/gameMap/lvl47/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl47.png"
+      }
+    ]
+  },
+  {
+    "level": 45,
+    "block": 45,
+    "prefab": "gameLvl45",
+    "seeds": 12863,
+    "name": "清康熙 青花海水海马纹葵口小盘",
+    "text": "菱花口，浅腹圈足。盘心以青花绘海水螺旋纹为地，留白绘天马一匹，身上缀斑点，作奔腾跃浪之姿。海水间点缀留白梅花与如意云纹，蓝白相映，层次分明。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "be861d01-d4b6-49f9-b0a1-26284bb99ea0",
+    "prefabImport": "remote/import/0f/0f23f4640.bdb52.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/be861d01-d4b6-49f9-b0a1-26284bb99ea0.json",
+    "images": [
+      {
+        "uuid": "4c1cae2d-b389-4966-8e72-c07e8c313457@f9941",
+        "path": "Texture/gameMap/lvl45/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl45.png"
+      }
+    ]
+  },
+  {
+    "level": 46,
+    "block": 30,
+    "prefab": "gameLvl46",
+    "seeds": 12622,
+    "name": "清康熙 釉下三彩鱼化龙观音尊",
+    "text": "撇口长颈，丰肩敛腹，圈足外撇。通体以青花绘翻涌海浪，波涛澎湃；釉里红绘五爪龙一条，穿行于海水之间，鳞甲分明，矫健有力。蓝红相映，气势雄浑。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "6a08e20a-88c3-4273-a9db-f088edf25201",
+    "prefabImport": "remote/import/03/03834c58d.cbacd.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/6a08e20a-88c3-4273-a9db-f088edf25201.json",
+    "images": [
+      {
+        "uuid": "9bb62e08-42d5-4794-a018-3e8b6a3512e3@f9941",
+        "path": "Texture/gameMap/lvl46/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl46.png"
+      }
+    ]
+  },
+  {
+    "level": 47,
+    "block": 45,
+    "prefab": "gameLvl35",
+    "seeds": 15537,
+    "name": "青花缠枝牵牛花纹碗",
+    "text": "外壁绘缠枝牵牛花，藤花连绵，蓝白纹样环布器身。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "608d4527-4f51-4dc5-a20e-09412d1cfb9a",
+    "prefabImport": "remote/import/03/03b503f29.fafd9.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/608d4527-4f51-4dc5-a20e-09412d1cfb9a.json",
+    "images": [
+      {
+        "uuid": "7e1e3527-c8df-461c-b448-c66323873c6c@f9941",
+        "path": "Texture/gameMap/lvl35/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl35.png"
+      }
+    ]
+  },
+  {
+    "level": 48,
+    "block": 45,
+    "prefab": "gameLvl9",
+    "seeds": 13440,
+    "name": "青花龙纹盘",
+    "text": "白釉为青花纹饰留出明亮底色，钴蓝线条在釉下连成装饰画面。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e3d789a5-4803-4e9c-b923-05dbc71ab7df",
+    "prefabImport": "remote/import/09/091bdaac7.57aa4.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e3d789a5-4803-4e9c-b923-05dbc71ab7df.json",
+    "images": [
+      {
+        "uuid": "3933eea3-f91b-4796-a6e3-95a7c2e1128b@f9941",
+        "path": "Texture/gameMap/lvl9/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl9.png"
+      }
+    ]
+  },
+  {
+    "level": 49,
+    "block": 32,
+    "prefab": "gameLvl70",
+    "seeds": 9275,
+    "name": "粉彩皮球花纹八棱瓶",
+    "text": "八棱形制，撇口束颈，丰肩外撇足。通体白地绘各式皮球花纹，大小团花错落散布，红、蓝、绿、黄、粉、紫诸色争妍。口沿、肩腹、足端各饰花卉边带一周，色彩繁丽，布局匀称。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a485269d-c5a0-426c-ba3e-8479affa358e",
+    "prefabImport": "remote/import/04/043835486.b15c3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a485269d-c5a0-426c-ba3e-8479affa358e.json",
+    "images": [
+      {
+        "uuid": "23d979ff-04b8-41b6-b4e5-d2ec86bfe786@f9941",
+        "path": "Texture/gameMap/lvl70/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl70.png"
+      }
+    ]
+  },
+  {
+    "level": 50,
+    "block": 30,
+    "prefab": "gameLvl50",
+    "seeds": 6597,
+    "name": "青花缠枝莲纹梅瓶",
+    "text": "缠枝莲沿瓶腹舒展，颈足细边饰收束画面；深浅钴蓝映着明亮白釉。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "dddfe958-5e0f-44f5-b8fa-902ab5993963",
+    "prefabImport": "remote/import/03/036f4a1ec.07cdc.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/dddfe958-5e0f-44f5-b8fa-902ab5993963.json",
+    "images": [
+      {
+        "uuid": "ebb95624-803b-4db6-a6d9-7ee3a9cd4345@f9941",
+        "path": "Texture/gameMap/lvl50/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl50.png"
+      }
+    ]
+  },
+  {
+    "level": 51,
+    "block": 45,
+    "prefab": "gameLvl89",
+    "seeds": 801,
+    "name": "",
+    "text": "",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "8fd97a41-926c-40a0-b06a-88cc2c38b074",
+    "prefabImport": "remote/import/06/06e6eb3d9.31b74.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/8fd97a41-926c-40a0-b06a-88cc2c38b074.json",
+    "images": [
+      {
+        "uuid": "be84200a-a279-4746-99aa-5971a9f1fdf4@f9941",
+        "path": "Texture/gameMap/lvl89/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl89.png"
+      }
+    ]
+  },
+  {
+    "level": 52,
+    "block": 31,
+    "prefab": "gameLvl95",
+    "seeds": 9984,
+    "name": "清康熙五彩人物图花觚",
+    "text": "康熙五彩花觚，通景绘山水人物出行，色彩丰富，景物层次饱满。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e2262dc1-dbaf-44ee-b8e6-4dbfe5708cd3",
+    "prefabImport": "remote/import/03/036fc9f36.ef003.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e2262dc1-dbaf-44ee-b8e6-4dbfe5708cd3.json",
+    "images": [
+      {
+        "uuid": "2013d1b0-fe78-4b30-81aa-07c3cfcfa6cd@f9941",
+        "path": "Texture/gameMap/lvl95/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl95.png"
+      }
+    ]
+  },
+  {
+    "level": 53,
+    "block": 32,
+    "prefab": "gameLvl53",
+    "seeds": 6904,
+    "name": "青花苍龙云海器物",
+    "text": "青花绘苍龙穿云海，龙身云气缠绕，青花浓淡尽显动感。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f5cfc441-fefc-4b25-91fb-ef50847cc7ba",
+    "prefabImport": "remote/import/0e/0e5bc6c18.363ed.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f5cfc441-fefc-4b25-91fb-ef50847cc7ba.json",
+    "images": [
+      {
+        "uuid": "0a2d5012-c69a-4eb7-b085-098a89be0ec3@f9941",
+        "path": "Texture/gameMap/lvl53/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl53.png"
+      }
+    ]
+  },
+  {
+    "level": 54,
+    "block": 45,
+    "prefab": "gameLvl60",
+    "seeds": 3491,
+    "name": "青花缠枝莲纹盘",
+    "text": "盘敞口浅腹，圈足。盘心双圈内绘莲花一朵，外围缠枝卷草环绕。再外一圈缠枝四季花卉，间饰宝鼎供器，布局对称，线条流畅。口沿饰青花双圈，青花发色淡雅。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "db6a2df9-52c0-4d0f-8e70-1fe64a0b836c",
+    "prefabImport": "remote/import/06/064d5ba67.05e5b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/db6a2df9-52c0-4d0f-8e70-1fe64a0b836c.json",
+    "images": [
+      {
+        "uuid": "f62d5c6e-521e-4302-a9f3-b6c449957f59@f9941",
+        "path": "Texture/gameMap/lvl60/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl60.png"
+      }
+    ]
+  },
+  {
+    "level": 55,
+    "block": 33,
+    "prefab": "gameLvl74",
+    "seeds": 15880,
+    "name": "粉彩荷莲纹玉壶春瓶",
+    "text": "撇口细颈，垂腹圈足。通体粉彩绘莲池荷花，粉白莲花亭亭，青绿荷叶舒展，莲蓬花苞错落，底部衬淡青水波。设色柔和细腻，一派清夏池塘景致。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "79e13370-aff3-4e36-a051-c8b242a8a916",
+    "prefabImport": "remote/import/04/0435fd262.dda5d.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/79e13370-aff3-4e36-a051-c8b242a8a916.json",
+    "images": [
+      {
+        "uuid": "64a90a6c-e913-40bd-8b04-fc351ce67788@f9941",
+        "path": "Texture/gameMap/lvl74/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl74.png"
+      }
+    ]
+  },
+  {
+    "level": 56,
+    "block": 45,
+    "prefab": "gameLvl63",
+    "seeds": 19591,
+    "name": "青花繁花藏喵盘",
+    "text": "菱花口，浅腹圈足。盘心绘狸猫一只，自信封与花丛间探首，憨态可掬；四周牡丹盛放，雏菊点缀，信封散落，花瓣轻飘。口沿一圈缠枝花卉边饰，青花层次分明，意趣生动。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a498bbaf-7e4c-4456-ab32-3decb4c1094b",
+    "prefabImport": "remote/import/09/09bccdc99.6a2d9.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a498bbaf-7e4c-4456-ab32-3decb4c1094b.json",
+    "images": [
+      {
+        "uuid": "84e2bc57-9ba8-427e-a1e8-9575efcc3cd7@f9941",
+        "path": "Texture/gameMap/lvl63/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl63.png"
+      }
+    ]
+  },
+  {
+    "level": 57,
+    "block": 45,
+    "prefab": "gameLvl80",
+    "seeds": 385,
+    "name": "清康熙五彩百子图将军罐",
+    "text": "宝珠顶盖将军罐，通体彩绘群童嬉戏，神态鲜活，寓意百子千孙，五彩明艳。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e7479af6-45fb-47cf-885b-c1bc095898f9",
+    "prefabImport": "remote/import/0c/0ca0132b3.3e8d3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e7479af6-45fb-47cf-885b-c1bc095898f9.json",
+    "images": [
+      {
+        "uuid": "64a500e1-264c-405f-88b1-8fdb9e59f2e9@f9941",
+        "path": "Texture/gameMap/lvl80/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl80.png"
+      }
+    ]
+  },
+  {
+    "level": 58,
+    "block": 28,
+    "prefab": "gameLvl58",
+    "seeds": 5145,
+    "name": "青花竹石缠枝莲双凤纹带盖执壶",
+    "text": "带盖执壶，绘双凤穿缠枝莲，点缀竹石云珠，青花层次分明。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "43e1ca3e-75a2-4a65-8730-3755a03f81bc",
+    "prefabImport": "remote/import/06/06ecea024.43180.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/43e1ca3e-75a2-4a65-8730-3755a03f81bc.json",
+    "images": [
+      {
+        "uuid": "6eb7e642-b6b0-443c-b88f-80abebc67402@f9941",
+        "path": "Texture/gameMap/lvl58/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl58.png"
+      }
+    ]
+  },
+  {
+    "level": 59,
+    "block": 30,
+    "prefab": "gameLvl57",
+    "seeds": 15713,
+    "name": "青花夔龙穿花纹高足碗",
+    "text": "高足碗，外壁绘夔龙穿花，夔龙回旋穿行于花枝之间，青花线条古雅灵动。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "47781cee-6af8-48d9-b0f6-4020ca675947",
+    "prefabImport": "remote/import/06/06846b8e9.93c25.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/47781cee-6af8-48d9-b0f6-4020ca675947.json",
+    "images": [
+      {
+        "uuid": "b26e1b64-ba19-42c7-bc66-e8819158b0fd@f9941",
+        "path": "Texture/gameMap/lvl57/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl57.png"
+      }
+    ]
+  },
+  {
+    "level": 60,
+    "block": 45,
+    "prefab": "gameLvl54",
+    "seeds": 4692,
+    "name": "元青花兽耳大罐，天马牡丹",
+    "text": "元青花兽耳罐，开光绘天马，辅以缠枝牡丹，纹饰繁密有序。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "c91f462c-fe34-4437-a36e-30ef86b7014b",
+    "prefabImport": "remote/import/06/06c0d00d2.a6c1a.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/c91f462c-fe34-4437-a36e-30ef86b7014b.json",
+    "images": [
+      {
+        "uuid": "c62fbc47-0d7b-48dc-9211-67305bac2d91@f9941",
+        "path": "Texture/gameMap/lvl54/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl54.png"
+      }
+    ]
+  },
+  {
+    "level": 61,
+    "block": 30,
+    "prefab": "gameLvl94",
+    "seeds": 13112,
+    "name": "小猫戏蝶盘",
+    "text": "菱花口，浅腹圈足。盘心绘三花猫一只，抬爪扑蝶，憨态可掬；四周牡丹盛放，小野花点缀，山石掩映。口沿蓝地开光饰缠枝花卉，青花勾边，粉彩填色，设色明丽生动。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "5a2cb6a9-56b5-468c-82de-5d3ab767ed51",
+    "prefabImport": "remote/import/02/02e6ccc50.f13c4.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/5a2cb6a9-56b5-468c-82de-5d3ab767ed51.json",
+    "images": [
+      {
+        "uuid": "a31b603a-0c6c-4f51-99df-6e5b452b51ad@f9941",
+        "path": "Texture/gameMap/lvl94/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl94.png"
+      }
+    ]
+  },
+  {
+    "level": 62,
+    "block": 30,
+    "prefab": "gameLvl88",
+    "seeds": 28352,
+    "name": "青花云龙纹罐",
+    "text": "罐腹绘盘旋云龙，辅以海水云气，龙姿矫健，青花层次丰富。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4018d41d-a4eb-432a-8e47-3cb7f7c3ad7e",
+    "prefabImport": "remote/import/09/09fc1e149.c327c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4018d41d-a4eb-432a-8e47-3cb7f7c3ad7e.json",
+    "images": [
+      {
+        "uuid": "8da66ddb-2c98-4c99-93ef-0fee9237419c@f9941",
+        "path": "Texture/gameMap/lvl88/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl88.png"
+      }
+    ]
+  },
+  {
+    "level": 63,
+    "block": 45,
+    "prefab": "gameLvl84",
+    "seeds": 17420,
+    "name": "清康熙五彩草虫花鸟图瓜棱瓶",
+    "text": "瓜棱瓶，五彩绘荷塘花鸟草虫，色彩鲜亮，寓和美高洁之意。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "bf0af573-67a7-4031-9dcf-19045841ae48",
+    "prefabImport": "remote/import/09/099e48d6e.e530b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/bf0af573-67a7-4031-9dcf-19045841ae48.json",
+    "images": [
+      {
+        "uuid": "718b41c2-6d05-4960-b631-d6fd1775719b@f9941",
+        "path": "Texture/gameMap/lvl84/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl84.png"
+      }
+    ]
+  },
+  {
+    "level": 64,
+    "block": 32,
+    "prefab": "gameLvl64",
+    "seeds": 312,
+    "name": "青花兔兔蛋糕罐",
+    "text": "宝珠钮盖，鼓腹敛底。盖面绘缠枝花卉，颈与近足各饰卷草、缠枝边带。腹部中心绘白兔一只，坐于桌前捧糕而食，糕置高足盘上，旁有小鸟展翅作惊飞状。四周环绕缠枝花卉，青花细腻，意趣憨然。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "30c20203-8323-4eb2-bc5d-11b8deced7e5",
+    "prefabImport": "remote/import/07/0731587b0.eab5d.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/30c20203-8323-4eb2-bc5d-11b8deced7e5.json",
+    "images": [
+      {
+        "uuid": "a9c801d1-e53d-4736-91e5-dd1cab7df513@f9941",
+        "path": "Texture/gameMap/lvl64/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl64.png"
+      }
+    ]
+  },
+  {
+    "level": 65,
+    "block": 34,
+    "prefab": "gameLvl110",
+    "seeds": 29373,
+    "name": "清康熙青花冰梅开光麒麟纹盖罐",
+    "text": "青花冰梅开光麒麟盖罐，冰梅衬麒麟，吉祥雅致。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "490f36b2-d916-4b85-ade9-7c1b33c02cac",
+    "prefabImport": "remote/import/05/052b687ae.936df.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/490f36b2-d916-4b85-ade9-7c1b33c02cac.json",
+    "images": [
+      {
+        "uuid": "3de9f3e2-2136-4136-ac46-31a9809b9c97@f9941",
+        "path": "Texture/gameMap/lvl110/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl110.png"
+      }
+    ]
+  },
+  {
+    "level": 66,
+    "block": 45,
+    "prefab": "gameLvl97",
+    "seeds": 9439,
+    "name": "清康熙青花八骏图凤尾尊",
+    "text": "青花八骏凤尾尊，绘神驹八骏，为康熙青花佳作。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e3388435-177d-4b4c-8b25-e56b2b88b772",
+    "prefabImport": "remote/import/02/023079792.15775.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e3388435-177d-4b4c-8b25-e56b2b88b772.json",
+    "images": [
+      {
+        "uuid": "55d7fb1d-53cd-45c8-b629-02c8f116eb1e@f9941",
+        "path": "Texture/gameMap/lvl97/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl97.png"
+      }
+    ]
+  },
+  {
+    "level": 67,
+    "block": 35,
+    "prefab": "gameLvl77",
+    "seeds": 21266,
+    "name": "清康熙五彩缠枝莲纹海棠式花囊",
+    "text": "五彩海棠式花囊，饰缠枝宝相莲，清雅吉祥，用以盛花。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ccab26a8-441c-46aa-80b8-497c29942088",
+    "prefabImport": "remote/import/0c/0c9619463.96df3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ccab26a8-441c-46aa-80b8-497c29942088.json",
+    "images": [
+      {
+        "uuid": "1444a152-caec-4194-87ed-5e2c4b801dcf@f9941",
+        "path": "Texture/gameMap/lvl77/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl77.png"
+      }
+    ]
+  },
+  {
+    "level": 68,
+    "block": 45,
+    "prefab": "gameLvl90",
+    "seeds": 14958,
+    "name": "鲤鱼邮差大罐",
+    "text": "小口短颈，丰肩敛腹，圈足。颈部绘蕉叶纹，肩部一圈缠枝莲纹。腹部绘双鲤穿游于荷花荷叶之间，鳞甲分明，口衔信件，水波荡漾。近足处饰莲瓣锦地纹边带，青花层次丰富，动静相宜。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "7237b168-851b-47a7-8c96-5598ce44c8a9",
+    "prefabImport": "remote/import/09/09ded8da9.dc919.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/7237b168-851b-47a7-8c96-5598ce44c8a9.json",
+    "images": [
+      {
+        "uuid": "79149095-fa2c-4f17-9b80-32d9a8d90965@f9941",
+        "path": "Texture/gameMap/lvl90/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl90.png"
+      }
+    ]
+  },
+  {
+    "level": 69,
+    "block": 45,
+    "prefab": "gameLvl102",
+    "seeds": 11730,
+    "name": "超市特价盘子",
+    "text": "撇口宽沿，浅腹圈足。盘心绘小白犬一只，着花衣，立于中式庭院门楼前，门悬灯笼，梅树旁倚，远处屋舍隐现。外围祥云星辰环绕，宽沿饰梅花回纹边带，青花清雅，意态温馨。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "47d80ad6-81ad-4b8c-b9d4-987b8f282634",
+    "prefabImport": "remote/import/03/035ae642a.0317c.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/47d80ad6-81ad-4b8c-b9d4-987b8f282634.json",
+    "images": [
+      {
+        "uuid": "6a1c0d74-1b15-4aa1-b3ef-35a5a298fb99@f9941",
+        "path": "Texture/gameMap/lvl102/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl102.png"
+      }
+    ]
+  },
+  {
+    "level": 70,
+    "block": 33,
+    "prefab": "gameLvl91",
+    "seeds": 28889,
+    "name": "清康熙五彩梅竹纹玉壶春瓶",
+    "text": "经典玉壶春瓶，五彩绘梅竹兰牡丹，花色清雅，寓君子高洁、四季平安。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e3f753ac-01bf-411f-9666-659a0e174f4b",
+    "prefabImport": "remote/import/01/019dfe05e.d6d79.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e3f753ac-01bf-411f-9666-659a0e174f4b.json",
+    "images": [
+      {
+        "uuid": "3d744349-7ecc-4e06-aae8-0fb3e2b74fd9@f9941",
+        "path": "Texture/gameMap/lvl91/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl91.png"
+      }
+    ]
+  },
+  {
+    "level": 71,
+    "block": 34,
+    "prefab": "gameLvl71",
+    "seeds": 9275,
+    "name": "超市特价青花瓷碟子",
+    "text": "撇口浅腹，圈足。盘心绘双鲤穿游于荷塘之间，荷花荷叶舒展，水波荡漾；一鱼口衔信件，鳞甲分明。口沿锦地开光饰莲花纹边带，青花层次细腻，动静相宜。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "e892b5da-4b67-4a74-a541-8507bba2bda3",
+    "prefabImport": "remote/import/02/02288802a.1dcff.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/e892b5da-4b67-4a74-a541-8507bba2bda3.json",
+    "images": [
+      {
+        "uuid": "a7ed31d5-9d53-4c10-be32-5d7f18a31859@f9941",
+        "path": "Texture/gameMap/lvl71/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl71.png"
+      }
+    ]
+  },
+  {
+    "level": 72,
+    "block": 45,
+    "prefab": "gameLvl93",
+    "seeds": 10661,
+    "name": "清康熙五彩寿字璎珞纹葫芦瓶",
+    "text": "五彩葫芦瓶，饰寿字璎珞纹，福禄长寿兼具。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "57f9264b-833c-41e3-b51c-b9cba5357e4e",
+    "prefabImport": "remote/import/0a/0ae5e9b61.4f580.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/57f9264b-833c-41e3-b51c-b9cba5357e4e.json",
+    "images": [
+      {
+        "uuid": "9028a463-0bd4-4aa0-a6c6-b7017286988f@f9941",
+        "path": "Texture/gameMap/lvl93/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl93.png"
+      }
+    ]
+  },
+  {
+    "level": 73,
+    "block": 35,
+    "prefab": "gameLvl73",
+    "seeds": 21269,
+    "name": "青花缠枝莲纹梅瓶",
+    "text": "青花梅瓶，缠枝莲环布器身，蓝白相映。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "bd4d9f0d-d10c-4f1d-89bc-9274d3853ec7",
+    "prefabImport": "remote/import/0f/0f61bfda6.73ce5.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/bd4d9f0d-d10c-4f1d-89bc-9274d3853ec7.json",
+    "images": [
+      {
+        "uuid": "9b10b343-1fb5-46bb-8dbb-322537ebe2a7@f9941",
+        "path": "Texture/gameMap/lvl73/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl73.png"
+      }
+    ]
+  },
+  {
+    "level": 74,
+    "block": 32,
+    "prefab": "gameLvl104",
+    "seeds": 29259,
+    "name": "清康熙青花花鸟图莲子式盖罐",
+    "text": "莲子形盖罐，绘牡丹花鸟，青花层次丰富，生机盎然。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "1a0002a8-8d88-4665-90c9-6264fd4106d4",
+    "prefabImport": "remote/import/05/054a6b9b5.c7a94.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/1a0002a8-8d88-4665-90c9-6264fd4106d4.json",
+    "images": [
+      {
+        "uuid": "5ceea020-7335-4bad-8f0c-d06a56fa2dce@f9941",
+        "path": "Texture/gameMap/lvl104/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl104.png"
+      }
+    ]
+  },
+  {
+    "level": 75,
+    "block": 45,
+    "prefab": "gameLvl12",
+    "seeds": 15384,
+    "name": "元青花瓜瓞连绵葡萄纹玉壶春瓶",
+    "text": "撇口束颈玉壶春，腹绘葡萄瓜果，枝蔓绵延，祈子孙昌盛。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "fdea9719-e961-48e6-beff-39a7b2d60c78",
+    "prefabImport": "remote/import/01/01df8d553.c1264.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/fdea9719-e961-48e6-beff-39a7b2d60c78.json",
+    "images": [
+      {
+        "uuid": "d7b11580-6c98-495f-b9d8-4145873c7484@f9941",
+        "path": "Texture/gameMap/lvl12/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl12.png"
+      }
+    ]
+  },
+  {
+    "level": 76,
+    "block": 32,
+    "prefab": "gameLvl101",
+    "seeds": 2234,
+    "name": "明成化青花缠枝花纹瓜棱瓶",
+    "text": "成化瓜棱青花瓶，缠枝花繁，发色温润雅致。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "fb50c07f-cfba-45ce-a892-b71cb9cae48e",
+    "prefabImport": "remote/import/02/02528656a.f958d.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/fb50c07f-cfba-45ce-a892-b71cb9cae48e.json",
+    "images": [
+      {
+        "uuid": "5a353923-11cb-4b43-80f3-306e17846831@f9941",
+        "path": "Texture/gameMap/lvl101/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl101.png"
+      }
+    ]
+  },
+  {
+    "level": 77,
+    "block": 32,
+    "prefab": "gameLvl112",
+    "seeds": 7534,
+    "name": "",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "9a5be6bf-aac6-4d90-949d-9093473c296a",
+    "prefabImport": "remote/import/0c/0c5c735c5.ae518.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/9a5be6bf-aac6-4d90-949d-9093473c296a.json",
+    "images": [
+      {
+        "uuid": "3c99f86f-a948-4992-819c-1ba65f8b590b@f9941",
+        "path": "Texture/gameMap/lvl112/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl112.png"
+      }
+    ]
+  },
+  {
+    "level": 78,
+    "block": 45,
+    "prefab": "gameLvl105",
+    "seeds": 24416,
+    "name": "清康熙五彩博古图瓶",
+    "text": "康熙五彩瓷器，瓶身绘博古纹，寓意清雅尚文，是五彩瓷经典作品。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f3cba1d3-4846-40bb-b402-89d1fd428017",
+    "prefabImport": "remote/import/0c/0cbfee12a.95ed3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f3cba1d3-4846-40bb-b402-89d1fd428017.json",
+    "images": [
+      {
+        "uuid": "00875b3d-a359-4700-9f0f-70d053d16d92@f9941",
+        "path": "Texture/gameMap/lvl105/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl105.png"
+      }
+    ]
+  },
+  {
+    "level": 79,
+    "block": 35,
+    "prefab": "gameLvl79",
+    "seeds": 3630,
+    "name": "青花海豹向天瓶",
+    "text": "小口短颈，扁圆腹，圈足。颈部饰卷草锦地纹，肩部一圈如意云头边。腹部绘海滨景致：海豹卧沙渚，鼻顶贝壳，旁撑条纹阳伞；海浪翻涌，远山如黛，海鸥掠空，沙滩散落贝壳珊瑚。近足饰海水莲瓣边带，青花清新，意趣悠然。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a5f55f3d-b5b8-4dd1-86fe-f0883b91286f",
+    "prefabImport": "remote/import/0e/0e4cb066e.0f9fc.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a5f55f3d-b5b8-4dd1-86fe-f0883b91286f.json",
+    "images": [
+      {
+        "uuid": "cdb5d1a3-061f-4241-a964-daf7c0549e8e@f9941",
+        "path": "Texture/gameMap/lvl79/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl79.png"
+      }
+    ]
+  },
+  {
+    "level": 80,
+    "block": 45,
+    "prefab": "gameLvl109",
+    "seeds": 15940,
+    "name": "清乾隆釉里红三果纹梅瓶",
+    "text": "乾隆釉里红梅瓶，绘桃、石榴、佛手三果，寓意多寿多子多福。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "a0fe714e-d3a6-4f6b-89b6-428758cd133a",
+    "prefabImport": "remote/import/0d/0d5fe7f8e.68201.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/a0fe714e-d3a6-4f6b-89b6-428758cd133a.json",
+    "images": [
+      {
+        "uuid": "bcb7cc7c-d319-4d52-a57e-2662c84d6fb9@f9941",
+        "path": "Texture/gameMap/lvl109/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl109.png"
+      }
+    ]
+  },
+  {
+    "level": 81,
+    "block": 45,
+    "prefab": "gameLvl18",
+    "seeds": 1691,
+    "name": "青花鱼藻纹大盘",
+    "text": "撇口浅腹，圈足。盘心绘四尾游鱼穿游于水草荷叶之间，鳞甲分明，姿态各异；浮萍散布，水波轻漾。口沿一圈缠枝花卉边饰，青花发色沉稳，画意生动。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "562cd075-3d69-4ff5-9c89-532f52f737ac",
+    "prefabImport": "remote/import/0b/0b9b66215.8af0b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/562cd075-3d69-4ff5-9c89-532f52f737ac.json",
+    "images": [
+      {
+        "uuid": "4eecefae-29d1-457d-8d00-448fb3fc8b80@f9941",
+        "path": "Texture/gameMap/lvl18/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl18.png"
+      }
+    ]
+  },
+  {
+    "level": 82,
+    "block": 30,
+    "prefab": "gameLvl19",
+    "seeds": 896,
+    "name": "青花月影玉兰图观音瓶",
+    "text": "青花观音瓶，月影玉兰图，蓝白相生，意境清幽。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "4061c824-f0f9-404a-88e2-c4d9d6d8fd72",
+    "prefabImport": "remote/import/03/03742d138.74377.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/4061c824-f0f9-404a-88e2-c4d9d6d8fd72.json",
+    "images": [
+      {
+        "uuid": "7eecbd41-c904-46a8-a571-d2207a9500b0@f9941",
+        "path": "Texture/gameMap/lvl19/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl19.png"
+      }
+    ]
+  },
+  {
+    "level": 83,
+    "block": 34,
+    "prefab": "gameLvl83",
+    "seeds": 22196,
+    "name": "青花鸭鸭避雨瓶",
+    "text": "撇口长颈，垂腹圈足。颈部绘缠枝莲纹，下饰如意云头边一周。腹部通景绘雨中池塘：两只小鸭子行于石桥上，一鸭撑荷叶为伞，负囊疾行；一鸭候于石旁，旁置闹钟。雨丝斜织，柳丝轻垂，荷花映水。近足饰缠枝莲纹边带，青花清新，意趣憨然。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "77631380-1056-4501-a9fc-b718e9f9f9fa",
+    "prefabImport": "remote/import/01/01ccb88c3.38251.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/77631380-1056-4501-a9fc-b718e9f9f9fa.json",
+    "images": [
+      {
+        "uuid": "f9ca3cc2-e738-4627-b244-f262370e167d@f9941",
+        "path": "Texture/gameMap/lvl83/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl83.png"
+      }
+    ]
+  },
+  {
+    "level": 84,
+    "block": 45,
+    "prefab": "gameLvl66",
+    "seeds": 19250,
+    "name": "青花喵喵纹盘",
+    "text": "撇口宽沿，浅腹圈足。盘心绘虎斑小猫一只，自信篮花丛间探首，憨态可掬；篮中牡丹盛放，郁金香与雏菊点缀，花瓣轻落。口沿一圈缠枝花卉边饰，青花层次细腻，意趣生动。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "9432bf39-2962-4ff8-9b80-7897d85ee1dd",
+    "prefabImport": "remote/import/06/06108962d.97664.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/9432bf39-2962-4ff8-9b80-7897d85ee1dd.json",
+    "images": [
+      {
+        "uuid": "b409db54-6ade-498a-a22e-d80c8bb0e17b@f9941",
+        "path": "Texture/gameMap/lvl66/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl66.png"
+      }
+    ]
+  },
+  {
+    "level": 85,
+    "block": 30,
+    "prefab": "gameLvl55",
+    "seeds": 5841,
+    "name": "青花龙穿缠枝莲纹高足碗",
+    "text": "撇口深腹，下承高柄足。杯身绘五爪龙一条，穿行于缠枝莲花之间，鳞甲分明，姿态矫健；高足柄亦饰缠枝莲纹。青花发色浓艳，线条流畅。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "fef568cc-c38f-4372-bb80-6d9ac3f4bd18",
+    "prefabImport": "remote/import/04/04c9a0a90.c7cd8.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/fef568cc-c38f-4372-bb80-6d9ac3f4bd18.json",
+    "images": [
+      {
+        "uuid": "3851b3b5-03c3-4813-94ca-dc53796ad06b@f9941",
+        "path": "Texture/gameMap/lvl55/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl55.png"
+      }
+    ]
+  },
+  {
+    "level": 86,
+    "block": 33,
+    "prefab": "gameLvl92",
+    "seeds": 863,
+    "name": "小猫观月大罐",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "80e16765-f7db-44ca-bd77-ed98fb58a857",
+    "prefabImport": "remote/import/04/04dbf5629.df858.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/80e16765-f7db-44ca-bd77-ed98fb58a857.json",
+    "images": [
+      {
+        "uuid": "ed217394-4211-424f-8879-c1a66bc91bd1@f9941",
+        "path": "Texture/gameMap/lvl92/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl92.png"
+      }
+    ]
+  },
+  {
+    "level": 87,
+    "block": 45,
+    "prefab": "gameLvl10",
+    "seeds": 7510,
+    "name": "青花鱼藻凤尾尊",
+    "text": "凤尾尊口部外撇，瓶身水草摇曳、游鱼穿行；鱼藻纹寄寓有余的吉祥心愿。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ebbf47fa-e56c-430d-a1cf-32a1b251ce48",
+    "prefabImport": "remote/import/04/041e546a7.edec3.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ebbf47fa-e56c-430d-a1cf-32a1b251ce48.json",
+    "images": [
+      {
+        "uuid": "c1f4980e-32ea-419b-90fe-1a1936bcf359@f9941",
+        "path": "Texture/gameMap/lvl10/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl10.png"
+      }
+    ]
+  },
+  {
+    "level": 88,
+    "block": 30,
+    "prefab": "gameLvl49",
+    "seeds": 324,
+    "name": "清青花葫芦蝙蝠纹橄榄瓶",
+    "text": "橄榄形瓶腹绘缠枝葫芦，飞蝠穿行其间；“芦”“蝠”谐“禄”“福”，寄托福禄绵长的心愿。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "764e77a0-fbf8-4f68-980d-800275881d9a",
+    "prefabImport": "remote/import/08/0899f5208.65451.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/764e77a0-fbf8-4f68-980d-800275881d9a.json",
+    "images": [
+      {
+        "uuid": "81be46be-2a58-4320-91b9-4d42d3a6b8a5@f9941",
+        "path": "Texture/gameMap/lvl49/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl49.png"
+      }
+    ]
+  },
+  {
+    "level": 89,
+    "block": 30,
+    "prefab": "gameLvl24",
+    "seeds": 7417,
+    "name": "乡镇婚庆青花陶瓷碗",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "6df6db90-a9fb-43a5-8f9e-0170fa1e76ed",
+    "prefabImport": "remote/import/0b/0b312271a.e6a71.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/6df6db90-a9fb-43a5-8f9e-0170fa1e76ed.json",
+    "images": [
+      {
+        "uuid": "6fd2e655-9d20-433d-b738-85383f315f4f@f9941",
+        "path": "Texture/gameMap/lvl24/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl24.png"
+      }
+    ]
+  },
+  {
+    "level": 90,
+    "block": 45,
+    "prefab": "gameLvl62",
+    "seeds": 279,
+    "name": "青花兽面纹蒜头瓶",
+    "text": "瓶口作蒜瓣状，腹部绘兽面纹；仿青铜礼器的纹样与修长瓶身形成古今相映的趣味。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "1918a6c6-33ec-464b-8cad-ed76afc31ae5",
+    "prefabImport": "remote/import/06/06dc7ea45.56ed7.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/1918a6c6-33ec-464b-8cad-ed76afc31ae5.json",
+    "images": [
+      {
+        "uuid": "491f21b3-90d8-4506-a461-a638d6fc3805@f9941",
+        "path": "Texture/gameMap/lvl62/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl62.png"
+      }
+    ]
+  },
+  {
+    "level": 91,
+    "block": 45,
+    "prefab": "gameLvl96",
+    "seeds": 23284,
+    "name": "",
+    "text": "",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "33048113-3d8f-4cbe-b3b6-34574704e4a7",
+    "prefabImport": "remote/import/03/03bee27b6.55f53.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/33048113-3d8f-4cbe-b3b6-34574704e4a7.json",
+    "images": [
+      {
+        "uuid": "859173dc-bdc7-4350-ad3e-87257067f610@f9941",
+        "path": "Texture/gameMap/lvl96/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl96.png"
+      }
+    ]
+  },
+  {
+    "level": 92,
+    "block": 30,
+    "prefab": "gameLvl48",
+    "seeds": 15158,
+    "name": "明宣德青花矾红彩海兽图高足杯",
+    "text": "撇口深腹，下承高柄足。通体矾红为地，满绘海浪纹，留白浪尖；其间青花绘海马、天鹿、飞鱼等各式海兽，穿行于波涛之间。高足柄亦饰海兽海水纹，口沿与足端饰青花弦纹。红蓝相映，气势磅礴。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "9d763a4f-4988-497d-84be-29670227c922",
+    "prefabImport": "remote/import/0d/0d4eca572.b6c70.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/9d763a4f-4988-497d-84be-29670227c922.json",
+    "images": [
+      {
+        "uuid": "94792720-fc37-4957-9242-fef3ef6bfdba@f9941",
+        "path": "Texture/gameMap/lvl48/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl48.png"
+      }
+    ]
+  },
+  {
+    "level": 93,
+    "block": 45,
+    "prefab": "gameLvl2",
+    "seeds": 2045,
+    "name": "清雍正青花花鸟纹盘",
+    "text": "盘心绘花鸟，内壁八组开光描绘花果，青花分区清楚，现藏故宫博物院。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "b70de520-cc9f-41f8-86a3-786a06945665",
+    "prefabImport": "remote/import/0a/0ac84ece7.577dc.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/b70de520-cc9f-41f8-86a3-786a06945665.json",
+    "images": [
+      {
+        "uuid": "b3962d99-af58-470a-951a-6dcf74dbefc3@f9941",
+        "path": "Texture/gameMap/lvl2/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl2.png"
+      }
+    ]
+  },
+  {
+    "level": 94,
+    "block": 30,
+    "prefab": "gameLvl7",
+    "seeds": 5644,
+    "name": "元青花双凤玉壶春瓶",
+    "text": "撇口细颈，垂腹圈足。颈部自上而下饰蕉叶纹、菱形锦纹、如意云头纹，下接卷草边一周。腹部绘孔雀一只，穿行于缠枝牡丹之间，尾羽舒展，姿态优雅。近足处饰变形莲瓣纹边带，青花线条流畅。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "072b256f-f1e4-4bdb-80c6-004f0647a30a",
+    "prefabImport": "remote/import/01/014c6ae77.c85cb.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/072b256f-f1e4-4bdb-80c6-004f0647a30a.json",
+    "images": [
+      {
+        "uuid": "b8dd039c-45a0-41a0-86ff-8eb2faba2f8a@f9941",
+        "path": "Texture/gameMap/lvl7/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl7.png"
+      }
+    ]
+  },
+  {
+    "level": 95,
+    "block": 30,
+    "prefab": "gameLvl14",
+    "seeds": 1414,
+    "name": "明万历 青花缠枝莲纹葫芦瓶",
+    "text": "撇口细颈，垂腹圈足。颈部自上而下饰蕉叶纹、菱形锦纹、如意云头纹，下接卷草边一周。腹部绘孔雀一只，穿行于缠枝牡丹之间，尾羽舒展，姿态优雅。近足处饰变形莲瓣纹边带，青花线条流畅。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "58a1fe8a-870c-43b2-8b21-e135aab6f5c0",
+    "prefabImport": "remote/import/0f/0f310efda.5d443.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/58a1fe8a-870c-43b2-8b21-e135aab6f5c0.json",
+    "images": [
+      {
+        "uuid": "3ba96ecb-382b-424b-b3ed-2161a6564405@f9941",
+        "path": "Texture/gameMap/lvl14/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl14.png"
+      }
+    ]
+  },
+  {
+    "level": 96,
+    "block": 45,
+    "prefab": "gameLvl33",
+    "seeds": 3548,
+    "name": "清雍正青花花鸟纹盘",
+    "text": "花枝间有鸟雀栖息，盘面以花鸟相伴为主景，青花线条勾出枝叶和羽翼。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "5ddd193f-2f45-4c6c-80d4-1b6560f55fab",
+    "prefabImport": "remote/import/0c/0c817ab65.86b94.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/5ddd193f-2f45-4c6c-80d4-1b6560f55fab.json",
+    "images": [
+      {
+        "uuid": "5396a2a9-9cc6-4dda-ae1d-c2536e540d52@f9941",
+        "path": "Texture/gameMap/lvl33/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl33.png"
+      }
+    ]
+  },
+  {
+    "level": 97,
+    "block": 30,
+    "prefab": "gameLvl31",
+    "seeds": 1572,
+    "name": "康熙款青花缠枝牵牛花纹碗",
+    "text": "撇口深腹，圈足。通体青花绘缠枝蕃莲纹，喇叭形花朵错落，枝叶卷曲缠绕，连绵不断。口沿与圈足饰青花弦纹，青花发色淡雅，布局饱满。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "f91fc29f-0804-4a88-9d44-b98674d654ef",
+    "prefabImport": "remote/import/0d/0db1e75e9.5efc2.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/f91fc29f-0804-4a88-9d44-b98674d654ef.json",
+    "images": [
+      {
+        "uuid": "d71d76e7-4b11-4dc1-9a2b-bcf8e974536e@f9941",
+        "path": "Texture/gameMap/lvl31/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl31.png"
+      }
+    ]
+  },
+  {
+    "level": 98,
+    "block": 45,
+    "prefab": "gameLvl59",
+    "seeds": 11076,
+    "name": "青花缠枝花卉纹碗",
+    "text": "碗敞口弧腹，圈足。碗心绘莲花一朵居中，两侧对称分布花卉，枝叶蜿蜒卷曲，底部衬卷草纹。口沿饰青花双圈，青花发色淡雅，布局疏朗有致。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "0889320d-e966-4182-9d09-274a3ea7fed3",
+    "prefabImport": "remote/import/05/0573f9ac1.00dcf.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/0889320d-e966-4182-9d09-274a3ea7fed3.json",
+    "images": [
+      {
+        "uuid": "82de11ca-d99a-408c-900e-2ca222acdaa1@f9941",
+        "path": "Texture/gameMap/lvl59/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl59.png"
+      }
+    ]
+  },
+  {
+    "level": 99,
+    "block": 45,
+    "prefab": "gameLvl98",
+    "seeds": 3895,
+    "name": "大学生手工青花大罐",
+    "text": "撇口深腹，圈足。通体青花绘缠枝蕃莲纹，喇叭形花朵错落，枝叶卷曲缠绕，连绵不断。口沿与圈足饰青花弦纹，青花发色淡雅，布局饱满。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "20ebf30e-166b-40a0-9ded-647655b44e68",
+    "prefabImport": "remote/import/07/07e7ee4f5.58d76.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/20ebf30e-166b-40a0-9ded-647655b44e68.json",
+    "images": [
+      {
+        "uuid": "336a6f8d-44ad-4581-b123-48615c3a36de@f9941",
+        "path": "Texture/gameMap/lvl98/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl98.png"
+      }
+    ]
+  },
+  {
+    "level": 100,
+    "block": 35,
+    "prefab": "gameLvl100",
+    "seeds": 12810,
+    "name": "青花喵喵睡觉碗",
+    "text": "撇口宽沿，浅腹圈足。盘心绘虎斑猫蜷卧窗台，安恬酣睡；旁置望远镜、花盆栽种，窗外新月如眉，繁星满天，远山隐现。宽沿蓝地开光饰祥云星辰与梅花纹，青花清雅，意境静谧。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "0dca2938-1453-4f6e-b0c6-a588e05d2d92",
+    "prefabImport": "remote/import/06/06f8d05ac.73c2b.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/0dca2938-1453-4f6e-b0c6-a588e05d2d92.json",
+    "images": [
+      {
+        "uuid": "e519283e-73dd-4bd6-932b-88df61230f06@f9941",
+        "path": "Texture/gameMap/lvl100/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl100.png"
+      }
+    ]
+  },
+  {
+    "level": 101,
+    "block": 45,
+    "prefab": "gameLvl51",
+    "seeds": 7442,
+    "name": "清青花人物故事大瓶",
+    "text": "大瓶通景绘人物故事，衬以山石林木，青花浓淡分明，画面层次丰富。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "d9514617-474f-4e39-a459-799a62ae1e6a",
+    "prefabImport": "remote/import/05/057bcbdb6.544f4.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/d9514617-474f-4e39-a459-799a62ae1e6a.json",
+    "images": [
+      {
+        "uuid": "0d9a43a6-d8aa-4682-9204-770013057056@f9941",
+        "path": "Texture/gameMap/lvl51/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl51.png"
+      }
+    ]
+  },
+  {
+    "level": 102,
+    "block": 45,
+    "prefab": "gameLvl15",
+    "seeds": 16621,
+    "name": "明正统青花凤凰穿莲纹带盖梅瓶",
+    "text": "带盖梅瓶上，凤凰展翅穿行莲枝，长翎与卷叶交错；肩腹纹带层层展开。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "35f07016-1080-4d8d-9a81-d177cb9542e5",
+    "prefabImport": "remote/import/0f/0f4678cf8.b3384.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/35f07016-1080-4d8d-9a81-d177cb9542e5.json",
+    "images": [
+      {
+        "uuid": "8899de36-e273-469b-b311-0f2cae94a260@f9941",
+        "path": "Texture/gameMap/lvl15/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl15.png"
+      }
+    ]
+  },
+  {
+    "level": 103,
+    "block": 30,
+    "prefab": "gameLvl69",
+    "seeds": 17809,
+    "name": "五彩龙凤穿花纹碗",
+    "text": "撇口深腹，圈足。口沿下饰结带八宝纹一周，间饰如意头。腹部绘绿彩五爪行龙一条，穿行于缠枝花卉间，龙鳞清晰，边缘红彩描边；四周牡丹、菊花错落。圈足饰青花双圈，色彩明丽。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "466512b5-7ea3-4c5d-bbd9-7069048751e3",
+    "prefabImport": "remote/import/0b/0bebe37ed.026e9.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/466512b5-7ea3-4c5d-bbd9-7069048751e3.json",
+    "images": [
+      {
+        "uuid": "aa904a78-1605-4f6f-9637-f8b5f63e3173@f9941",
+        "path": "Texture/gameMap/lvl69/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl69.png"
+      }
+    ]
+  },
+  {
+    "level": 104,
+    "block": 30,
+    "prefab": "gameLvl34",
+    "seeds": 14822,
+    "name": "清乾隆 青花缠枝莲梵文高足碗",
+    "text": "撇口深腹，下承高柄足。口沿下一圈缠枝莲纹边饰，腹部白地书写梵文种子字，下腹衬蕉叶纹一周；高足柄亦饰缠枝莲纹。青花发色淡雅，梵文规整，为清代官窑供器之属。",
+    "text_show": 0,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "ad970e04-1c83-4ea3-bd00-1eb79b9142a8",
+    "prefabImport": "remote/import/0c/0ccf7340b.e8734.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/ad970e04-1c83-4ea3-bd00-1eb79b9142a8.json",
+    "images": [
+      {
+        "uuid": "413ed1f8-74d0-4ee2-bd7d-7b1b0bab860d@f9941",
+        "path": "Texture/gameMap/lvl34/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl34.png"
+      }
+    ]
+  },
+  {
+    "level": 105,
+    "block": 45,
+    "prefab": "gameLvl39",
+    "seeds": 2129,
+    "name": "青花缠枝莲花盘",
+    "text": "盘心莲花为主景，枝蔓把一朵朵莲花连成环绕的纹带；青花线条顺着圆盘铺展。",
+    "text_show": 1,
+    "ver": "1.0.0",
+    "bundle": "remote",
+    "prefabUUID": "44786f63-10a0-4c58-aa2a-f59b36c618fa",
+    "prefabImport": "remote/import/09/09494ff0d.34c68.json",
+    "prefabImportLocal": true,
+    "compiled": "compiled-imports/remote/44786f63-10a0-4c58-aa2a-f59b36c618fa.json",
+    "images": [
+      {
+        "uuid": "ba501690-d0f3-4a09-b47a-47bf26f95b51@f9941",
+        "path": "Texture/gameMap/lvl39/spriteFrame",
+        "png": "native/remote/Texture/gameMap/lvl39.png"
+      }
+    ]
+  }
+]

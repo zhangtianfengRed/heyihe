@@ -1,0 +1,17 @@
+Error: EPERM: operation not permitted, chdir 'D:\rev' -> 'C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine'
+    at process.wrappedChdir (node:internal/bootstrap/switches/does_own_process_state:128:14)
+    at process.chdir (C:\ProgramData\Cocos\editors\Creator\3.8.8\resources\resources\3d\engine\node_modules\graceful-fs\polyfills.js:22:11)
+    at D:\rev\projects\合一合\analysis\build-web.cjs:13:11
+    at Object.<anonymous> (D:\rev\projects\合一合\analysis\build-web.cjs:38:3)
+    at Module._compile (node:internal/modules/cjs/loader:1854:14)
+    at Object..js (node:internal/modules/cjs/loader:1985:10)
+    at Module.load (node:internal/modules/cjs/loader:1577:32)
+    at Module._load (node:internal/modules/cjs/loader:1379:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5) {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'chdir',
+  path: 'D:\\rev',
+  dest: 'C:\\ProgramData\\Cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine'
+}

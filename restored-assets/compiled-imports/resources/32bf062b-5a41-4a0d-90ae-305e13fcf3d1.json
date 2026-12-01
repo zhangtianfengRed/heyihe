@@ -1,0 +1,85 @@
+[
+  1,
+  [
+    "ef9scr3p1NBq7hL7JN3jyF"
+  ],
+  [
+    "_effectAsset"
+  ],
+  [
+    [
+      "cc.Material",
+      [
+        "_name",
+        "_props",
+        "_states",
+        "_defines"
+      ],
+      -1
+    ],
+    [
+      "cc.EffectAsset",
+      [
+        "_name",
+        "combinations",
+        "shaders",
+        "techniques"
+      ],
+      -1
+    ]
+  ],
+  [
+    [
+      0,
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      3,
+      5
+    ]
+  ],
+  [
+    [
+      0,
+      "pure-sprite",
+      [
+        {}
+      ],
+      [
+        {
+          "rasterizerState": {},
+          "depthStencilState": {},
+          "blendState": {
+            "targets": [
+              {}
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "USE_TEXTURE": true
+        }
+      ]
+    ]
+  ],
+  0,
+  0,
+  [
+    0
+  ],
+  [
+    0
+  ],
+  [
+    0
+  ]
+]

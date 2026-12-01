@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {createLocalEnergy} from '../recreation/editor/local-energy.js';
+import {createEnergyReward} from '../recreation/editor/energy-reward.js';
+const values=new Map(),storage={getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v)};
+const energy=createLocalEnergy({storage,now:()=>1000000});energy.set(0);
+let result={completed:false},calls=0;const ads={async watchRewarded(){calls++;if(result instanceof Error)throw result;return result;}};
+const rewards=createEnergyReward({energy,ads});
+assert.equal((await rewards.claim()).status,'cancelled');assert.equal(energy.value,0);
+result=Error('ad failed');await assert.rejects(rewards.claim(),/ad failed/);assert.equal(energy.value,0);
+result={completed:true};assert.equal((await rewards.claim(()=>false)).status,'inactive');assert.equal(energy.value,0);
+assert.deepEqual(await rewards.claim(),{status:'granted',count:15});assert.equal(energy.value,15);
+const before=calls;assert.equal((await rewards.claim()).status,'full');assert.equal(calls,before);
+energy.set(2);assert.deepEqual(await rewards.claim(),{status:'granted',count:13});assert.equal(energy.value,15);
+energy.set(0);let complete;ads.watchRewarded=()=>new Promise(r=>complete=r);
+const pending=rewards.claim();assert.equal((await rewards.claim()).status,'busy');complete({completed:true});await pending;assert.equal(energy.value,15);
+assert.equal(createLocalEnergy({storage,now:()=>1000000}).value,15);
+console.log('PASS: completed-only local energy reward, cancellation, failure, closed panel, cap 15, no ad when full, duplicate-click protection, persisted reward');
